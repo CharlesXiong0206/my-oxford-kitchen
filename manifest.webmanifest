@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "小熊的牛津厨房",
+  "short_name": "小熊的牛津厨房",
+  "description": "36 道中西式菜谱，含小食、甜点与饮品，支持 5 种厨房设备，附每周计划和烹饪计时器",
+  "lang": "zh-Hans",
+  "start_url": "./#/recipes",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f7f2",
+  "theme_color": "#264d37",
+  "icons": [
+    { "src": "./assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

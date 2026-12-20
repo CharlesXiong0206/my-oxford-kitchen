@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f7f2">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="小熊的牛津厨房">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="小熊的牛津厨房。共 36 道菜谱，含小食、甜点与饮品，支持 5 种厨房设备，附中英文步骤、每周计划和购物清单。">
+  <title>小熊的牛津厨房</title>
+  <link rel="icon" href="./assets/icon-192.png">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./palettes.css">
+  <link rel="stylesheet" href="./features.css">
+  <script>
+    (() => {
+      if (!['http:', 'https:'].includes(location.protocol)) return;
+      const serviceWorkers = navigator.serviceWorker;
+      if (serviceWorkers?.controller) {
+        serviceWorkers.addEventListener('controllerchange', () => location.reload(), { once: true });
+      }
+    })();
+  </script>
+  <script defer src="./data.js"></script>
+  <script defer src="./product-sources.js"></script>
+  <script defer src="./safety-review.js"></script>
+  <script defer src="./recipes-legacy-en.js"></script>
+  <script defer src="./recipes-pot-en.js"></script>
+  <script defer src="./recipes-drinks-en.js"></script>
+  <script defer src="./recipes-noodles-en.js"></script>
+  <script defer src="./recipes-sandwiches-en.js"></script>
+  <script defer src="./recipes-snacks-en.js"></script>
+  <script defer src="./reference-en.js"></script>
+  <script defer src="./safety-en.js"></script>
+  <script defer src="./localization.js"></script>
+  <script defer src="./meal-tools.js"></script>
+  <script defer src="./cooking.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-action="skip-content">跳至主要内容</a>
+  <header class="site-header" id="site-header"></header>
+  <main id="main" tabindex="-1"></main>
+  <div id="timer-host"></div>
+  <footer class="site-footer" id="site-footer"></footer>
+  <div id="announcement" class="announcement" role="status" aria-live="polite"></div>
+  <noscript><p>请启用 JavaScript 后打开小熊的牛津厨房。</p></noscript>
+</body>
+</html>
