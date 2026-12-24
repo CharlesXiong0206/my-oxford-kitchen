@@ -57,6 +57,14 @@
       sugar,
       'vegetable-oil': oil,
     },
+    'fermented-rice-mini-tangyuan': {
+      'fermented-rice': joybuy('www.joybuy.co.uk/dp/mi-popo-sweet-glutinous-rice-wine/10001882', '米婆婆甜酒酿 900 g', 'Mi Popo Sweet Glutinous Rice Wine 900 g'),
+      sugar,
+    },
+    'red-bean-mini-tangyuan': {
+      'adzuki-beans': tesco('256530717', 'Wholefood Adzuki Beans 500 g'),
+      cornflour: tesco('313514985', 'Brown & Polson Cornflour 500 g'),
+    },
     'korean-sweet-chilli-fried-chicken': {
       'bibigo-chicken': joybuy('www.joybuy.co.uk/explore/frozen-chicken-karaage/uC3Wqx4J', '选购必品阁甜辣酱炸鸡 350 g，先核对空炸说明', 'Look for Bibigo Sweet & Spicy Chicken 350 g and check the air-fryer instructions'),
       'sesame-seeds': tesco('259652136', 'Sesame Seeds 100 g'),

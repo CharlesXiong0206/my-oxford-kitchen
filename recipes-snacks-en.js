@@ -82,6 +82,36 @@
         "Search Joybuy for Chinese frozen dumplings or Tesco for Gyoza or Frozen Dumplings. Check whether the stated time is for the whole cook or one side. Boil first if that is the only method on the pack.",
         "Air-frying from frozen gives a drier, crisper wrapper. For softer skins, boil through first and crisp briefly."
       ]
+    },
+    "fermented-rice-mini-tangyuan": {
+      steps: [
+        { title: "Boil the water", text: "Bring 300 mL of water to the boil on High Heat. Rinse the goji berries if using.", setting: "High Heat to the boil" },
+        { title: "Cook the rice balls", text: "Add the rice balls straight from frozen, spreading them out. Push them gently along the base with the back of a spoon so they do not stick. Once the water returns to the boil, switch to Low Heat. When they all float, cook for another 1–2 minutes. Follow the packet if its timing differs.", setting: "High Heat to return to the boil · Low Heat to maintain · packet first", timers: ["Rice balls · check after returning to the boil"], safety: "Keep the water and rice balls below MAX with room for foam." },
+        { title: "Add the fermented rice last", text: "Add the goji berries and fermented rice, loosening the grains with a spoon. Switch OFF as soon as the soup starts to bubble again. Long boiling turns it sour and dulls the aroma.", setting: "OFF as soon as it bubbles" },
+        { title: "Sweeten and finish", text: "Taste first, as brands vary a lot in sweetness, then add sugar to suit. Ladle into a bowl, scatter with osmanthus and cool slightly before eating." }
+      ],
+      notes: [
+        "For a thicker soup, mix 1 tsp of cornflour with 1 tbsp of cold water. Stir it in before the fermented rice and cook until clear.",
+        "To make your own rice balls, add about 40 mL of warm water to 50 g of glutinous rice flour a little at a time. Knead until as soft as an earlobe and roll into 1 cm balls. Ordinary rice flour will not hold together.",
+        "Fermented rice contains a little alcohol, and heating does not remove all of it, so tell your guests. The rice balls are sticky. Take small bites and chew well, with extra care for children and older people."
+      ]
+    },
+    "red-bean-mini-tangyuan": {
+      timeNote: "plus overnight soaking",
+      steps: [
+        { title: "Soak the night before", text: "Pick over and rinse the beans. Cover with plenty of cold water and soak in the fridge overnight. Drain and rinse the next day.", setting: "Soak overnight in the fridge" },
+        { title: "Boil hard first", text: "Put the beans and 600 mL of water in the pot. Bring to the boil on High Heat and keep boiling for 10 minutes.", setting: "High Heat · boil for 10 min", timers: ["Beans · start once boiling"], safety: "Keep the water and beans below MAX. Bean soup foams easily, so stay with it." },
+        { title: "Simmer until soft", text: "Switch to Low Heat and simmer gently for 60–90 minutes, stirring the base every 15 minutes. Top up with boiling water if the beans are no longer covered. They are ready when a few crush easily to a paste.", setting: "Low Heat · gentle simmer", timers: ["Beans · check for softness"], safety: "Stay nearby and do not let the pot boil dry." },
+        { title: "Add sugar once the beans are soft", text: "Stir in the rock sugar or brown sugar until dissolved. Added too early, it keeps the beans firm. For a thicker texture, crush about a third of the beans with the back of a spoon.", setting: "Low Heat · stir to dissolve" },
+        { title: "Cook the rice balls", text: "If the soup is thick, add about 100 mL of boiling water. Bring to the boil on High Heat, add the rice balls and push them gently along the base. When they all float, cook for another 1–2 minutes. Follow the packet if its timing differs.", setting: "High Heat to return to the boil · packet first", timers: ["Rice balls · check after returning to the boil"], safety: "Keep everything below MAX after topping up." },
+        { title: "Thicken and finish", text: "Stir the cornflour and cold water again. Pour in slowly while stirring the soup and cook for about 1 minute until thick and glossy. Switch OFF, ladle into a bowl and scatter with osmanthus. Cool slightly before eating.", setting: "Low Heat until glossy · then OFF" }
+      ],
+      notes: [
+        "Short of time? Drain and rinse half a tin of adzuki beans in water, simmer with 250 mL of water for 10 minutes and continue from the sugar step. The whole recipe takes about 20 minutes.",
+        "Look for adzuki or aduki beans. Red kidney beans are a different bean and are not a substitute.",
+        "Swap the cornflour for the same amount of lotus root starch for a silkier soup. For a fermented rice version, stir in 2 tbsp of fermented rice just before switching off.",
+        "The thickened soup holds its heat and the rice balls are sticky. Take small bites and chew well, with extra care for children and older people."
+      ]
     }
   };
 })();

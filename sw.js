@@ -1,6 +1,6 @@
 'use strict';
 
-const VERSION = 'oxford-kitchen-v2.12';
+const VERSION = 'oxford-kitchen-v2.13';
 const OFFLINE_ASSETS = [
   './', './style.css', './palettes.css', './features.css', './data.js', './product-sources.js', './safety-review.js',
   './meal-tools.js', './cooking.js', './app.js', './manifest.webmanifest',
@@ -20,6 +20,7 @@ const OFFLINE_ASSETS = [
   './assets/pineapple-beef-skewers.webp', './assets/shrimp-egg-cups.webp',
   './assets/banana-oat-cake.webp', './assets/butter-baked-apples.webp',
   './assets/sweet-corn-pancake.webp',
+  './assets/fermented-rice-mini-tangyuan.webp', './assets/red-bean-mini-tangyuan.webp',
   './assets/korean-sweet-chilli-fried-chicken.webp', './assets/air-fryer-dumplings.webp',
 ];
 const scope = new URL(self.registration.scope);

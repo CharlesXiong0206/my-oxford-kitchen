@@ -1535,6 +1535,98 @@
       ]
     },
     {
+      id: "fermented-rice-mini-tangyuan",
+      zh: "酒酿小圆子",
+      en: "Mini Rice Balls in Sweet Fermented Rice Soup",
+      aliases: ["醪糟小圆子", "醪糟小汤圆", "桂花酒酿圆子", "酒酿元宵", "Jiuniang", "Tangyuan", "甜品"],
+      meal: "Snacks",
+      minutes: [12, 15],
+      appliances: ["pot"],
+      sourceCredit: false,
+      profile: {
+        zh: "简单 · 现成小圆子 · 不加鸡蛋 · 含少量酒精",
+        en: "Easy · ready-made rice balls · no egg · contains a little alcohol"
+      },
+      intro: "软糯的小圆子浮在清甜的酒酿汤里，带着米香和淡淡酒香。用现成的无馅小圆子，一刻钟就能吃上热乎乎的一碗。",
+      introEn: "Small, chewy rice balls in a light, sweet soup of fermented glutinous rice. Ready-made unfilled rice balls get it on the table in about 15 minutes.",
+      photoCaption: { zh: "成品示意 · 插画", en: "Serving suggestion · illustration" },
+      potBatch: {
+        zh: "一人份用 300 mL 水，小圆子一次下完。多人份逐份煮，水和食材始终低于 MAX。",
+        en: "Use 300 mL of water and one batch of rice balls per serving. Cook extra servings one at a time and keep everything below MAX."
+      },
+      ingredients: [
+        ingredient("mini-rice-balls", "无馅小圆子", "Unfilled Mini Glutinous Rice Balls", [50, 60], "g", "staple", { note: "现成冷冻或冷藏", noteEn: "ready-made, frozen or chilled" }),
+        ingredient("fermented-rice", "酒酿", "Sweet Fermented Glutinous Rice", [70, 100], "g", "other", { note: "连米带汤", noteEn: "rice and liquid" }),
+        ingredient("sugar", "白糖", "Granulated Sugar", [1, 2], "小勺", "seasoning", { note: "尝味后加", noteEn: "to taste" }),
+        water(300),
+        ingredient("dried-osmanthus", "干桂花", "Dried Osmanthus", null, "", "seasoning", { note: "少许", noteEn: "a pinch", optional: true }),
+        ingredient("goji-berries", "枸杞", "Goji Berries", null, "", "seasoning", { note: "少许", noteEn: "a few", optional: true })
+      ],
+      steps: [
+        potStep("烧开水", "电煮锅加入 300 mL 水，用 High Heat 煮沸。枸杞冲洗一下备用。", ["water", "goji-berries"], "High Heat 煮沸"),
+        potStep("煮小圆子", "小圆子不用解冻，分散下锅，立刻用勺背贴着锅底轻推，防止粘底。复沸后转 Low Heat，等全部浮起再煮 1–2 分钟。包装时间不同就按包装。", ["mini-rice-balls"], "High Heat 复沸 · Low Heat 维持 · 包装优先", [
+          potTimer("小圆子 · 复沸后检查", 3, 5)
+        ], "水和小圆子都应低于 MAX，给泡沫留空间。"),
+        potStep("最后加酒酿", "放入枸杞，倒入酒酿，用勺轻轻拨散米粒。看到汤刚刚重新冒泡就拨到 OFF，久煮会发酸，酒香也会变淡。", ["fermented-rice", "goji-berries"], "刚复沸就 OFF"),
+        step("调甜，撒桂花", "先尝一口。不同牌子的酒酿甜度差得多，再决定加多少糖。盛碗后撒干桂花，稍凉再吃。", ["sugar", "dried-osmanthus"])
+      ],
+      notes: [
+        "想喝浓稠一点，加酒酿前用 1 茶匙玉米淀粉兑 1 汤匙冷水，搅匀后倒入锅里煮到透亮。",
+        "想自己搓小圆子，用糯米粉 50 g 加约 40 mL 温水，少量多次加水，揉到像耳垂一样软，再搓成 1 cm 的小球。要买 Glutinous Rice Flour，普通 Rice Flour 搓不成团。",
+        "酒酿含少量酒精，加热后也不会完全挥发，请客前先说明。小圆子有黏性，小口吃，嚼透再咽，给小孩和老人吃时尤其留意。"
+      ]
+    },
+    {
+      id: "red-bean-mini-tangyuan",
+      zh: "赤豆元宵",
+      en: "Red Bean Soup with Mini Rice Balls",
+      aliases: ["赤豆小圆子", "红豆小圆子", "红豆元宵", "红豆汤圆", "Adzuki Bean Soup", "Tangyuan", "甜品"],
+      meal: "Snacks",
+      minutes: [80, 110],
+      timeNote: "另需浸泡一夜",
+      appliances: ["pot"],
+      sourceCredit: false,
+      profile: {
+        zh: "简单 · 提前一晚泡豆 · 慢煮为主 · 现成小圆子",
+        en: "Easy · soak the beans overnight · mostly hands-off · ready-made rice balls"
+      },
+      intro: "赤豆煮到开花起沙，勾上薄芡，裹住一颗颗软糯的小圆子。江苏街头常见的甜汤，撒一点桂花，冬天吃最舒服。",
+      introEn: "Adzuki beans simmered until soft, lightly thickened and served with chewy little rice balls. A sweet soup often sold on the streets of Jiangsu, finished with a pinch of osmanthus.",
+      photoCaption: { zh: "成品示意 · 插画", en: "Serving suggestion · illustration" },
+      potBatch: {
+        zh: "一人份用干赤豆 40 g、水 600 mL。慢煮时水会减少，随时补开水，水和食材始终低于 MAX。多人份逐份煮。",
+        en: "Use 40 g of dried beans and 600 mL of water per serving. Top up with boiling water as it simmers down and keep everything below MAX. Cook extra servings one at a time."
+      },
+      ingredients: [
+        ingredient("adzuki-beans", "干赤豆", "Dried Adzuki Beans", 40, "g", "staple", { note: "浸泡前重量", noteEn: "weight before soaking" }),
+        ingredient("mini-rice-balls", "无馅小圆子", "Unfilled Mini Glutinous Rice Balls", [50, 60], "g", "staple", { note: "现成冷冻或冷藏", noteEn: "ready-made, frozen or chilled" }),
+        ingredient("rock-sugar", "冰糖或红糖", "Rock Sugar or Brown Sugar", [15, 20], "g", "seasoning"),
+        ingredient("cornflour", "玉米淀粉", "Cornflour", 2, "小勺", "seasoning", { note: "另兑 2 汤匙冷水", noteEn: "mixed with 2 tbsp cold water" }),
+        water(600, "另备开水补锅", "plus extra boiling water to top up"),
+        ingredient("dried-osmanthus", "干桂花", "Dried Osmanthus", null, "", "seasoning", { note: "少许", noteEn: "a pinch", optional: true })
+      ],
+      steps: [
+        step("提前一晚泡豆", "赤豆挑去坏豆，洗净，加足量冷水没过，放冰箱浸泡一夜。第二天倒掉泡豆水，冲洗沥干。", ["adzuki-beans"], [], "冷藏浸泡一夜"),
+        potStep("先大火煮沸", "赤豆和 600 mL 水入锅，用 High Heat 煮沸，保持沸腾 10 分钟。", ["adzuki-beans", "water"], "High Heat 煮沸 10 分钟", [
+          potTimer("赤豆 · 沸腾后计时", 10)
+        ], "水和赤豆都应低于 MAX，豆汤容易起沫，全程看管。"),
+        potStep("转小火煮烂", "转 Low Heat 维持轻微沸腾，煮 60–90 分钟，每隔 15 分钟搅一次底。水面低于豆子就补开水。取几颗用手指或勺背压，一压就成泥才算好。", ["adzuki-beans"], "Low Heat 维持轻微沸腾", [
+          potTimer("赤豆 · 检查软烂", 60, 90)
+        ], "全程有人看管，别煮干。"),
+        potStep("豆子软了再加糖", "加入冰糖或红糖，搅到融化。糖放早了，豆子不容易煮软。喜欢起沙，就用勺背压碎三分之一的豆子。", ["rock-sugar"], "Low Heat · 搅到糖融化"),
+        potStep("下小圆子", "汤太稠就先补 100 mL 左右开水。用 High Heat 煮沸，下小圆子，贴着锅底轻推。全部浮起后再煮 1–2 分钟，包装时间不同就按包装。", ["mini-rice-balls"], "High Heat 复沸 · 包装优先", [
+          potTimer("小圆子 · 复沸后检查", 3, 5)
+        ], "补水和下料后仍须低于 MAX。"),
+        potStep("勾芡，撒桂花", "玉米淀粉和冷水重新搅匀，边搅汤边慢慢倒入，煮约 1 分钟到浓稠透亮。拨到 OFF，盛碗撒桂花，稍凉再吃。", ["cornflour", "dried-osmanthus"], "Low Heat 煮到透亮 · 然后 OFF")
+      ],
+      notes: [
+        "赶时间就用水浸罐头赤豆。取半罐沥干冲洗，加 250 mL 水煮 10 分钟，再从加糖那一步做，全程约 20 分钟。",
+        "英文认准 Adzuki 或 Aduki Beans。Red Kidney Beans 是红腰豆，不能替换。",
+        "玉米淀粉可以换成等量藕粉，口感更滑。想吃酒酿赤豆元宵，关火前加 2 汤匙酒酿。",
+        "勾芡后的汤很烫，小圆子有黏性，小口吃，嚼透再咽，给小孩和老人吃时尤其留意。"
+      ]
+    },
+    {
       id: "mulled-wine",
       zh: "经典圣诞热红酒",
       en: "Classic Christmas Mulled Wine",
