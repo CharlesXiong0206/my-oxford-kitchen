@@ -313,7 +313,7 @@
 
   function mealLabel(entry, includeLunch = false) {
     const meals = entry.meals || [entry.meal];
-    const label = includeLunch && entry.meal === 'Snacks' ? t('Snacks · 小食与甜点', 'Snacks')
+    const label = includeLunch && entry.meal === 'Snacks' && meals.length === 1 ? t('Snacks · 小食与甜点', 'Snacks')
       : includeLunch && entry.lunch ? 'Lunch / Dinner' : meals.join(' / ');
     return `<span class="meal-label ${meals[0].toLowerCase()}">${esc(label)}</span>`;
   }
@@ -384,7 +384,7 @@
       const devices = entry.appliances.flatMap(id => [appliance[id].zh, appliance[id].en]);
       const foods = entry.ingredients.flatMap(ingredient => [ingredient, ...ingredient.choices || [], ...ingredient.components || []]).flatMap(item => [item.zh, item.en]);
       const drinkTerms = entry.drink ? ['饮品', ...entry.drink.tags.flatMap(tag => [tag.zh, tag.en])] : [];
-      const searchable = [entry.zh, entry.en, noodles ? '面食 Noodles' : '', entry.meal === 'Snacks' ? '小食与甜点 小吃 加餐 夜宵 下午茶 snacks' : '', ...drinkTerms, ...(entry.aliases || []), ...(entry.meals || [entry.meal]), entry.lunch ? 'Lunch 午餐' : '',
+      const searchable = [entry.zh, entry.en, noodles ? '面食 Noodles' : '', appliesToMeal(entry, 'Snacks') ? '小食与甜点 小吃 加餐 夜宵 下午茶 snacks' : '', ...drinkTerms, ...(entry.aliases || []), ...(entry.meals || [entry.meal]), entry.lunch ? 'Lunch 午餐' : '',
         ...devices, ...foods, duration(entry), `${entry.minutes.join('–')} min minutes 分钟`].join(' ').toLocaleLowerCase();
       return onlyFavorites || term.every(part => searchable.includes(part));
     });
@@ -452,7 +452,13 @@
   }
 
   function productSourceLink(ingredient, recipeId) {
-    const source = recipeProducts[recipeId]?.[ingredient.id] ?? productSources[ingredient.id];
+    const found = recipeProducts[recipeId]?.[ingredient.id] ?? productSources[ingredient.id];
+    // An ingredient can list several shops. An explicit productUrl still takes priority.
+    const sources = ingredient.productUrl ? [null] : [found].flat();
+    return sources.map(source => productLinkFor(ingredient, source)).join('');
+  }
+
+  function productLinkFor(ingredient, source) {
     const url = ingredient.productUrl ?? source?.url;
     if (!/^https:\/\//i.test(url ?? '')) return '';
     const retailer = (ingredient.productUrl ? ingredient.productRetailer : source?.retailer) ?? 'Tesco';
@@ -609,7 +615,7 @@
   }
 
   function renderFooter() {
-    footer.innerHTML = `<div class="footer-inner"><span class="footer-brand">${icon('brand', 20)} ${name(brand)}</span><p>${t('V2.13', 'Version 2.13')}</p><a href="#/reference/safety">${t('食品安全指南', 'Food safety guide')}</a>${window.KITCHEN_SOURCE_ARCHIVE ? `<a href="${window.KITCHEN_SOURCE_ARCHIVE}" download="Charles_Oxford_Kitchen_V2.13_Source.zip">${t('下载网站源文件', 'Download website source')}</a>` : ''}</div>`;
+    footer.innerHTML = `<div class="footer-inner"><span class="footer-brand">${icon('brand', 20)} ${name(brand)}</span><p>${t('V2.14', 'Version 2.14')}</p><a href="#/reference/safety">${t('食品安全指南', 'Food safety guide')}</a>${window.KITCHEN_SOURCE_ARCHIVE ? `<a href="${window.KITCHEN_SOURCE_ARCHIVE}" download="Charles_Oxford_Kitchen_V2.14_Source.zip">${t('下载网站源文件', 'Download website source')}</a>` : ''}</div>`;
   }
 
   function render() {

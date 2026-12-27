@@ -7,6 +7,9 @@
   const joybuy = (path, zh, en) => ({
     retailer: 'Joybuy', url: `https://${path}`, zh, en,
   });
+  const amazon = (path, zh, en) => ({
+    retailer: 'Amazon', url: `https://www.amazon.co.uk/${path}`, zh, en,
+  });
   const airFryerNote = {
     zh: '该商品的空炸参数以至少 3.8 L 的设备测试。2 L 炸锅的用时仍以实际熟度为准。',
     en: 'The air-fryer instructions were tested on a 3.8 L or larger appliance. For a 2 L air fryer, check doneness when adjusting the timing.',
@@ -21,7 +24,72 @@
   const springOnions = tesco('281035500', 'Bunched Spring Onions 100 g');
   const sugar = tesco('266386106', 'Granulated Sugar 1 kg');
 
+  const whiteSesame = tesco('259652136', 'Sesame Seeds 100 g');
+  const blackSesame = [
+    tesco('309461833', 'Black Sesame Seeds 100 g'),
+    amazon('black-sesame-seeds/s?k=black+sesame+seeds', '选购黑芝麻，如 Yutaka 100 g', 'Browse black sesame seeds, such as Yutaka 100 g'),
+  ];
+  const plainPancake = tesco('264594358', 'Shana Plain Paratha 5 Pack 400 g');
+  // An array lists more than one shop, with the preferred one first.
+  const pancakes = [
+    plainPancake,
+    joybuy('www.joybuy.co.uk/dp/synear-scallion-flavor-pancake-450g/10000007', '思念葱香手抓饼 450 g', 'Synear Scallion Flavor Pancake 450 g'),
+  ];
+  const mozzarella = tesco('257480267', 'Grated Mozzarella 250 g');
+
   window.KITCHEN_RECIPE_PRODUCTS = {
+    'cheese-sausage-rolls': {
+      'frozen-shou-zhua-bing': pancakes,
+      frankfurters: tesco('254273333', 'Herta Classic Frankfurters 10 Pack 350 g'),
+      'grated-mozzarella': mozzarella,
+      eggs,
+      'sesame-seeds': whiteSesame,
+    },
+    'beef-zha-cai-guokui': {
+      'frozen-shou-zhua-bing': pancakes,
+      'beef-mince': {
+        retailer: 'Tesco', url: 'https://www.tesco.com/shop/en-GB/search?query=beef+mince',
+        zh: '选购 Lean Beef Steak Mince 5% Fat 250 g', en: 'Look for Lean Beef Steak Mince 5% Fat 250 g',
+      },
+      'zha-cai': [
+        joybuy('www.joybuy.co.uk/dp/wu-jiang-crisp-refreshing-pickled-mustard/10001972', '乌江鲜脆榨菜 80 g', 'Wujiang Mustard Tuber Slices 80 g'),
+        amazon('Wujiang-Chinese-Pickled-Vegetable-Assortment/dp/B0FBLJF8QB', '乌江榨菜 12 包组合装', 'Wujiang Zha Cai Assortment, 12 packs'),
+      ],
+      'spring-onion': springOnions,
+      'oyster-sauce': tesco('276786384', 'Lee Kum Kee Premium Oyster Sauce 255 g'),
+      'black-pepper': {
+        retailer: 'Tesco', url: 'https://www.tesco.com/shop/en-GB/search?query=black+pepper',
+        zh: '选购 Ground Black Pepper', en: 'Browse ground black pepper',
+      },
+      'sesame-seeds': whiteSesame,
+    },
+    'purple-sweet-potato-cheese-pies': {
+      'frozen-shou-zhua-bing': plainPancake,
+      'purple-sweet-potato': joybuy('www.joybuy.co.uk/dp/perfect-gift-for-chinese-new-year/10002037', '良品铺子小紫薯 100 g', 'Bestore Mini Purple Sweet Potatoes 100 g'),
+      'grated-mozzarella': mozzarella,
+      'condensed-milk': [
+        tesco('258050084', 'Carnation Sweetened Condensed Milk 397 g'),
+        amazon('carnation-squeezy/s?k=carnation+squeezy', '选购 Carnation 炼乳 397 g', 'Browse Carnation condensed milk 397 g'),
+      ],
+      milk: tesco('251314095', 'British Skimmed Milk 568 ml'),
+      eggs,
+      'sesame-seeds': whiteSesame,
+    },
+    'vegetable-cheese-ring': {
+      'frozen-shou-zhua-bing': pancakes,
+      'grated-mozzarella': mozzarella,
+      eggs,
+      'black-sesame-seeds': blackSesame,
+    },
+    'folded-pancake-sandwich': {
+      'frozen-shou-zhua-bing': pancakes,
+      eggs,
+      'cooked-ham': tesco('316177140', 'British Cooked Ham Slices 120 g'),
+      'mozzarella-slices': tesco('309183540', 'Mozzarella Slices 250 g'),
+      spinach: tesco('301219119', 'Baby Spinach 250 g'),
+      tomato: tesco('282997799', 'Salad Tomatoes 6 Pack'),
+      'black-sesame-seeds': blackSesame,
+    },
     'pineapple-beef-skewers': {
       'steak-choice': tesco('308495443', 'Finest Sirloin Steak 227 g'),
       pineapple: tesco('311449005', 'Pineapple Chunks 300 g'),

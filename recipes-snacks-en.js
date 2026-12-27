@@ -83,6 +83,68 @@
         "Air-frying from frozen gives a drier, crisper wrapper. For softer skins, boil through first and crisp briefly."
       ]
     },
+    "beef-zha-cai-guokui": {
+      steps: [
+        { title: "Mix the beef filling", text: "Rinse the zha cai, squeeze dry and chop. Finely slice the spring onion. Stir the beef with the soy sauce, oyster sauce, black pepper and water in one direction until sticky, then mix in the zha cai and spring onion." },
+        { title: "Fill, fold and press", text: "Leave the pancake at room temperature for 3–5 minutes until it bends. Cut in half and put half the filling on each piece, leaving a 1.5 cm border. Fold into wedges and pinch firmly to seal. Press on parchment to about 1.5 cm thick, dampen the tops and scatter with sesame seeds." },
+        { title: "Cook the first side", text: "Preheat the air fryer to 200°C for 3 minutes. Lower in the guokui on their parchment and cook for 10 minutes.", setting: "200°C · 10 min", timers: ["Turn the guokui"] },
+        { title: "Turn and check the beef", text: "Turn and cook for another 6–10 minutes, dropping to 180°C if they brown too fast. With a clean probe, the thickest part should reach 75°C for 30 seconds. Without one, cut one open and check that the filling is piping hot with no pink. Cook longer if needed.", setting: "200°C · 6–10 min more", timers: ["Check the centre of the filling"] }
+      ],
+      notes: [
+        "Go easy on the filling. If the guokui are too thick, the pastry burns before the beef is cooked.",
+        "Times are estimates for a 2 L air fryer. Start checking at the shortest time on your first try."
+      ]
+    },
+    "vegetable-cheese-ring": {
+      steps: [
+        { title: "Cook and dry the vegetables", text: "Microwave the frozen vegetables thoroughly as directed on the pack. Drain 50 g and pat dry with kitchen paper. Chop any large pieces.", setting: "Microwave · follow the pack" },
+        { title: "Mark the centre and add the filling", text: "Leave the pancake at room temperature for 3–5 minutes, then lay it on parchment. Stand an upturned cup about 7 cm across in the middle. Arrange the vegetables around it in a ring about 3 cm wide and cover with the mozzarella." },
+        { title: "Remove the cup, cut and fold", text: "Take the cup away. It must not go in the air fryer. Make four cuts across the empty centre to give eight small triangles. Fold each one out over the filling, then fold the outer edge in and pinch it to the tips. Brush with egg and scatter with black sesame seeds." },
+        { title: "Bake until golden", text: "Preheat the air fryer to 180°C for 3 minutes. Lower in the ring on its parchment and bake for 12–15 minutes without turning. If the base is soft, carefully slide out the paper and give it 2 minutes more. Cool slightly, as the cheese is very hot.", setting: "180°C · 12–15 min", timers: ["Check the colour and base"] }
+      ],
+      notes: [
+        "Dry the vegetables well or the base will turn soft.",
+        "Times are estimates for a 2 L air fryer. Start checking at the shortest time on your first try."
+      ]
+    },
+    "folded-pancake-sandwich": {
+      steps: [
+        { title: "Cook the egg and dry the vegetables", text: "Beat the egg and save 1 tsp for brushing. Pour the rest into a flat-bottomed microwave-safe bowl and heat in 20–30 second bursts until fully set. Pat the spinach and tomato dry with kitchen paper.", setting: "20–30 sec bursts · until fully set" },
+        { title: "Make one cut and fill four quarters", text: "Leave the pancake at room temperature for 3–5 minutes. Cut once from the centre straight down to the edge. Picture four quarters. Working clockwise from the bottom left, add the egg, the ham, the cheese, then the spinach and tomato. Leave a 1 cm border." },
+        { title: "Fold three times and seal", text: "Fold the bottom-left quarter up, then across to the right, then down to make a thick wedge. Pinch the outer edge, brush with the saved egg and scatter with black sesame seeds." },
+        { title: "Cook the first side", text: "Preheat the air fryer to 180°C for 3 minutes. Add the sandwich and cook for 10 minutes.", setting: "180°C · 10 min", timers: ["Turn the sandwich"] },
+        { title: "Turn and check the inner layers", text: "Turn and cook for another 6–10 minutes. Lift a fold and check that the inner pastry is cooked and no longer sticky. If it is, cook for 2 minutes more at a time.", setting: "180°C · 6–10 min more", timers: ["Check the inner layers"] }
+      ],
+      notes: [
+        "Cooked chicken breast or well-drained tinned tuna also work. Do not use raw meat, because the four layers of pastry stop the centre cooking through.",
+        "Times are estimates for a 2 L air fryer. Start checking at the shortest time on your first try."
+      ]
+    },
+    "cheese-sausage-rolls": {
+      steps: [
+        { title: "Cut the pancake and dry the sausages", text: "Leave the pancake at room temperature for 3–5 minutes until it bends, then cut it into two half-moons. Pat the frankfurters dry with kitchen paper." },
+        { title: "Add the filling and roll", text: "Lay 20 g of mozzarella and one frankfurter along the straight edge of each half, leaving about 2 cm at both ends. Fold in the ends, roll up tightly from the straight edge and pinch the seam." },
+        { title: "Brush and cook the first side", text: "Preheat the air fryer to 180°C for 3 minutes. Place the rolls seam-side down, brush with egg and scatter with sesame seeds. Cook for 6 minutes.", setting: "180°C · 6 min", timers: ["Turn the rolls"] },
+        { title: "Turn and cook until golden", text: "Turn and cook for another 4–6 minutes until golden, with no raw pastry at the seam and the sausage hot throughout. Cool slightly, as the cheese is very hot.", setting: "180°C · 4–6 min more", timers: ["Check the colour and seam"] }
+      ],
+      notes: [
+        "Buy cooked frankfurters. British pork sausages and chipolatas are usually raw and need cooking through before you roll them.",
+        "Times are estimates for a 2 L air fryer. Start checking at the shortest time on your first try."
+      ]
+    },
+    "purple-sweet-potato-cheese-pies": {
+      steps: [
+        { title: "Mash the sweet potato", text: "Warm the purple sweet potato in a microwave-safe bowl for 20–30 seconds. Mash with the condensed milk, then add the milk a little at a time until the mash holds its shape. Leave to cool.", setting: "Microwave · 20–30 sec" },
+        { title: "Fill, fold and seal", text: "Leave the pancake at room temperature for 3–5 minutes and cut in half. On one side of each piece, layer mozzarella, mash and more mozzarella, leaving a 1.5 cm border. Fold into wedges, press the edges with a fork and prick the tops two or three times." },
+        { title: "Brush and cook the first side", text: "Preheat the air fryer to 180°C for 3 minutes. Add the pies, brush with egg and scatter with sesame seeds. Cook for 8 minutes.", setting: "180°C · 8 min", timers: ["Turn the pies"] },
+        { title: "Turn, crisp and rest", text: "Turn and cook for another 4–7 minutes until golden on both sides. Rest for 3 minutes before eating, as the filling is very hot.", setting: "180°C · 4–7 min more", timers: ["Check both sides"] }
+      ],
+      notes: [
+        "Ready-to-eat purple sweet potato is usually sweetened already, so there is no extra sugar. Taste the mash before adding all the condensed milk.",
+        "If you cannot find it, dice an ordinary Tesco sweet potato and microwave until soft. It holds more water, so leave out the milk.",
+        "Times are estimates for a 2 L air fryer. Start checking at the shortest time on your first try."
+      ]
+    },
     "fermented-rice-mini-tangyuan": {
       steps: [
         { title: "Boil the water", text: "Bring 300 mL of water to the boil on High Heat. Rinse the goji berries if using.", setting: "High Heat to the boil" },

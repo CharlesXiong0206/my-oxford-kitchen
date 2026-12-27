@@ -1,6 +1,6 @@
 'use strict';
 
-const VERSION = 'oxford-kitchen-v2.13';
+const VERSION = 'oxford-kitchen-v2.14';
 const OFFLINE_ASSETS = [
   './', './style.css', './palettes.css', './features.css', './data.js', './product-sources.js', './safety-review.js',
   './meal-tools.js', './cooking.js', './app.js', './manifest.webmanifest',
@@ -22,6 +22,11 @@ const OFFLINE_ASSETS = [
   './assets/sweet-corn-pancake.webp',
   './assets/fermented-rice-mini-tangyuan.webp', './assets/red-bean-mini-tangyuan.webp',
   './assets/korean-sweet-chilli-fried-chicken.webp', './assets/air-fryer-dumplings.webp',
+  './assets/cheese-sausage-rolls.webp',
+  './assets/beef-zha-cai-guokui.webp',
+  './assets/purple-sweet-potato-cheese-pies.webp',
+  './assets/vegetable-cheese-ring.webp',
+  './assets/folded-pancake-sandwich.webp',
 ];
 const scope = new URL(self.registration.scope);
 // Static hosting redirects index.html to the root. Cache the canonical

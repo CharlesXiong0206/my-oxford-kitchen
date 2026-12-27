@@ -1172,6 +1172,127 @@
       ]
     },
     {
+      id: "beef-zha-cai-guokui",
+      zh: "牛肉榨菜锅盔",
+      en: "Beef & Zha Cai Guokui",
+      aliases: ["手抓饼锅盔", "牛肉锅盔", "空气炸锅手抓饼", "牛肉馅饼", "Guokui", "Chinese beef flatbread", "Paratha beef pie"],
+      meal: "Brunch",
+      meals: ["Brunch", "Dinner"],
+      minutes: [28, 32],
+      appliances: ["air"],
+      profile: {
+        zh: "简单 · 准备 12 分钟 · 烘烤 16–20 分钟 · 做 2 个",
+        en: "Easy · 12 min prep · 16–20 min cooking · makes 2"
+      },
+      intro: "手抓饼对折包住牛肉、榨菜和葱花，压薄后烤到酥脆。榨菜咸鲜爽脆，不用另外加盐。",
+      introEn: "Flaky pancake folded around beef, spring onion and crunchy pickled mustard stem, then pressed flat and air-fried until crisp. The zha cai brings all the salt it needs.",
+      photoCaption: { zh: "成品示意 · AI 绘制插画", en: "Serving suggestion · AI-drawn illustration" },
+      airBatch: {
+        zh: "2 L 炸篮单层摆放，两个锅盔之间留缝，放不下就分两批。烘焙纸要用食物压住，预热时别单独放纸。",
+        en: "Lay the guokui in one layer in the 2 L basket with a gap between them, or cook one at a time. Weigh parchment down with food and never preheat with loose paper."
+      },
+      ingredients: [
+        ingredient("frozen-shou-zhua-bing", "冷冻手抓饼皮", "Frozen Flaky Pancake or Plain Paratha", 1, "张", "staple", { note: "原味或葱香味", noteEn: "plain or spring onion" }),
+        ingredient("beef-mince", "牛肉末", "Beef Mince", 120, "g", "protein"),
+        ingredient("zha-cai", "榨菜", "Zha Cai (Pickled Mustard Stem)", 25, "g", "produce", { note: "切碎", noteEn: "chopped" }),
+        ingredient("spring-onion", "小葱", "Spring Onion", 1, "根", "produce"),
+        ingredient("light-soy-sauce", "生抽", "Light Soy Sauce", 1, "小勺", "seasoning"),
+        ingredient("oyster-sauce", "蚝油", "Oyster Sauce", 1, "小勺", "seasoning"),
+        ingredient("black-pepper", "黑胡椒", "Black Pepper", 0.25, "小勺", "seasoning"),
+        water(15, "1 大勺，拌馅用", "1 tbsp, for the filling"),
+        ingredient("sesame-seeds", "白芝麻", "White Sesame Seeds", null, "", "seasoning", { note: "少许", noteEn: "a pinch", optional: true })
+      ],
+      steps: [
+        step("调牛肉榨菜馅", "榨菜冲洗后挤干切碎，小葱切葱花。牛肉末加生抽、蚝油、黑胡椒和清水，顺一个方向搅到发黏，再拌入榨菜和葱花。", ["beef-mince", "zha-cai", "spring-onion", "light-soy-sauce", "oyster-sauce", "black-pepper", "water"]),
+        step("包馅，压薄", "饼皮室温放 3–5 分钟，能弯折就行。对半切开，每半放一半馅，边缘留 1.5 cm。对折成扇形并捏紧，放在烘焙纸上轻压到约 1.5 cm 厚。表面抹少许水，撒白芝麻。", ["frozen-shou-zhua-bing", "sesame-seeds"]),
+        step("先烤一面", "空气炸锅 200°C 预热 3 分钟。连纸放入锅盔，烤 10 分钟。", [], ["air"], "200°C · 10 分钟", [timer("锅盔翻面", 600)]),
+        step("翻面，检查肉馅", "翻面再烤 6–10 分钟，颜色太深就降到 180°C。用干净探针测最厚处，中心应达到 75°C 并保持 30 秒。没有温度计就切开看，肉馅要滚烫、没有粉色。未熟就继续烤。", [], ["air"], "200°C · 再烤 6–10 分钟", [timer("检查肉馅中心", 360, 600)])
+      ],
+      notes: [
+        "馅别贪多。包得太厚，饼皮烤焦了里面还没熟。",
+        "时间按 2 L 炸锅估算，第一次做从最短时间开始检查。"
+      ]
+    },
+    {
+      id: "vegetable-cheese-ring",
+      zh: "蔬菜芝士杯子饼",
+      en: "Vegetable & Cheese Pancake Ring",
+      aliases: ["手抓饼花环", "芝士蔬菜饼", "杯子饼", "空气炸锅手抓饼", "爆浆芝士饼", "Paratha cheese ring"],
+      meal: "Brunch",
+      meals: ["Brunch", "Snacks"],
+      minutes: [22, 25],
+      appliances: ["air", "micro"],
+      profile: {
+        zh: "简单 · 准备 10 分钟 · 烘烤 12–15 分钟",
+        en: "Easy · 10 min prep · 12–15 min cooking"
+      },
+      intro: "用杯子在手抓饼中间压出位置，围一圈蔬菜和芝士，再把切开的饼皮翻出来，做成一个会拉丝的花环。",
+      introEn: "Use a cup as a guide to ring a flaky pancake with vegetables and mozzarella, then fold the cut centre outwards into a golden, stretchy wreath.",
+      photoCaption: { zh: "成品示意 · AI 绘制插画", en: "Serving suggestion · AI-drawn illustration" },
+      airBatch: {
+        zh: "2 L 炸篮一次烤一个。外缘向内折，成品才放得进去。烘焙纸要用食物压住，预热时别单独放纸。",
+        en: "Bake one ring at a time in the 2 L basket. Folding the outer edge inwards helps it fit. Weigh parchment down with food and never preheat with loose paper."
+      },
+      ingredients: [
+        ingredient("frozen-shou-zhua-bing", "冷冻手抓饼皮", "Frozen Flaky Pancake or Plain Paratha", 1, "张", "staple", { note: "原味或葱香味", noteEn: "plain or spring onion" }),
+        ingredient("mixed-vegetables", "冷冻混合蔬菜粒", "Frozen Mixed Vegetables", 50, "g", "produce"),
+        ingredient("grated-mozzarella", "马苏里拉芝士碎", "Grated Mozzarella", 60, "g", "dairy"),
+        ingredient("eggs", "鸡蛋", "Eggs", null, "", "dairy", { note: "打散，少许刷面", noteEn: "beaten, a little for brushing" }),
+        ingredient("black-sesame-seeds", "黑芝麻", "Black Sesame Seeds", null, "", "seasoning", { note: "少许", noteEn: "a pinch", optional: true })
+      ],
+      steps: [
+        step("煮熟蔬菜，吸干水分", "冷冻蔬菜按包装用微波炉彻底加热，取 50 g 沥水，再用厨房纸吸干。大块的切成小粒。", ["mixed-vegetables"], ["micro"], "微波按包装"),
+        step("用杯子定位，铺馅", "饼皮室温放 3–5 分钟后铺在烘焙纸上。中央倒扣一个口径约 7 cm 的杯子，紧贴杯子铺一圈约 3 cm 宽的蔬菜，再盖上芝士碎。", ["frozen-shou-zhua-bing", "mixed-vegetables", "grated-mozzarella"]),
+        step("拿走杯子，切八瓣翻折", "先把杯子拿走，不能放进炸锅。在中间空出的饼皮上切“米”字，得到八个小三角。逐个向外翻，盖住馅料，再把饼的外缘向内折，和尖角捏合。刷蛋液，撒黑芝麻。", ["eggs", "black-sesame-seeds"]),
+        step("烤到金黄拉丝", "空气炸锅 180°C 预热 3 分钟。连纸放入，烤 12–15 分钟，不翻面。底部偏软就小心抽掉纸，再烤 2 分钟。稍凉再吃，芝士很烫。", [], ["air"], "180°C · 12–15 分钟", [timer("检查上色和饼底", 720, 900)])
+      ],
+      notes: [
+        "蔬菜一定要吸干，不然饼底容易发软。",
+        "时间按 2 L 炸锅估算，第一次做从最短时间开始检查。"
+      ]
+    },
+    {
+      id: "folded-pancake-sandwich",
+      zh: "手抓饼三明治",
+      en: "Folded Flaky Pancake Sandwich",
+      aliases: ["折叠手抓饼", "手抓饼口袋三明治", "空气炸锅手抓饼", "火腿芝士手抓饼", "Paratha sandwich", "Folded wrap"],
+      meal: "Brunch",
+      meals: ["Brunch", "Dinner"],
+      minutes: [26, 30],
+      appliances: ["air", "micro"],
+      profile: {
+        zh: "简单 · 准备 10 分钟 · 烘烤 16–20 分钟",
+        en: "Easy · 10 min prep · 16–20 min cooking"
+      },
+      intro: "在手抓饼上切一刀，四份馅料各占一格，再依次折成厚厚的扇形。外皮酥脆，鸡蛋、火腿和芝士层层分明。",
+      introEn: "One cut and three folds turn a flaky pancake into a layered pocket of egg, ham, cheese and spinach with a crisp golden shell.",
+      photoCaption: { zh: "成品示意 · AI 绘制插画", en: "Serving suggestion · AI-drawn illustration" },
+      airBatch: {
+        zh: "2 L 炸篮一次烤一个。饼皮叠了四层，多人份分批烤，不要叠放。",
+        en: "Bake one sandwich at a time in the 2 L basket. The pancake is four layers thick, so cook extra portions in batches and do not stack them."
+      },
+      ingredients: [
+        ingredient("frozen-shou-zhua-bing", "冷冻手抓饼皮", "Frozen Flaky Pancake or Plain Paratha", 1, "张", "staple", { note: "原味或葱香味", noteEn: "plain or spring onion" }),
+        ingredient("eggs", "鸡蛋", "Eggs", 1, "个", "dairy", { note: "留少许蛋液刷面", noteEn: "save a little for brushing" }),
+        ingredient("cooked-ham", "熟火腿", "Cooked Ham", 1, "片", "protein"),
+        ingredient("mozzarella-slices", "马苏里拉芝士片", "Mozzarella Slices", 1, "片", "dairy"),
+        ingredient("spinach", "嫩菠菜", "Baby Spinach", 10, "g", "produce"),
+        ingredient("tomato", "番茄", "Tomato", 2, "片", "produce", { note: "切薄片，去籽", noteEn: "thinly sliced, seeds removed" }),
+        ingredient("black-sesame-seeds", "黑芝麻", "Black Sesame Seeds", null, "", "seasoning", { note: "少许", noteEn: "a pinch", optional: true })
+      ],
+      steps: [
+        step("做蛋皮，备好蔬菜", "鸡蛋打散，留 1 小勺刷面。其余倒进平底微波碗，每次加热 20–30 秒，直到完全凝固。菠菜和番茄用厨房纸吸干。", ["eggs", "spinach", "tomato"], ["micro"], "每次 20–30 秒 · 至全熟"),
+        step("切一刀，四格铺料", "饼皮室温放 3–5 分钟。从圆心向正下方切一刀，只切到边缘。把饼看成四格，从左下开始顺时针放蛋皮、火腿、芝士，最后一格放菠菜和番茄，边缘留 1 cm。", ["frozen-shou-zhua-bing", "eggs", "cooked-ham", "mozzarella-slices", "spinach", "tomato"]),
+        step("折三次，捏紧边缘", "左下格向上折，再向右折，最后向下折，叠成扇形。捏紧外缘，刷上留好的蛋液，撒黑芝麻。", ["eggs", "black-sesame-seeds"]),
+        step("先烤一面", "空气炸锅 180°C 预热 3 分钟，放入三明治烤 10 分钟。", [], ["air"], "180°C · 10 分钟", [timer("三明治翻面", 600)]),
+        step("翻面，检查夹层", "翻面再烤 6–10 分钟。拨开折边看一下，里层饼皮应该熟透、不发黏。还黏就每次加 2 分钟。", [], ["air"], "180°C · 再烤 6–10 分钟", [timer("检查里层饼皮", 360, 600)])
+      ],
+      notes: [
+        "馅料可以换成熟鸡胸肉或沥干的罐头金枪鱼。不要放生肉，四层饼皮会让中心很难熟透。",
+        "时间按 2 L 炸锅估算，第一次做从最短时间开始检查。"
+      ]
+    },
+    {
       id: "yangzhou-fried-rice",
       zh: "扬州炒饭",
       en: "Yangzhou Fried Rice",
@@ -1532,6 +1653,85 @@
       notes: [
         "Joybuy 可搜中式速冻水饺，Tesco 可搜 Gyoza 或 Frozen Dumplings。看清包装标的是总时长还是单面时间，只有水煮说明的饺子要先煮熟。",
         "直接烤的饺子皮偏干脆。喜欢软一点，先煮熟再短时烤脆更合适。"
+      ]
+    },
+    {
+      id: "cheese-sausage-rolls",
+      zh: "芝士火腿棒",
+      en: "Cheesy Sausage Pancake Rolls",
+      aliases: ["芝士热狗棒", "手抓饼火腿肠卷", "手抓饼烤肠", "空气炸锅手抓饼", "Cheese hot dog rolls", "Paratha sausage rolls"],
+      meal: "Snacks",
+      meals: ["Snacks", "Brunch"],
+      minutes: [18, 20],
+      appliances: ["air"],
+      profile: {
+        zh: "简单 · 准备 8 分钟 · 烘烤 10–12 分钟 · 做 2 根",
+        en: "Easy · 8 min prep · 10–12 min cooking · makes 2"
+      },
+      intro: "半张手抓饼卷一根火腿肠和一把芝士，烤到层层起酥。咸香酥脆，一口咬下去还能拉丝。",
+      introEn: "Half a flaky pancake wrapped around a frankfurter and a handful of mozzarella. It bakes into crisp, buttery layers with a melting middle.",
+      photoCaption: { zh: "成品示意 · AI 绘制插画", en: "Serving suggestion · AI-drawn illustration" },
+      airBatch: {
+        zh: "2 L 炸篮单层放 2 根，接缝朝下，中间留缝。肠太长就切短，两端别顶住篮壁。",
+        en: "Lay two rolls seam-side down in the 2 L basket with a gap between them. Trim long sausages so the ends do not press against the sides."
+      },
+      ingredients: [
+        ingredient("frozen-shou-zhua-bing", "冷冻手抓饼皮", "Frozen Flaky Pancake or Plain Paratha", 1, "张", "staple", { note: "原味或葱香味", noteEn: "plain or spring onion" }),
+        ingredient("frankfurters", "熟火腿肠（Frankfurter）", "Cooked Frankfurters", 2, "根", "protein"),
+        ingredient("grated-mozzarella", "马苏里拉芝士碎", "Grated Mozzarella", 40, "g", "dairy"),
+        ingredient("eggs", "鸡蛋", "Eggs", null, "", "dairy", { note: "打散，少许刷面", noteEn: "beaten, a little for brushing" }),
+        ingredient("sesame-seeds", "白芝麻", "White Sesame Seeds", null, "", "seasoning", { note: "少许", noteEn: "a pinch", optional: true })
+      ],
+      steps: [
+        step("切饼，擦干火腿肠", "饼皮室温放 3–5 分钟，能弯折就行，对半切成两个半圆。火腿肠用厨房纸擦干。", ["frozen-shou-zhua-bing", "frankfurters"]),
+        step("放芝士和肠，卷紧", "每个半圆沿直边放 20 g 芝士和 1 根火腿肠，两端各留约 2 cm。先把两端向内折，再从直边卷紧，捏牢接缝。", ["frozen-shou-zhua-bing", "frankfurters", "grated-mozzarella"]),
+        step("刷蛋液，先烤一面", "空气炸锅 180°C 预热 3 分钟。接缝朝下放入炸篮，刷蛋液，撒白芝麻，烤 6 分钟。", ["eggs", "sesame-seeds"], ["air"], "180°C · 6 分钟", [timer("火腿棒翻面", 360)]),
+        step("翻面烤到金黄", "翻面再烤 4–6 分钟，到表面金黄、接缝处没有生面感，中间的肠也要热透。稍凉再吃，芝士很烫。", [], ["air"], "180°C · 再烤 4–6 分钟", [timer("检查上色和接缝", 240, 360)])
+      ],
+      notes: [
+        "要买熟的 Frankfurter。英国常见的 Pork Sausages 和 Chipolatas 是生的，得先彻底做熟再卷。",
+        "时间按 2 L 炸锅估算，第一次做从最短时间开始检查。"
+      ]
+    },
+    {
+      id: "purple-sweet-potato-cheese-pies",
+      zh: "紫薯芝士饼",
+      en: "Purple Sweet Potato & Cheese Pies",
+      aliases: ["紫薯手抓饼", "紫薯爆浆芝士饼", "芝士紫薯派", "空气炸锅手抓饼", "甜品", "Ube cheese paratha"],
+      meal: "Snacks",
+      meals: ["Snacks", "Brunch"],
+      minutes: [25, 28],
+      appliances: ["air", "micro"],
+      profile: {
+        zh: "简单 · 准备 10–13 分钟 · 烘烤 12–15 分钟 · 做 2 个",
+        en: "Easy · 10–13 min prep · 12–15 min cooking · makes 2"
+      },
+      intro: "香甜的紫薯泥夹在两层芝士中间，外面是烤酥的手抓饼。用现成的即食紫薯，不用蒸也不用削皮。",
+      introEn: "Sweet purple potato mash between two layers of mozzarella, baked in crisp flaky pancake. Ready-to-eat potatoes save the peeling and steaming.",
+      photoCaption: { zh: "成品示意 · AI 绘制插画", en: "Serving suggestion · AI-drawn illustration" },
+      airBatch: {
+        zh: "2 L 炸篮单层放 2 个扇形小饼，中间留缝。两张整饼对盖的做法通常放不进小炸篮。",
+        en: "Lay the two wedge-shaped pies in one layer in the 2 L basket with a gap between them. A full-size pie made from two whole pancakes is unlikely to fit."
+      },
+      ingredients: [
+        ingredient("frozen-shou-zhua-bing", "冷冻手抓饼皮", "Frozen Flaky Pancake or Plain Paratha", 1, "张", "staple", { note: "选原味", noteEn: "choose plain" }),
+        ingredient("purple-sweet-potato", "即食紫薯", "Ready-to-Eat Purple Sweet Potato", 100, "g", "produce"),
+        ingredient("grated-mozzarella", "马苏里拉芝士碎", "Grated Mozzarella", 50, "g", "dairy"),
+        ingredient("condensed-milk", "炼乳", "Condensed Milk", 2, "小勺", "seasoning"),
+        ingredient("milk", "牛奶", "Milk", [15, 30], "ml", "dairy"),
+        ingredient("eggs", "鸡蛋", "Eggs", null, "", "dairy", { note: "打散，少许刷面", noteEn: "beaten, a little for brushing" }),
+        ingredient("sesame-seeds", "白芝麻", "White Sesame Seeds", null, "", "seasoning", { note: "少许", noteEn: "a pinch", optional: true })
+      ],
+      steps: [
+        step("压紫薯泥", "紫薯放进微波碗，加热 20–30 秒，加炼乳压成泥。牛奶一点点加，调到能成团、不流动，放凉备用。", ["purple-sweet-potato", "condensed-milk", "milk"], ["micro"], "微波 20–30 秒"),
+        step("铺馅，对折封口", "饼皮室温放 3–5 分钟，对半切开。每半的一侧依次铺芝士、紫薯泥、芝士，边缘留 1.5 cm。对折成扇形，用叉子压紧边缘，表面扎 2–3 个小孔。", ["frozen-shou-zhua-bing", "grated-mozzarella"]),
+        step("刷蛋液，先烤一面", "空气炸锅 180°C 预热 3 分钟。放入小饼，刷蛋液，撒白芝麻，烤 8 分钟。", ["eggs", "sesame-seeds"], ["air"], "180°C · 8 分钟", [timer("紫薯饼翻面", 480)]),
+        step("翻面烤酥，稍放再吃", "翻面再烤 4–7 分钟，到两面金黄。取出静置 3 分钟，里面的芝士和薯泥很烫。", [], ["air"], "180°C · 再烤 4–7 分钟", [timer("检查两面上色", 240, 420)])
+      ],
+      notes: [
+        "即食紫薯通常已经加糖，所以没有另放白糖。先尝一口薯泥，再决定炼乳放多少。",
+        "买不到紫薯，就用 Tesco 的普通红薯，切小块微波到软。红薯水分多，不要加牛奶。",
+        "时间按 2 L 炸锅估算，第一次做从最短时间开始检查。"
       ]
     },
     {
