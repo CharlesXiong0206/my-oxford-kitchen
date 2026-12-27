@@ -1186,7 +1186,6 @@
       },
       intro: "手抓饼对折包住牛肉、榨菜和葱花，压薄后烤到酥脆。榨菜咸鲜爽脆，不用另外加盐。",
       introEn: "Flaky pancake folded around beef, spring onion and crunchy pickled mustard stem, then pressed flat and air-fried until crisp. The zha cai brings all the salt it needs.",
-      photoCaption: { zh: "成品示意 · AI 绘制插画", en: "Serving suggestion · AI-drawn illustration" },
       airBatch: {
         zh: "2 L 炸篮单层摆放，两个锅盔之间留缝，放不下就分两批。烘焙纸要用食物压住，预热时别单独放纸。",
         en: "Lay the guokui in one layer in the 2 L basket with a gap between them, or cook one at a time. Weigh parchment down with food and never preheat with loose paper."
@@ -1228,7 +1227,6 @@
       },
       intro: "用杯子在手抓饼中间压出位置，围一圈蔬菜和芝士，再把切开的饼皮翻出来，做成一个会拉丝的花环。",
       introEn: "Use a cup as a guide to ring a flaky pancake with vegetables and mozzarella, then fold the cut centre outwards into a golden, stretchy wreath.",
-      photoCaption: { zh: "成品示意 · AI 绘制插画", en: "Serving suggestion · AI-drawn illustration" },
       airBatch: {
         zh: "2 L 炸篮一次烤一个。外缘向内折，成品才放得进去。烘焙纸要用食物压住，预热时别单独放纸。",
         en: "Bake one ring at a time in the 2 L basket. Folding the outer edge inwards helps it fit. Weigh parchment down with food and never preheat with loose paper."
@@ -1266,7 +1264,6 @@
       },
       intro: "在手抓饼上切一刀，四份馅料各占一格，再依次折成厚厚的扇形。外皮酥脆，鸡蛋、火腿和芝士层层分明。",
       introEn: "One cut and three folds turn a flaky pancake into a layered pocket of egg, ham, cheese and spinach with a crisp golden shell.",
-      photoCaption: { zh: "成品示意 · AI 绘制插画", en: "Serving suggestion · AI-drawn illustration" },
       airBatch: {
         zh: "2 L 炸篮一次烤一个。饼皮叠了四层，多人份分批烤，不要叠放。",
         en: "Bake one sandwich at a time in the 2 L basket. The pancake is four layers thick, so cook extra portions in batches and do not stack them."
@@ -1670,7 +1667,6 @@
       },
       intro: "半张手抓饼卷一根火腿肠和一把芝士，烤到层层起酥。咸香酥脆，一口咬下去还能拉丝。",
       introEn: "Half a flaky pancake wrapped around a frankfurter and a handful of mozzarella. It bakes into crisp, buttery layers with a melting middle.",
-      photoCaption: { zh: "成品示意 · AI 绘制插画", en: "Serving suggestion · AI-drawn illustration" },
       airBatch: {
         zh: "2 L 炸篮单层放 2 根，接缝朝下，中间留缝。肠太长就切短，两端别顶住篮壁。",
         en: "Lay two rolls seam-side down in the 2 L basket with a gap between them. Trim long sausages so the ends do not press against the sides."
@@ -1708,7 +1704,6 @@
       },
       intro: "香甜的紫薯泥夹在两层芝士中间，外面是烤酥的手抓饼。用现成的即食紫薯，不用蒸也不用削皮。",
       introEn: "Sweet purple potato mash between two layers of mozzarella, baked in crisp flaky pancake. Ready-to-eat potatoes save the peeling and steaming.",
-      photoCaption: { zh: "成品示意 · AI 绘制插画", en: "Serving suggestion · AI-drawn illustration" },
       airBatch: {
         zh: "2 L 炸篮单层放 2 个扇形小饼，中间留缝。两张整饼对盖的做法通常放不进小炸篮。",
         en: "Lay the two wedge-shaped pies in one layer in the 2 L basket with a gap between them. A full-size pie made from two whole pancakes is unlikely to fit."

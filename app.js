@@ -615,7 +615,7 @@
   }
 
   function renderFooter() {
-    footer.innerHTML = `<div class="footer-inner"><span class="footer-brand">${icon('brand', 20)} ${name(brand)}</span><p>${t('V2.14', 'Version 2.14')}</p><a href="#/reference/safety">${t('食品安全指南', 'Food safety guide')}</a>${window.KITCHEN_SOURCE_ARCHIVE ? `<a href="${window.KITCHEN_SOURCE_ARCHIVE}" download="Charles_Oxford_Kitchen_V2.14_Source.zip">${t('下载网站源文件', 'Download website source')}</a>` : ''}</div>`;
+    footer.innerHTML = `<div class="footer-inner"><span class="footer-brand">${icon('brand', 20)} ${name(brand)}</span><p>${t('V2.15', 'Version 2.15')}</p><a href="#/reference/safety">${t('食品安全指南', 'Food safety guide')}</a>${window.KITCHEN_SOURCE_ARCHIVE ? `<a href="${window.KITCHEN_SOURCE_ARCHIVE}" download="Charles_Oxford_Kitchen_V2.15_Source.zip">${t('下载网站源文件', 'Download website source')}</a>` : ''}</div>`;
   }
 
   function render() {
