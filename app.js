@@ -334,10 +334,6 @@
     return t(`约 ${span} 分钟`, `About ${span} min`);
   }
 
-  function cost(entry) {
-    return isEnglish() ? entry.cost.replace('/餐', ' per serving') : entry.cost;
-  }
-
   function favoriteButton(entry, showText = false) {
     const saved = state.favorites.includes(entry.id);
     const label = saved ? t(`取消收藏${entry.zh}`, `Remove ${entry.en} from favourites`) : t(`收藏${entry.zh}`, `Add ${entry.en} to favourites`);
@@ -355,7 +351,7 @@
       <div class="card-body">
         <h3>${esc(name(entry))}</h3>
         ${isEnglish() ? '' : `<p class="english-name" lang="en">${esc(entry.en)}</p>`}
-        <div class="card-meta"><span>${icon('clock', 18)}${duration(time)} ${time.timeNote ? `<small>${esc(time.timeNote)}</small>` : ''}</span>${entry.cost ? `<span class="cost-label">${esc(cost(entry))}</span>` : ''}</div>
+        <div class="card-meta"><span>${icon('clock', 18)}${duration(time)} ${time.timeNote ? `<small>${esc(time.timeNote)}</small>` : ''}</span></div>
         ${entry.appliances.length ? `<div class="device-list">${entry.appliances.map(applianceLabel).join('')}</div>` : ''}
         <a class="card-link" href="#/recipe/${esc(entry.id)}" aria-label="${esc(t(`查看${entry.zh}菜谱`, `View recipe for ${entry.en}`))}">${t('查看菜谱', 'View recipe')}</a>
       </div>
@@ -368,8 +364,7 @@
       if (onlyFavorites && !state.favorites.includes(entry.id)) return false;
       const noodles = noodleRecipes.has(entry.id);
       if (!onlyFavorites && filter.meal !== 'all') {
-        const matches = filter.meal === 'noodles' ? noodles : appliesToMeal(entry, filter.meal);
-        if (!matches) return false;
+        if (!appliesToMeal(entry, filter.meal)) return false;
       }
       if (!onlyFavorites && filter.appliance) {
         const matchesEquipment = filter.appliance === 'no-cook'
@@ -434,7 +429,7 @@
         <label class="filter-select"><span class="sr-only">${t('按制作时间筛选', 'Filter by time')}</span><select data-change="filter-time"><option value="">${t('全部用时', 'Any time')}</option>${[10, 20, 30, 45].map(minutes => `<option value="${minutes}" ${String(minutes) === filter.time ? 'selected' : ''}>${t(`${minutes} 分钟内`, `Up to ${minutes} min`)}</option>`).join('')}</select></label>
       </div>
     </div>
-    <div class="catalog-tags" role="group" aria-label="${t('按餐别或面食筛选', 'Filter by meal or noodles')}">${[['all', t('全部菜谱', 'All recipes')], ['Brunch', 'Brunch'], ['Dinner', 'Dinner'], ['Snacks', 'Snacks'], ['Drinks', 'Drinks'], ['noodles', t('面食', 'Noodles')]].map(([id, label]) => `<button class="filter-chip" data-action="meal-filter" data-meal="${id}" aria-pressed="${filter.meal === id}">${label}</button>`).join('')}</div>`;
+    <div class="catalog-tags" role="group" aria-label="${t('按餐别筛选', 'Filter by meal')}">${[['all', t('全部菜谱', 'All recipes')], ['Brunch', 'Brunch'], ['Dinner', 'Dinner'], ['Snacks', 'Snacks'], ['Drinks', 'Drinks']].map(([id, label]) => `<button class="filter-chip" data-action="meal-filter" data-meal="${id}" aria-pressed="${filter.meal === id}">${label}</button>`).join('')}</div>`;
     main.innerHTML = `<div class="page-wrap home-page ${onlyFavorites ? 'favorites-page' : ''}">${onlyFavorites ? '' : hero}<section id="catalog" class="catalog" tabindex="-1" ${onlyFavorites ? '' : 'aria-labelledby="catalog-title"'}>${heading}${onlyFavorites ? '' : controls}<div id="recipe-results" class="recipe-grid"></div><p class="image-credit">${t('菜谱图片为 AI 生成的摆盘示意。', 'Recipe photos are AI-generated serving suggestions. ')}${onlyFavorites ? '' : esc(data.sourceIntro)}</p></section></div>`;
     renderResults();
   }
@@ -602,7 +597,7 @@
     main.innerHTML = `<article class="page-wrap recipe-page">
       <nav class="breadcrumb" aria-label="${t('当前位置', 'Breadcrumb')}"><a href="#/recipes">${t('菜谱库', 'Recipes')}</a><span aria-hidden="true">/</span><span>${esc(name(entry))}</span></nav>
       <div class="recipe-hero surface"><div class="detail-intro">${mealLabel(entry, true)}<h1>${esc(name(entry))}</h1>${isEnglish() ? '' : `<p class="detail-en" lang="en">${esc(entry.en)}</p>`}<p>${esc(entry.intro)}</p>${!isEnglish() && entry.introEn ? `<p class="detail-intro-en" lang="en">${esc(entry.introEn)}</p>` : ''}
-      <div class="detail-meta"><span>${icon('clock', 20)}${duration(time)}${time.timeNote ? ` ${esc(time.timeNote)}` : ''}</span>${entry.appliances.map(applianceLabel).join('')}${entry.cost ? `<span class="cost-label">${esc(cost(entry))} · ${drink ? t('默认份量食材估算', 'estimated ingredient cost for the default batch') : (isPot || entry.panBatch) ? t('一人份食材估算', 'estimated ingredient cost') : t('原文参考', 'original estimate')}</span>` : ''}</div>
+      <div class="detail-meta"><span>${icon('clock', 20)}${duration(time)}${time.timeNote ? ` ${esc(time.timeNote)}` : ''}</span>${entry.appliances.map(applianceLabel).join('')}</div>
       ${profile ? `<p class="prep-note">${esc(profile)}</p>` : ''}
       <div class="detail-actions"><a class="primary-button" href="#/cook/${esc(entry.id)}">${icon('play', 20)}${t('开始烹饪', 'Start cooking')}</a>${favoriteButton(entry, true)}</div></div><figure class="detail-photo">${imageFor(entry, true)}<figcaption>${entry.photoCaption ? esc(name(entry.photoCaption)) : photoCredit()}</figcaption></figure></div>
       <div class="detail-layout"><section class="surface prep-panel" aria-labelledby="prep-title"><div class="prep-heading"><div>${isEnglish() ? '' : '<p class="eyebrow">INGREDIENTS</p>'}<h2 id="prep-title">${t('食材准备', 'Ingredients')}</h2></div>${drink ? drinkVolumeSelect(entry) : `<label class="servings-label">${t('份量', 'Servings')}<select aria-label="${t('选择用餐人数', 'Choose servings')}" data-change="servings" data-id="${esc(entry.id)}">${[1, 2, 3, 4].map(value => `<option value="${value}" ${portion === value ? 'selected' : ''}>${servingsLabel(value)}</option>`).join('')}</select></label>`}</div>
@@ -615,7 +610,7 @@
   }
 
   function renderFooter() {
-    footer.innerHTML = `<div class="footer-inner"><span class="footer-brand">${icon('brand', 20)} ${name(brand)}</span><p>${t('V2.15', 'Version 2.15')}</p><a href="#/reference/safety">${t('食品安全指南', 'Food safety guide')}</a>${window.KITCHEN_SOURCE_ARCHIVE ? `<a href="${window.KITCHEN_SOURCE_ARCHIVE}" download="Charles_Oxford_Kitchen_V2.15_Source.zip">${t('下载网站源文件', 'Download website source')}</a>` : ''}</div>`;
+    footer.innerHTML = `<div class="footer-inner"><span class="footer-brand">${icon('brand', 20)} ${name(brand)}</span><p>${t('V2.16', 'Version 2.16')}</p><a href="#/reference/safety">${t('食品安全指南', 'Food safety guide')}</a>${window.KITCHEN_SOURCE_ARCHIVE ? `<a href="${window.KITCHEN_SOURCE_ARCHIVE}" download="Charles_Oxford_Kitchen_V2.16_Source.zip">${t('下载网站源文件', 'Download website source')}</a>` : ''}</div>`;
   }
 
   function render() {
@@ -828,11 +823,60 @@
     }
   });
 
+  // Remember where each recipe list was left, so closing a recipe returns to the same card.
+  const listPages = ['recipes', 'favorites'];
+  const scrollKey = 'oxford-kitchen-scroll';
+  const listPositions = {};
+  let shownPage = route().page;
+
+  const cardFor = id => [...main.querySelectorAll('#recipe-results .card-link')].find(link => link.getAttribute('href') === `#/recipe/${id}`)?.closest('article');
+
+  function rememberList(page, openedId) {
+    const card = cardFor(openedId)?.getBoundingClientRect();
+    const visible = card && card.bottom > 0 && card.top < window.innerHeight;
+    listPositions[page] = { y: window.scrollY, ...(visible ? { id: openedId, top: card.top } : {}) };
+  }
+
+  function restoreList(page) {
+    const position = listPositions[page];
+    if (!position) return window.scrollTo(0, 0);
+    // Align the opened card rather than the page offset: the layout may have changed since, e.g. after rotation.
+    const card = position.id && cardFor(position.id);
+    window.scrollTo(0, card ? window.scrollY + card.getBoundingClientRect().top - position.top : position.y);
+  }
+
+  function restoreAfterReload() {
+    try {
+      const saved = JSON.parse(sessionStorage.getItem(scrollKey));
+      if (!saved) return;
+      Object.assign(listPositions, saved.lists);
+      if (saved.hash === location.hash) window.scrollTo(0, saved.y);
+    } catch { /* Storage may be unavailable; start at the top. */ }
+  }
+
+  // The page restores its own scroll position, so the browser must not also move it.
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  window.addEventListener('pagehide', () => {
+    try {
+      sessionStorage.setItem(scrollKey, JSON.stringify({ hash: location.hash, y: window.scrollY, lists: listPositions }));
+    } catch { /* Storage may be unavailable. */ }
+  });
+
+  // The logo always leads to the top of the home page.
+  header.addEventListener('click', event => {
+    if (event.target.closest('.brand')) delete listPositions.recipes;
+  });
+
   window.addEventListener('hashchange', () => {
+    const current = route();
+    if (listPages.includes(shownPage) && !listPages.includes(current.page)) rememberList(shownPage, current.id);
+    const closedRecipe = ['recipe', 'cook'].includes(shownPage) && listPages.includes(current.page);
+    shownPage = current.page;
     themeMenu = false;
     render();
     window.KitchenCooking?.sync();
-    window.scrollTo(0, 0);
+    if (closedRecipe) restoreList(current.page);
+    else window.scrollTo(0, 0);
     main.focus({ preventScroll: true });
   });
 
@@ -846,6 +890,7 @@
   applyLanguage();
   setTheme();
   render();
+  restoreAfterReload();
   window.KitchenCooking?.sync();
   setInterval(() => window.KitchenCooking?.tick(), 250);
 

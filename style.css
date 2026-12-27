@@ -139,7 +139,6 @@ html:lang(en-GB) .hero h1 { font-size: clamp(1.375rem, 3.05vw, 2.65rem); }
 .card-meta { display: flex; flex-wrap: wrap; gap: .15rem .6rem; margin-top: .23rem; font-size: .87rem; color: var(--muted); }
 .card-meta span, .detail-meta > span, .device-label { display: inline-flex; align-items: center; gap: .25rem; }
 .card-meta small { font-size: .75rem; }
-.card-meta .cost-label, .cost-label { color: var(--green-ink); }
 .device-list { display: flex; flex-wrap: wrap; gap: .26rem .56rem; color: var(--muted); font-size: .76rem; margin-bottom: .2rem; }
 .card-link { font-size: .89rem; color: var(--green-ink); background: var(--surface-soft); padding: .36rem .67rem; margin-top: auto; align-self: stretch; }
 .empty-state { grid-column: 1 / -1; padding: clamp(1rem, 6vw, 3rem); text-align: center; }

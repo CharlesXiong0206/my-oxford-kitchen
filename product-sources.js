@@ -10,6 +10,10 @@
   const amazon = (path, zh, en) => ({
     retailer: 'Amazon', url: `https://www.amazon.co.uk/${path}`, zh, en,
   });
+  // For items without a single suitable product page, link to the shop's own results.
+  const browseTesco = (query, zh, en) => ({
+    retailer: 'Tesco', url: `https://www.tesco.com/shop/en-GB/search?query=${encodeURIComponent(query)}`, zh, en,
+  });
   const airFryerNote = {
     zh: '该商品的空炸参数以至少 3.8 L 的设备测试。2 L 炸锅的用时仍以实际熟度为准。',
     en: 'The air-fryer instructions were tested on a 3.8 L or larger appliance. For a 2 L air fryer, check doneness when adjusting the timing.',
@@ -36,6 +40,12 @@
     joybuy('www.joybuy.co.uk/dp/synear-scallion-flavor-pancake-450g/10000007', '思念葱香手抓饼 450 g', 'Synear Scallion Flavor Pancake 450 g'),
   ];
   const mozzarella = tesco('257480267', 'Grated Mozzarella 250 g');
+  const salt = tesco('251975227', 'Saxa Salt 750 g');
+  const blackPepper = tesco('256146389', 'Ground Black Pepper 50 g');
+  const banana = tesco('275280804', 'Bananas Loose');
+  const pear = tesco('284475129', 'Ready to Eat Conference Pears 4 Pack');
+  const sirloin = tesco('308495443', 'Finest Sirloin Steak 227 g');
+  const ribeye = tesco('308458275', 'Finest Ribeye Steak 227 g');
 
   window.KITCHEN_RECIPE_PRODUCTS = {
     'cheese-sausage-rolls': {
@@ -57,10 +67,6 @@
       ],
       'spring-onion': springOnions,
       'oyster-sauce': tesco('276786384', 'Lee Kum Kee Premium Oyster Sauce 255 g'),
-      'black-pepper': {
-        retailer: 'Tesco', url: 'https://www.tesco.com/shop/en-GB/search?query=black+pepper',
-        zh: '选购 Ground Black Pepper', en: 'Browse ground black pepper',
-      },
       'sesame-seeds': whiteSesame,
     },
     'purple-sweet-potato-cheese-pies': {
@@ -187,12 +193,109 @@
     gochujang: joybuy('m.joybuy.co.uk/dp/ofood-red-pepper-paste-gochujang-original/100010510153174?requestIdentity=productDetailFrequentlyBought', 'O’Food 韩式辣椒酱 170 g', 'O’Food Original Gochujang 170 g'),
     'instant-noodles': instantNoodles,
     'korean-instant-noodles': instantNoodles,
-    'frozen-shou-zhua-bing': joybuy('www.joybuy.co.uk/store/synear/100001696', '思念商品页，找葱香手抓饼 450 g', 'Synear range, look for Scallion Flavor Pancake 450 g'),
+    'frozen-shou-zhua-bing': pancakes,
     'light-soy-sauce': joybuy('m.joybuy.co.uk/dp/10003467?ref_sku=10557877&siteCode=UK-Site', '李锦记特级生抽 150 mL', 'Lee Kum Kee Premium Light Soy Sauce 150 mL'),
     'chinese-black-vinegar': joybuy('m.joybuy.co.uk/dp/hengshun-zhenjiang-aromatic-vinegar-500ml/10001355', '恒顺镇江香醋 500 mL', 'Heng Shun Zhenjiang Aromatic Vinegar 500 mL'),
     'chilli-oil': joybuy('m.joybuy.co.uk/dp/cui-hong-mala-chili-oil-200g/10003510', '翠宏麻辣红油 200 g', 'Cui Hong Mala Chilli Oil 200 g'),
     'cinnamon-stick': tesco('254918672', 'Schwartz Cinnamon Sticks 13 g'),
     'whole-cloves': tesco('254918735', 'Schwartz Whole Cloves 22 g'),
     'star-anise': joybuy('www.joybuy.co.uk/explore/star-anise-spice/XO1Oa7KZ', '选购整颗八角', 'Browse whole star anise'),
+
+    // Everyday ingredients shared by several recipes.
+    eggs: eggs,
+    milk: tesco('251314095', 'British Skimmed Milk 568 ml'),
+    butter: tesco('290921181', 'British Unsalted Butter 250 g'),
+    'greek-yoghurt': tesco('258170229', 'Greek Style Yogurt 500 g'),
+    'cheese-slices': tesco('307760874', 'Creamfields Cheese Slices 15 Pack 255 g'),
+    parmesan: tesco('255081368', 'Grated Parmigiano Reggiano 100 g'),
+    'pork-sausages': tesco('261879050', 'British Pork Sausages 8 Pack 454 g'),
+    bacon: tesco('267991943', 'Unsmoked Back Bacon Rashers 300 g'),
+    'salmon-fillet': tesco('297186912', 'Boneless Salmon Fillet 130 g'),
+    'steak-choice': [sirloin, ribeye],
+    'sirloin-steak': sirloin,
+    'ribeye-steak': ribeye,
+    'chicken-thighs': tesco('288661225', 'British Chicken Thigh Fillets 600 g'),
+    'chicken-wings': tesco('320685155', 'Chicken Wings 1 kg'),
+    'pork-loin-steak': tesco('293249908', 'Pork Loin Steaks 2 Pack 270 g'),
+    tofu: tesco('314834869', 'Plant Chef Organic Firm Tofu 399 g'),
+    'baked-beans': tesco('258510116', 'Baked Beans in Tomato Sauce 420 g'),
+    'wholemeal-bread': tesco('299425783', 'Wholemeal Medium Sliced Bread 800 g'),
+    bread: tesco('299425748', 'White Toastie Bread Thick Sliced 800 g'),
+    'sourdough-bread': tesco('303629450', 'Finest White Sourdough Loaf 400 g'),
+    'sesame-burger-bun': tesco('308091765', 'Finest Brioche Sesame Seed Burger Buns 4 Pack'),
+    'porridge-oats': tesco('254853776', 'Scottish Oats Porridge 1 kg'),
+    granola: tesco('275944625', 'Superberry Granola 500 g'),
+    'mixed-nuts': tesco('266375033', 'Mixed Nuts 200 g'),
+    'egg-noodles': tesco('272640511', 'Fine Egg Noodles 250 g'),
+    avocado: tesco('255903025', 'Ripe & Ready Avocado'),
+    lemon: tesco('253556398', 'Lemons Each'),
+    pear: pear,
+    banana: banana,
+    'banana-or-pear': [banana, pear],
+    blueberries: tesco('287356888', 'Blueberries 150 g'),
+    apple: tesco('284475550', 'Gala Apples'),
+    orange: tesco('253554014', 'Oranges Each'),
+    lettuce: tesco('253557495', 'Iceberg Lettuce Each'),
+    tomato: tesco('282997799', 'Salad Tomatoes 6 Pack'),
+    'baby-potatoes': tesco('266125635', 'Miniature Potatoes 750 g'),
+    'sweet-potato': tesco('310190037', 'Sweet Potatoes 1 kg'),
+    'frozen-peas': tesco('250172580', 'Garden Peas 1 kg'),
+    broccoli: tesco('307344549', 'Broccoli 375 g'),
+    carrot: tesco('305953125', 'Carrots 1 kg'),
+    onion: tesco('253557034', 'Brown Onions Loose'),
+    'garlic-clove': tesco('315384380', 'Garlic 4 Pack'),
+    'spring-onion': springOnions,
+    coriander: tesco('292686490', 'Fresh Cut Coriander 30 g'),
+    'fresh-red-chilli': tesco('255737636', 'Bird Eye Chillies 25 g'),
+    'fresh-ginger': tesco('253559297', 'Root Ginger Loose'),
+    spinach: tesco('301219119', 'Baby Spinach 250 g'),
+    'pak-choi': tesco('330774641', 'Baby Pak Choi 90 g'),
+    'shiitake-mushrooms': tesco('318075390', 'Finest Shiitake Mushrooms 125 g'),
+    salt: salt,
+    'sea-salt': tesco('257410991', 'Maldon Sea Salt 250 g'),
+    'black-pepper': blackPepper,
+    'salt-pepper': [salt, blackPepper],
+    'white-pepper': tesco('254804674', 'Saxa White Pepper 25 g'),
+    'garlic-granules': tesco('287851797', 'Garlic Granules 56 g'),
+    paprika: tesco('316297913', 'Paprika 50 g'),
+    rosemary: tesco('256149680', 'Dried Rosemary 27 g'),
+    'sesame-seeds': whiteSesame,
+    sugar: sugar,
+    honey: tesco('274088885', 'Squeezy Clear Honey 340 g'),
+    'peanut-butter': tesco('264769626', 'Smooth Peanut Butter 340 g'),
+    mayonnaise: tesco('309197604', 'Mayonnaise 500 ml'),
+    'sweet-chilli-sauce': tesco('289661172', 'Sweet Chilli Dipping Sauce 290 g'),
+    'yellow-mustard': tesco('256363765', 'French’s American Classic Yellow Squeezy Mustard 226 g'),
+    ketchup: tesco('250167878', 'Heinz Tomato Ketchup 460 g'),
+    'oyster-sauce': tesco('276786384', 'Lee Kum Kee Premium Oyster Sauce 255 g'),
+    'chicken-stock-cube': tesco('264545711', 'Chicken Stock Cubes 10 Pack 100 g'),
+    'olive-oil': tesco('254918424', 'Olive Oil 1 L'),
+    'vegetable-oil': oil,
+    'alcohol-free-red-wine': tesco('305972269', 'Eisberg Signature Alcohol Free Merlot 75 cl'),
+    'plain-flour': browseTesco('plain flour', '选购普通面粉', 'Browse plain flour'),
+    cabbage: browseTesco('white cabbage', '选购卷心菜', 'Browse white cabbage'),
+    'red-wine': browseTesco('merlot red wine 75cl', '选购干红，如 Merlot 75 cl', 'Browse dry red wine, such as Merlot 75 cl'),
+    'red-grape-juice': browseTesco('red grape juice', '选购红葡萄汁', 'Browse red grape juice'),
+
+    // The closest fresh produce these shops sell when the exact item is not listed.
+    'baby-chinese-cabbage': { ...tesco('253559988', 'Chinese Leaf Each, in place of baby Chinese cabbage'), zh: 'Chinese Leaf 大白菜，可代替娃娃菜' },
+    'enoki-mushrooms': { ...tesco('313852682', 'Finest Exotic Mixed Mushrooms 150 g, in place of enoki'), zh: 'Finest Exotic Mixed Mushrooms 150 g，可代替金针菇' },
+    'green-vegetables': { ...tesco('330774641', 'Baby Pak Choi 90 g, or any leafy greens'), zh: 'Baby Pak Choi 90 g，也可换其他绿叶菜' },
+
+    // Chinese and Korean groceries.
+    'wheat-noodles': joybuy('www.joybuy.co.uk/dp/jin-long-yu-active-fermented-round/100507751', '金龙鱼圆挂面 800 g', 'Jin Long Yu Round Dried Noodles 800 g'),
+    'fried-bean-curd-rolls': joybuy('www.joybuy.co.uk/dp/hot-pot-gathering-huahaishunda-fried-bean/100757628', '火锅响铃卷 120 g', 'Huahaishunda Fried Bean Curd Rolls 120 g'),
+    'hot-pot-dipping-sauce': joybuy('www.joybuy.co.uk/dp/hot-pot-gathering-haidilao-hotpot-dipping/10001560', '海底捞原味火锅蘸料 120 g', 'Haidilao Hotpot Dipping Sauce Original 120 g'),
+    'sesame-paste': joybuy('www.joybuy.co.uk/dp/hot-pot-gathering-classic-hot-pot/10002275', '王致和芝麻酱 225 g', 'Wang Zhi He Sesame Paste 225 g'),
+    'dried-seaweed': joybuy('www.joybuy.co.uk/dp/zhen-shi-shan-dried-seaweed-50g/10005763', '干紫菜 50 g', 'Zhen Shi Shan Dried Seaweed 50 g'),
+    'sesame-oil': joybuy('www.joybuy.co.uk/dp/lee-kum-kee-pure-sesame-oil/10003458', '李锦记纯芝麻油 207 ml', 'Lee Kum Kee Pure Sesame Oil 207 ml'),
+    'dark-soy-sauce': joybuy('www.joybuy.co.uk/dp/lee-kum-kee-premium-dark-soy/10003431', '李锦记特级老抽 150 ml', 'Lee Kum Kee Premium Dark Soy Sauce 150 ml'),
+    'dashi-stock': joybuy('www.joybuy.co.uk/dp/shimaya-konbu-dashi-no-moto-granule/10003350', 'Shimaya 昆布高汤粉 128 g', 'Shimaya Konbu Dashi Granules 128 g'),
+    'luncheon-meat': joybuy('www.joybuy.co.uk/dp/spam-chopped-pork-and-ham-340/10003772', 'SPAM 午餐肉 340 g', 'SPAM Chopped Pork and Ham 340 g'),
+    'mini-rice-balls': joybuy('www.joybuy.co.uk/dp/spring-home-tyj-mini-rice-balls/10530080', 'Spring Home 原味小汤圆 300 g', 'Spring Home Plain Mini Rice Balls 300 g'),
+    'dried-osmanthus': joybuy('www.joybuy.co.uk/dp/zf-osmanthus-blossoms-20g/100741265', '干桂花 20 g', 'ZF Osmanthus Blossoms 20 g'),
+    'goji-berries': joybuy('www.joybuy.co.uk/dp/zheng-feng-ningxia-wolfberry-100g/10323851', '宁夏枸杞 100 g', 'Zheng Feng Ningxia Goji Berries 100 g'),
+    'rock-sugar': joybuy('www.joybuy.co.uk/dp/7fresh-fine-small-yellow-rock-sugar/100010660061667', '7FRESH 小粒黄冰糖 400 g', '7FRESH Small Yellow Rock Sugar 400 g'),
+    'korean-rice-cakes': joybuy('www.joybuy.co.uk/s?k=korean+rice+cakes', '选购韩式年糕', 'Browse Korean rice cakes'),
   };
 })();

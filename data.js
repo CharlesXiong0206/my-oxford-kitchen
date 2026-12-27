@@ -220,7 +220,6 @@
       meal: "Dinner",
       minutes: [35, 45],
       appliances: ["air", "micro"],
-      cost: "£4–6/餐",
       intro: "空气炸锅烤三文鱼和迷迭香小土豆，搭配蒸蔬菜与鲜柠檬汁。",
       sourcePage: "7",
       ingredients: [
@@ -254,7 +253,6 @@
       meal: "Dinner",
       minutes: [25, 40],
       appliances: ["air", "micro"],
-      cost: "£5–8/餐",
       intro: "西冷或肋眼牛排搭配金黄薯条与蔬菜，牛排出锅后加黄油静置。",
       sourcePage: "8–9",
       ingredients: [
@@ -302,7 +300,6 @@
       minutes: [25, 35],
       timeNote: "不含腌制",
       appliances: ["air", "micro"],
-      cost: "£2.50–4/餐",
       intro: "蒜粉、生抽和红椒粉腌过的鸡腿，配即食米饭和混合蔬菜。",
       sourcePage: "10",
       ingredients: [
@@ -341,7 +338,6 @@
       meal: "Dinner",
       minutes: [40, 50],
       appliances: ["air", "micro"],
-      cost: "£3–4/餐",
       intro: "香脆裹粉鳕鱼配薯条、青豌豆、塔塔酱和柠檬。",
       ingredients: [
         ingredient("battered-cod", "冷冻裹粉鳕鱼", "Battered Cod Fillets", [1, 2], "块", "protein"),
@@ -372,7 +368,6 @@
       minutes: [20, 25],
       timeNote: "鸡排版",
       appliances: ["air", "micro"],
-      cost: "£3–5/餐",
       intro: "香脆鸡排或自制猪排，配米饭、混合蔬菜和日式咖喱酱。可在食材栏切换鸡排和猪排。",
       photoCaption: { zh: "鸡排版摆盘示意 · AI 生成", en: "Chicken version serving suggestion · AI-generated" },
       sourcePage: "12",
@@ -436,7 +431,6 @@
       minutes: [40, 55],
       timeNote: "不含腌制",
       appliances: ["air", "micro"],
-      cost: "£3–4/餐",
       intro: "蒜香鸡翅在烹饪末段刷上蜂蜜，配烤红薯和混合蔬菜。",
       sourcePage: "13",
       ingredients: [
@@ -471,7 +465,6 @@
       meal: "Dinner",
       minutes: [15, 15],
       appliances: ["micro"],
-      cost: "£2.50–4/餐",
       intro: "微波加热冷冻牛肉千层面，搭配独立蒸汽袋蔬菜。",
       sourcePage: "15",
       ingredients: [
@@ -497,7 +490,6 @@
       lunch: true,
       minutes: [30, 45],
       appliances: ["pot"],
-      cost: "£5–8/餐",
       intro: "在小锅中分批涮煮肥牛、虾滑、鱼丸、豆腐和蔬菜，配龙口粉丝与蘸料。",
       introEn: "A single-serving hot pot with sliced beef, shrimp paste, fish balls, tofu, vegetables and glass noodles.",
       potBatch: {
@@ -545,7 +537,6 @@
       lunch: true,
       minutes: [20, 25],
       appliances: ["pot"],
-      cost: "£3–5/餐",
       intro: "把番茄煮成酸甜汤底，再加入挂面、肥牛和小白菜。",
       introEn: "Wheat noodles, tender beef slices and pak choi in a gently tangy tomato broth.",
       potBatch: {
@@ -587,7 +578,6 @@
       lunch: true,
       minutes: [25, 35],
       appliances: ["pot"],
-      cost: "£4–6/餐",
       intro: "鱼丸、虾仁、豆腐、蔬菜和粉丝在麻辣汤底里煮熟，淋上芝麻酱。",
       introEn: "A spicy hot pot bowl with fish balls, prawns, tofu, vegetables and glass noodles, finished with sesame paste.",
       potBatch: {
@@ -632,7 +622,6 @@
       meals: ["Brunch", "Dinner"],
       minutes: [12, 20],
       appliances: ["pot"],
-      cost: "£2.50–4/餐",
       intro: "鲜虾馄饨和小白菜配紫菜清汤，用葱花、香油和白胡椒提香。",
       introEn: "Prawn wontons and pak choi in a light seaweed broth scented with spring onions and sesame oil.",
       potBatch: {
@@ -672,7 +661,6 @@
       meals: ["Brunch", "Dinner"],
       minutes: [20, 30],
       appliances: ["pot"],
-      cost: "£2–4/餐",
       intro: "水煮饺子配生抽、香醋和蒜末蘸汁，也可加一份青菜。",
       introEn: "Juicy boiled dumplings with a soy, black vinegar and garlic dip and optional greens.",
       potBatch: {
@@ -707,7 +695,6 @@
       lunch: true,
       minutes: [20, 25],
       appliances: ["pot"],
-      cost: "£3–5/餐",
       intro: "味噌香菇汤里煮乌冬面，加入鲜虾、鸡蛋、小白菜与葱花。",
       introEn: "Udon noodles with prawns, egg, shiitake and pak choi in a miso broth.",
       potBatch: {
@@ -747,7 +734,6 @@
       meal: "Dinner",
       minutes: [25, 35],
       appliances: ["pot"],
-      cost: "£4–6/餐",
       intro: "泡菜和韩式辣酱煮成辣汤，配分轮煮的午餐肉、豆腐和方便面，最后加芝士。方便面也可换成韩式年糕。",
       introEn: "A kimchi and gochujang stew with luncheon meat, tofu and instant noodles, topped with cheese. Korean rice cakes can replace the noodles.",
       potBatch: {
@@ -788,7 +774,6 @@
       meals: ["Brunch", "Dinner"],
       minutes: [15, 25],
       appliances: ["pot"],
-      cost: "£1.50–2.50/餐",
       intro: "番茄煮软后压成酸甜汤底，加入挂面、蛋花与小白菜。",
       introEn: "Wheat noodles with silky egg ribbons and pak choi in a bright tomato broth.",
       potBatch: {
@@ -1830,7 +1815,6 @@
       minutes: [15, 20],
       timeNote: "浸香 · 另需约 5 分钟备料和升温时间",
       appliances: ["pot"],
-      cost: "£3–5",
       intro: "干红用橙子、苹果、丁香和八角浸香，最后 5 分钟加肉桂，关火后用蜂蜜调甜。也可用 0.0% 红酒或红葡萄汁制作。",
       introEn: "Dry red wine infused with orange, apple, cloves and star anise. Add cinnamon for the final 5 minutes, and sweeten with honey off the heat. Try 0.0% red wine or red grape juice for an alcohol-free version.",
       drink: {
