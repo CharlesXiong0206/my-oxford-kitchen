@@ -2,7 +2,7 @@
   const parameter = (setting, time, note) => ({ setting, time, note });
 
   window.KITCHEN_REFERENCE_EN = {
-    sourceIntro: "Ingredient quantities and estimated costs are based on each recipe’s default serving or batch size. Tesco, Lidl and M&S are useful for everyday shopping, and you can also look for Asian ingredients at Joybuy. Follow the pack instructions for frozen foods.",
+    sourceIntro: "Ingredient quantities are based on each recipe’s default serving or batch size. Tesco and Amazon are useful for everyday shopping, and you can look for Asian ingredients at Joybuy. Follow the pack instructions for frozen foods.",
     condimentsNote: "Start with olive oil, salt, black pepper, garlic granules, paprika and light soy sauce. These six essentials cover most everyday dishes.",
     parametersNote: "For boiling food in water or broth, use High Heat to bring it to or back to the boil, then try Low Heat to maintain a gentle boil. Return to High Heat if Low Heat cannot sustain the boil, and keep watching the pot. For these foods, guide times start when the pot returns to the boil after adding the ingredients. Follow packet instructions and check that food is cooked before serving. Keep the liquid below MAX after adding ingredients and leave room for foam and rising liquid. Cook in batches for extra servings. For spring onion oil noodles made with Tesco fine egg noodles, switch off and soak as directed on the packet. For mulled wine, follow the liquid temperature in the table below.",
     drinkShopping: [
@@ -38,7 +38,7 @@
       "air|Banana Oat Cake": parameter("160°C", "25 min", "Fill the dish to 70–80% and check for liquid egg in the centre. Cool briefly before turning out."),
       "air|Butter-Baked Apples": parameter("180°C", "20 min", "Keep cut-side up until a fork slides easily into the flesh."),
       "air|Sweet Corn Pancake": parameter("180°C", "Check at 15–20 min", "The original method takes 29 minutes. Check early and extend by 3–5 minutes at a time only if needed."),
-      "air|Korean Sweet Chilli Fried Chicken": parameter("Follow the pack", "Time each stage", "Tutorial guide only, 200°C for 20 minutes total. Turn as directed and sauce after cooking. Aim for 75°C for 30 seconds at the centre."),
+      "air|Korean Sweet Chilli Fried Chicken": parameter("Follow the pack", "Time each stage", "Tutorial guide only, 200°C for 20 minutes total. Turn as directed and sauce after cooking. Cut a piece open to check there is no pink."),
       "air|Air Fryer Dumplings": parameter("180°C (tutorial)", "9 + 9 min", "Use only when packet directions match. Turn halfway and check the filling. Boil-only dumplings must be cooked first, then crisped briefly."),
       "air|Spring Onion Whites": parameter("160°C", "4–5 minutes", "For spring onion oil noodles, toss the whites with 5 ml of oil in a suitable foil dish or small baking dish."),
       "air|Spring Onion Greens": parameter("150°C", "4–6 minutes", "Add the greens and 5 ml of oil. Check at 3 minutes. Look for golden whites and lightly browned edges on the greens."),
@@ -51,8 +51,8 @@
       "air|Frozen Hash Browns": parameter("180–200°C", "12–15 minutes", "Follow the instructions on your pack."),
       "air|Pork Sausages": parameter("180°C", "12–16 minutes", "Turn halfway through and cook thoroughly."),
       "air|Bacon": parameter("180°C", "5–8 minutes", "Cook thoroughly."),
-      "air|Chicken Thighs": parameter("190°C", "20–30 minutes", "These times are for bone-in thighs. Boneless thighs usually cook faster. Turn halfway through. Check that the centre reaches 75°C for at least 30 seconds."),
-      "air|Chicken Wings": parameter("190°C", "20–30 minutes", "Turn halfway through. Check that the centre reaches 75°C for at least 30 seconds."),
+      "air|Chicken Thighs": parameter("190°C", "20–30 minutes", "These times are for bone-in thighs. Boneless thighs usually cook faster. Turn halfway through. Cut into the thickest part to check for no pink and clear juices."),
+      "air|Chicken Wings": parameter("190°C", "20–30 minutes", "Turn halfway through. Cut into the thickest part to check for no pink and clear juices."),
       "air|Salmon Fillet": parameter("180°C", "10–15 minutes", "Adjust for thickness and check that the salmon is cooked throughout."),
       "air|Steak": parameter("200°C", "5–15 minutes", "For a chilled whole-cut steak about 2–2.5 cm thick. See the recipe for timings by doneness, and check that the steak type is suitable."),
       "air|Baby Potatoes": parameter("190°C", "20–25 minutes", "Shake halfway through and cook until tender in the centre."),
@@ -81,7 +81,7 @@
       "pot|Korean Rice Cakes": parameter("Prepare as directed and bring the broth back to the boil after adding", "About 5–8 minutes", "Follow the packet and cook until tender. Stir gently to prevent sticking."),
       "pot|Leafy Greens (Pak Choi or Baby Chinese Cabbage)": parameter("Wash, add to boiling broth and bring back to the boil", "About 1–4 minutes", "Pak choi usually takes 1–2 minutes and baby Chinese cabbage about 2–4 minutes. Adjust for leaf and stalk size, and cook through."),
       "pot|Egg Ribbons": parameter("Drizzle the beaten egg into boiling broth", "Cook until fully set", "Maintain a gentle boil and serve once all the egg has set."),
-      "pot|Classic Christmas Mulled Wine": parameter("Use a food thermometer to aim for 60–70°C in the wine. Keep it below a boil.", "Infuse for about 15–20 minutes once the wine reaches the target range", "Add cinnamon for the final 5 minutes and stir in honey off the heat. A saucepan works for regular wine. Follow the appliance manual if using an electric pot.")
+      "pot|Classic Christmas Mulled Wine": parameter("Warm gently until steaming with tiny bubbles at the edge. Keep it below a boil.", "Infuse for about 15–20 minutes once the wine is steaming", "Add cinnamon for the final 5 minutes and stir in honey off the heat. A saucepan works for regular wine. Follow the appliance manual if using an electric pot.")
     },
     storage: [
       { food: "Frozen chicken bites, chips and hash browns", method: "Freezer at −18°C or below" },
@@ -98,7 +98,7 @@
     safety: [
       {
         title: "Air fryer safety",
-        text: "Leave room in the basket and spread the food in a single layer where possible. Cook raw chicken thoroughly, preferably checking with a food thermometer. Follow the pack instructions for frozen prepared foods. Add baking paper only with food to weigh it down, after preheating. Wash any utensils that touched raw meat before using them again."
+        text: "Leave room in the basket and spread the food in a single layer where possible. Cook raw chicken thoroughly. Cut into the thickest part. The meat should be steaming hot with no pink, and the juices should run clear. Follow the pack instructions for frozen prepared foods. Add baking paper only with food to weigh it down, after preheating. Wash any utensils that touched raw meat before using them again."
       },
       {
         title: "Microwave safety",

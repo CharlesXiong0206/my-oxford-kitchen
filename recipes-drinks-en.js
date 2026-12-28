@@ -2,7 +2,7 @@ window.KITCHEN_DRINKS_EN = {
   "mulled-wine": {
     timeNote: "Infusion · allow about 5 min to prep plus time to heat",
     notes: [
-      "The 15–20 minutes is the infusion time after the liquid reaches the target range. Allow about 5 minutes for prep. Heating time depends on the starting temperature and the appliance.",
+      "The 15–20 minutes is the infusion time once the liquid is steaming. Allow about 5 minutes for prep. Heating time depends on the starting temperature and the appliance.",
       "An everyday Merlot, Shiraz or Tempranillo works well. Follow the same infusion order with 0.0% red wine or red grape juice. With grape juice, use less honey or leave it out."
     ],
     steps: [
@@ -18,9 +18,9 @@ window.KITCHEN_DRINKS_EN = {
       },
       {
         title: "Warm gently and infuse for the first 10–15 minutes",
-        text: "Warm gently over low heat, using Low Heat if you are using a suitable electric pot. Measure the wine with a food thermometer, keeping the probe clear of the bottom. When it reaches 60–70°C, start the 10- or 15-minute timer. If the temperature keeps rising, take it off the heat and let it infuse without boiling.",
-        setting: "Low heat · measured liquid temperature 60–70°C · avoid boiling",
-        timers: ["First infusion · manually start 10 min at target temperature", "First infusion · manually start 15 min at target temperature"]
+        text: "Warm gently over low heat, using Low Heat if you are using a suitable electric pot. When the wine is steaming and tiny bubbles appear at the edge, start the 10- or 15-minute timer. If it looks close to boiling, take it off the heat and let it infuse without boiling.",
+        setting: "Low heat · steaming, not boiling",
+        timers: ["First infusion · manually start 10 min once steaming", "First infusion · manually start 15 min once steaming"]
       },
       {
         title: "Add the cinnamon stick for the final 5 minutes",

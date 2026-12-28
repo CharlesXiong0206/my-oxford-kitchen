@@ -46,7 +46,7 @@ window.KITCHEN_SANDWICHES_EN = {
         text: "Lay one frozen patty flat in the Midea 2 L basket and set it to 180°C. You can start both the flipping timer and the first doneness check timer when the patty goes in. Turn it after about 8 minutes and check the centre after 16 minutes total. If needed, cook for another 2 minutes and check again. Repeat until cooked through, then use clean tongs to move it to a clean plate.",
         setting: "180°C · turn at about 8 minutes · first check at 16 minutes total",
         timers: ["Turn the patty · start when it goes in", "First doneness check · start when it goes in", "If it needs longer · check again"],
-        safety: "Insert a clean food thermometer through the side to reach the centre, which must reach 75°C for at least 30 seconds. If you do not have a thermometer, cut into the thickest part. It should be steaming hot with no pink meat and clear juices."
+        safety: "Cut into the thickest part. It should be steaming hot with no pink meat and clear juices. Cook longer if needed."
       },
       {
         title: "Build the three-tier burger",

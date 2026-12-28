@@ -7,7 +7,7 @@
         { title: "Dice and season", text: "Drain the pineapple and cut into bite-sized chunks. On a separate board, cut the beef into similar-sized cubes. Toss the beef with the soy sauce, oyster sauce, sugar and BBQ seasoning until evenly coated." },
         { title: "Marinate in the fridge", text: "Cover the beef and chill for 15 minutes. Keep the pineapple separate until you thread the skewers.", setting: "Chill · 15 min", timers: ["Thread the skewers"] },
         { title: "Thread and roast the first side", text: "Alternate beef and pineapple on short skewers and brush lightly with oil. Leave gaps between the skewers and air-fry for 7 minutes. Discard the used marinade.", setting: "200°C · 7 min", timers: ["Turn the skewers"] },
-        { title: "Turn and check the beef", text: "Use tongs to turn each skewer or loose piece. Air-fry for about 8 minutes more, watching the fruit. Check the thickest piece of beef. For meat that needs thorough cooking, aim for 75°C at the centre for 30 seconds. Cook longer if necessary, then transfer to a clean plate.", setting: "200°C · 8 min more", timers: ["Check the beef"] }
+        { title: "Turn and check the beef", text: "Use tongs to turn each skewer or loose piece. Air-fry for about 8 minutes more, watching the fruit. Cut into the thickest piece of beef. Meat that needs thorough cooking should be piping hot with no pink at the centre. Cook longer if necessary, then transfer to a clean plate.", setting: "200°C · 8 min more", timers: ["Check the beef"] }
       ],
       notes: [
         "Try Tesco for sirloin and fresh pineapple, and Joybuy for soy sauce, oyster sauce and short bamboo skewers. Go lightly if your BBQ seasoning contains salt."
@@ -63,7 +63,7 @@
       steps: [
         { title: "Check the pack and remove the sauce", text: "Check that the pack gives suitable air-fryer instructions. The tutorial uses 200°C for 20 minutes in total. Follow your packet for preheating, temperature and timing. If it gives no suitable air-fryer method, use a listed method or choose a different product. Remove the sauce sachet and thaw or warm as directed." },
         { title: "Arrange in one layer and start cooking", text: "Prepare the chicken as directed. Spread it out without the sauce. In the manual timer, enter the time until the pack says to turn. If it says halfway, enter half the total, for example 10 minutes for a 20-minute cook.", setting: "Follow the pack · time to first turn" },
-        { title: "Turn and finish cooking", text: "Turn each piece with tongs as directed, then set the manual timer for the remaining time. Follow any standing instructions. Check the thickest piece is cooked and piping hot throughout. With a clean probe, aim for 75°C for 30 seconds at the centre. Cook longer and recheck if needed.", setting: "Follow the pack · time to check" },
+        { title: "Turn and finish cooking", text: "Turn each piece with tongs as directed, then set the manual timer for the remaining time. Follow any standing instructions. Cut open the thickest piece. It should be steaming hot with no pink, and the juices should run clear. Cook longer and recheck if needed.", setting: "Follow the pack · time to check" },
         { title: "Glaze while hot", text: "Transfer the fully cooked chicken to a clean bowl. Add the prepared sauce a little at a time, tossing gently to glaze the crust. Finish with sesame seeds and sliced spring onion if you like, and serve at once." }
       ],
       notes: [
@@ -76,7 +76,7 @@
         { title: "Choose a method from the pack", text: "Check the packet for air-fryer directions and follow any preparation and preheating instructions. The tutorial uses 180°C for 18 minutes in total. For boil-only dumplings, boil as directed until cooked, drain, brush lightly with oil and crisp briefly. Skip both 9-minute timers in that case." },
         { title: "Lightly oil and cook the first side", text: "Lightly oil the basket or a suitable liner. Spread out the dumplings and brush or mist the tops with oil. Keep parchment weighed down with food and never preheat with loose paper. If the pack matches the tutorial, cook for 9 minutes. Otherwise set a manual timer for the first turn as directed.", setting: "Tutorial guide · 180°C · 9 min", timers: ["Turn each dumpling"] },
         { title: "Turn each dumpling", text: "Turn each one with tongs and cook for the remaining packet time. If following the tutorial, give them another 9 minutes. Watch the pleated edges so they do not dry out.", setting: "Tutorial guide · 180°C · 9 min more", timers: ["Check the filling"] },
-        { title: "Check the filling and mix the dip", text: "Stand as directed, then split the largest dumpling. The filling must be cooked and piping hot throughout. For meat fillings, aim for 75°C for 30 seconds at the centre with a clean probe. Cook longer if needed. Mix light soy and black vinegar in a small saucer, adding chilli oil to taste." }
+        { title: "Check the filling and mix the dip", text: "Stand as directed, then split the largest dumpling. The filling must be cooked and piping hot throughout. Meat fillings should have no pink. Cook longer if needed. Mix light soy and black vinegar in a small saucer, adding chilli oil to taste." }
       ],
       notes: [
         "Search Joybuy for Chinese frozen dumplings or Tesco for Gyoza or Frozen Dumplings. Check whether the stated time is for the whole cook or one side. Boil first if that is the only method on the pack.",
@@ -88,7 +88,7 @@
         { title: "Mix the beef filling", text: "Rinse the zha cai, squeeze dry and chop. Finely slice the spring onion. Stir the beef with the soy sauce, oyster sauce, black pepper and water in one direction until sticky, then mix in the zha cai and spring onion." },
         { title: "Fill, fold and press", text: "Leave the pancake at room temperature for 3–5 minutes until it bends. Cut in half and put half the filling on each piece, leaving a 1.5 cm border. Fold into wedges and pinch firmly to seal. Press on parchment to about 1.5 cm thick, dampen the tops and scatter with sesame seeds." },
         { title: "Cook the first side", text: "Preheat the air fryer to 200°C for 3 minutes. Lower in the guokui on their parchment and cook for 10 minutes.", setting: "200°C · 10 min", timers: ["Turn the guokui"] },
-        { title: "Turn and check the beef", text: "Turn and cook for another 6–10 minutes, dropping to 180°C if they brown too fast. With a clean probe, the thickest part should reach 75°C for 30 seconds. Without one, cut one open and check that the filling is piping hot with no pink. Cook longer if needed.", setting: "200°C · 6–10 min more", timers: ["Check the centre of the filling"] }
+        { title: "Turn and check the beef", text: "Turn and cook for another 6–10 minutes, dropping to 180°C if they brown too fast. Cut one open and check that the filling is piping hot with no pink. Cook longer if needed.", setting: "200°C · 6–10 min more", timers: ["Check the centre of the filling"] }
       ],
       notes: [
         "Go easy on the filling. If the guokui are too thick, the pastry burns before the beef is cooked.",

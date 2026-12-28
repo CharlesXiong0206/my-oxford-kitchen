@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const poultry = 'Use a clean food thermometer to check the centre of the thickest part, avoiding the bone. The UK Food Standards Agency (FSA) lists 75°C for at least 30 seconds as one safe cooking combination. Check the temperature when the timer ends.';
+  const poultry = 'Cut into the thickest part, close to the bone if there is one. The meat should be steaming hot with no pink, and the juices should run clear. Keep cooking if it is not done, even if the timer has ended.';
   const vegetables = 'The original guide of 3 minutes at 800 W plus 1 minute standing applies to some purpose-made single-portion steam bags. Check your packet for the number of bags, microwave power, which side faces up, whether to pierce it and the standing time. Remove ordinary frozen vegetables from their packaging and cook them thoroughly in a suitable container, following the packet instructions. Keep hot steam away from your face and hands when opening the bag.';
   const rice = 'Follow the current rice packet for microwave power, timing and how to open the packet. Store any unheated rice left in an opened packet as directed. Eat microwaved packet rice while hot and avoid reheating it again. Cool leftover freshly cooked rice as quickly as possible, ideally within 1 hour. Refrigerate it and eat it within 24 hours. Reheat only once and make sure it is piping hot throughout.';
   const variedPack = 'Follow the air-fryer directions on the packet you are using. Brand, portion size and thickness affect cooking time. If the packet gives no air-fryer directions, use one of the cooking methods it lists.';
@@ -18,7 +18,7 @@
       },
       {
         title: 'Electric cooking pot · packet instructions, guide times and doneness',
-        text: 'Bring the liquid to the boil or back to the boil on High Heat, then use Low Heat if it maintains a gentle boil. Follow the packet for storing, defrosting and cooking frozen food. Cook raw meat, seafood and meat-filled foods through in small batches. Check the middle of the filling in dumplings and wontons. Use a clean food thermometer at the centre of the thickest part. The FSA gives 70°C for 2 minutes or 75°C for 30 seconds as safe temperature and time combinations for the centre of the food. Use the timer as a reminder to check doneness. Serve only once the food is cooked through.',
+        text: 'Bring the liquid to the boil or back to the boil on High Heat, then use Low Heat if it maintains a gentle boil. Follow the packet for storing, defrosting and cooking frozen food. Cook raw meat, seafood and meat-filled foods through in small batches. Check the middle of the filling in dumplings and wontons. Cut into the thickest part. The centre should be steaming hot, meat should have no pink and prawns should be opaque. Use the timer as a reminder to check doneness. Serve only once the food is cooked through.',
       },
       {
         title: 'Electric cooking pot · hot pot batches, separate utensils and enoki',
@@ -26,7 +26,7 @@
       },
       {
         title: 'Mulled wine · heating temperature',
-        text: 'Use a thermometer to keep the wine at about 60–70°C. Avoid boiling. Mulled wine still contains alcohol. For an alcohol-free version, use red wine labelled 0.0% or red grape juice.',
+        text: 'Warm the wine gently until it steams and tiny bubbles appear at the edge. Avoid boiling. Mulled wine still contains alcohol. For an alcohol-free version, use red wine labelled 0.0% or red grape juice.',
       },
       { title: 'Frozen steam bags and ordinary packets', text: vegetables },
       {
@@ -66,8 +66,8 @@
       ],
       'garlic-chicken': [
         {
-          title: 'Check the centre of the thighs with a thermometer',
-          text: 'The doneness guidance comes from the original recipe. ' + poultry,
+          title: 'Cut into the thighs to check the centre',
+          text: poultry,
         },
         { title: 'Heat the microwave rice as directed on the packet', text: rice },
       ],
@@ -80,14 +80,14 @@
       'katsu-curry': [
         {
           title: 'Check that the chicken or pork is cooked through',
-          text: 'Use a clean food thermometer in the thickest part. The centre should reach 75°C for 30 seconds. Keep cooking if it is below that temperature.',
+          text: 'Cut into the thickest part. The meat should be steaming hot with no pink, and the juices should run clear. Keep cooking if it is not done.',
         },
         { title: 'Heat the microwave rice as directed on the packet', text: rice },
       ],
       'honey-wings': [
         {
           title: 'Check the wings are cooked and use a clean brush',
-          text: 'The doneness guidance comes from the original recipe. ' + poultry + ' Use a clean brush and container for the honey. Keep utensils and marinade that have touched raw chicken away from the cooked wings.',
+          text: poultry + ' Use a clean brush and container for the honey. Keep utensils and marinade that have touched raw chicken away from the cooked wings.',
         },
       ],
       'beef-lasagne': [

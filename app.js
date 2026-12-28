@@ -102,6 +102,14 @@
     return data.defaultPlan.map(day => ({ ...day, BrunchServings: 1, DinnerServings: 1 }));
   }
 
+  function savedShopping(saved) {
+    const { excluded = [], ...rest } = saved || {};
+    const shopping = { custom: [], flags: {}, selected: null, includeOptional: false, ...rest };
+    // Removed items are now shown as already at home.
+    shopping.flags = { ...Object.fromEntries(excluded.map(key => [key, 'pantry'])), ...shopping.flags };
+    return shopping;
+  }
+
   function load() {
     let saved = {};
     try {
@@ -142,7 +150,7 @@
       potCookingVersion,
       timers: Array.isArray(saved.timers) ? saved.timers : [],
       plan,
-      shopping: { custom: [], flags: {}, excluded: [], selected: null, includeOptional: false, ...saved.shopping },
+      shopping: savedShopping(saved.shopping),
     };
   }
 
@@ -453,6 +461,12 @@
     return sources.map(source => productLinkFor(ingredient, source)).join('');
   }
 
+  // The shopping list combines recipes, so prefer the general product over one chosen for a single recipe.
+  function shoppingLinks(ingredient, recipeId) {
+    const general = productSources[ingredient.id] && { id: ingredient.id, zh: ingredient.zh, en: ingredient.en };
+    return productSourceLink(general || ingredient, general ? undefined : recipeId);
+  }
+
   function productLinkFor(ingredient, source) {
     const url = ingredient.productUrl ?? source?.url;
     if (!/^https:\/\//i.test(url ?? '')) return '';
@@ -610,7 +624,7 @@
   }
 
   function renderFooter() {
-    footer.innerHTML = `<div class="footer-inner"><span class="footer-brand">${icon('brand', 20)} ${name(brand)}</span><p>${t('V2.16', 'Version 2.16')}</p><a href="#/reference/safety">${t('食品安全指南', 'Food safety guide')}</a>${window.KITCHEN_SOURCE_ARCHIVE ? `<a href="${window.KITCHEN_SOURCE_ARCHIVE}" download="Charles_Oxford_Kitchen_V2.16_Source.zip">${t('下载网站源文件', 'Download website source')}</a>` : ''}</div>`;
+    footer.innerHTML = `<div class="footer-inner"><span class="footer-brand">${icon('brand', 20)} ${name(brand)}</span><p>${t('V2.17', 'Version 2.17')}</p><a href="#/reference/safety">${t('食品安全指南', 'Food safety guide')}</a>${window.KITCHEN_SOURCE_ARCHIVE ? `<a href="${window.KITCHEN_SOURCE_ARCHIVE}" download="Charles_Oxford_Kitchen_V2.17_Source.zip">${t('下载网站源文件', 'Download website source')}</a>` : ''}</div>`;
   }
 
   function render() {
@@ -781,7 +795,7 @@
     get data() { return data; },
     get safety() { return safety; },
     state, save, render, route, go, toast, esc, icon, amount, recipe, appliesToMeal, appliance, brand,
-    ingredientsFor, stepFor, servingsFor, batchVolumeFor, drinkBatchVolumeFor, drinkBatchNote, planDefaults, sourceLinks, t, isEnglish, name, unit, contentText, servingsLabel, languageButton,
+    ingredientsFor, stepFor, servingsFor, batchVolumeFor, drinkBatchVolumeFor, drinkBatchNote, planDefaults, sourceLinks, t, isEnglish, name, unit, contentText, servingsLabel, languageButton, shoppingLinks,
     recipeInLanguage: (id, lang) => (lang === 'en' ? english.data : originalData).recipes.find(entry => entry.id === id),
   };
 

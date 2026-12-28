@@ -371,7 +371,7 @@
           <p class="cook-step-text">${escape(step.text)}</p>
           ${safetyMarkup(recipe, step, stepIndex)}
           ${presets && recipe.drink?.timerCue ? `<p class="muted" id="drink-timer-guidance">${escape(app.name(recipe.drink.timerCue))}</p>
-            <label class="drink-timer-ready"><input type="checkbox" data-change="drink-timer-ready" aria-describedby="drink-timer-guidance">${t('我已实测酒液达到本步温度条件', 'I measured the drink at the temperature required for this step')}</label>` : ''}
+            <label class="drink-timer-ready"><input type="checkbox" data-change="drink-timer-ready" aria-describedby="drink-timer-guidance">${t('酒液已冒热气，还没有沸腾', 'The wine is steaming but not boiling')}</label>` : ''}
           ${presets && !recipe.drink && step.appliances?.includes('pot') ? `<p class="muted">${step.timerCue ? escape(app.name(step.timerCue)) : t('汤达到本步所述的沸腾条件后再启动计时。计时结束时检查熟度，并以手中食品包装说明为准。', 'Start the timer once the broth reaches the boil described in this step. Check doneness when it ends and follow your food packet instructions.')}</p>` : ''}
           ${presets}
           <div class="cook-navigation">

@@ -290,7 +290,7 @@
         { zh: "七分熟", en: "Medium Well", time: "10–12 分钟", seconds: 600, maxSeconds: 720 },
         { zh: "全熟", en: "Well Done", time: "12–15 分钟", seconds: 720, maxSeconds: 900 }
       ],
-      notes: ["西冷脂肪相对较少，肋眼油脂较丰富。建议使用食品温度计。"]
+      notes: ["西冷脂肪相对较少，肋眼油脂较丰富。"]
     },
     {
       id: "garlic-chicken",
@@ -318,7 +318,7 @@
         step("腌制", "鸡腿放碗中，加生抽、蒜粉、红椒粉、黑胡椒和油，搅匀，冷藏 15–30 分钟。", ["chicken-thighs", "light-soy-sauce", "garlic-granules", "paprika", "black-pepper", "olive-oil"], [], "冷藏腌制 15–30 分钟", [
           timer("鸡腿 · 冷藏腌制", 15 * 60, 30 * 60)
         ]),
-        step("烤鸡腿", "预热 190°C，鸡腿平铺。带骨烤 20–30 分钟，去骨通常更短。中途翻面，最厚处中心达到 75°C 并维持至少 30 秒。", ["chicken-thighs"], ["air"], "190°C · 带骨 20–30 分钟 · 中心 75°C 至少 30 秒", [
+        step("烤鸡腿", "预热 190°C，鸡腿平铺。带骨烤 20–30 分钟，去骨通常更短。中途翻面，到时间后切开最厚处，肉要滚烫冒热气、没有粉色，肉汁清澈。未熟就继续烤。", ["chicken-thighs"], ["air"], "190°C · 带骨 20–30 分钟 · 切开检查熟透", [
           timer("带骨鸡腿", 20 * 60, 30 * 60)
         ]),
         step("加热米饭", "按包装撕开排气口，微波加热（通常 2 分钟），用叉子拨松。", ["microwave-rice"], ["micro"], "按包装 · 通常约 2 分钟", [
@@ -451,7 +451,7 @@
         step("烤红薯", "洗净切均匀小块，加油、少许盐和黑胡椒。预热 190°C，烤 15–20 分钟，中途翻动，内部软熟后取出。", ["sweet-potato", "olive-oil", "black-pepper"], ["air"], "190°C · 15–20 分钟", [
           timer("红薯", 15 * 60, 20 * 60)
         ]),
-        step("烤鸡翅", "平铺炸篮，190°C 烤 20–30 分钟，中途翻面，最后 3 分钟刷少量蜂蜜。确认中心 75°C 并维持至少 30 秒。", ["chicken-wings", "honey"], ["air"], "190°C · 20–30 分钟 · 中心 75°C 至少 30 秒", [
+        step("烤鸡翅", "平铺炸篮，190°C 烤 20–30 分钟，中途翻面，最后 3 分钟刷少量蜂蜜。切开最厚处，肉要滚烫冒热气、没有粉色，肉汁清澈。未熟就继续烤。", ["chicken-wings", "honey"], ["air"], "190°C · 20–30 分钟 · 切开检查熟透", [
           timer("鸡翅 · 总加热", 20 * 60, 30 * 60), timer("鸡翅 · 刷蜂蜜后的最后一段", 180)
         ]),
         step("配菜", "微波加热混合蔬菜，与红薯和鸡翅装盘。", ["mixed-vegetables", "sweet-potato", "chicken-wings"], ["micro"])
@@ -1077,7 +1077,7 @@
               timer("首次熟度检查 · 从入锅起计", 16 * 60),
               timer("需要加烤时 · 复查", 2 * 60)
             ]),
-          safety: "用干净的食品温度计从侧面测中心，确认达到 75°C 并保持至少 30 秒。没有温度计时，切开最厚处，确认里面热气腾腾、肉无粉红且肉汁清澈。",
+          safety: "切开最厚处，确认里面热气腾腾、肉无粉红且肉汁清澈。未熟就继续加热。",
           sourceIds: ["cooking", "separating"]
         },
         step("叠成三层汉堡", "下层面包涂一半酱，放洋葱丁、生菜、芝士片和一片热肉饼。盖上中层，涂余下的酱，放余下的洋葱、生菜和波纹酸黄瓜片。想做双肉饼版，可加第二片已分批炸熟的牛肉饼，最后盖上包顶。", ["sesame-burger-bun", "tesco-frozen-beef-quarter-pounder", "cheese-slices", "lettuce", "onion", "dill-pickles", "mayonnaise", "yellow-mustard"])
@@ -1130,16 +1130,16 @@
             "pork-sausages": {
               title: { zh: "先煎烤肠", en: "Cook the sausage first" },
               text: {
-                zh: "按包装用小炒锅煎烤肠，期间翻面。生烤肠须完全熟透，有温度计可测最厚处达 75°C 并保持 30 秒。已熟烤肠按包装加热。盛到干净盘里，沿长度切半以便夹入饼里。",
-                en: "Pan-fry the sausage according to the pack, turning it as directed. Cook raw sausages through. With a thermometer, check the thickest part reaches 75°C for 30 seconds. Heat precooked sausages as directed on the pack. Transfer to a clean plate, then halve it lengthways for wrapping."
+                zh: "按包装用小炒锅煎烤肠，期间翻面。生烤肠须完全熟透，切开最厚处看，里面要滚烫、没有粉色。已熟烤肠按包装加热。盛到干净盘里，沿长度切半以便夹入饼里。",
+                en: "Pan-fry the sausage according to the pack, turning it as directed. Cook raw sausages through. Cut into the thickest part and check that it is steaming hot with no pink. Heat precooked sausages as directed on the pack. Transfer to a clean plate, then halve it lengthways for wrapping."
               },
               setting: { zh: "烤肠按包装", en: "Follow the sausage packet" }
             },
             "bacon-and-sausage": {
               title: { zh: "先煎烤肠和培根", en: "Cook the sausage and bacon first" },
               text: {
-                zh: "先按包装煎烤肠，再按包装煎熟培根。生烤肠须完全熟透，有温度计可测最厚处达 75°C 并保持 30 秒。已熟烤肠按包装加热。盛到干净盘里，把烤肠沿长度切半。",
-                en: "Pan-fry the sausage first, then the bacon, following each pack. Cook raw sausages through. With a thermometer, check the thickest part reaches 75°C for 30 seconds. Heat precooked sausages as directed on the pack. Set the cooked meat aside on a clean plate and halve the sausage lengthways."
+                zh: "先按包装煎烤肠，再按包装煎熟培根。生烤肠须完全熟透，切开最厚处看，里面要滚烫、没有粉色。已熟烤肠按包装加热。盛到干净盘里，把烤肠沿长度切半。",
+                en: "Pan-fry the sausage first, then the bacon, following each pack. Cook raw sausages through. Cut into the thickest part and check that it is steaming hot with no pink. Heat precooked sausages as directed on the pack. Set the cooked meat aside on a clean plate and halve the sausage lengthways."
               },
               setting: { zh: "烤肠和培根各按包装", en: "Follow each packet" }
             }
@@ -1190,7 +1190,7 @@
         step("调牛肉榨菜馅", "榨菜冲洗后挤干切碎，小葱切葱花。牛肉末加生抽、蚝油、黑胡椒和清水，顺一个方向搅到发黏，再拌入榨菜和葱花。", ["beef-mince", "zha-cai", "spring-onion", "light-soy-sauce", "oyster-sauce", "black-pepper", "water"]),
         step("包馅，压薄", "饼皮室温放 3–5 分钟，能弯折就行。对半切开，每半放一半馅，边缘留 1.5 cm。对折成扇形并捏紧，放在烘焙纸上轻压到约 1.5 cm 厚。表面抹少许水，撒白芝麻。", ["frozen-shou-zhua-bing", "sesame-seeds"]),
         step("先烤一面", "空气炸锅 200°C 预热 3 分钟。连纸放入锅盔，烤 10 分钟。", [], ["air"], "200°C · 10 分钟", [timer("锅盔翻面", 600)]),
-        step("翻面，检查肉馅", "翻面再烤 6–10 分钟，颜色太深就降到 180°C。用干净探针测最厚处，中心应达到 75°C 并保持 30 秒。没有温度计就切开看，肉馅要滚烫、没有粉色。未熟就继续烤。", [], ["air"], "200°C · 再烤 6–10 分钟", [timer("检查肉馅中心", 360, 600)])
+        step("翻面，检查肉馅", "翻面再烤 6–10 分钟，颜色太深就降到 180°C。切开最厚处看，肉馅要滚烫、没有粉色。未熟就继续烤。", [], ["air"], "200°C · 再烤 6–10 分钟", [timer("检查肉馅中心", 360, 600)])
       ],
       notes: [
         "馅别贪多。包得太厚，饼皮烤焦了里面还没熟。",
@@ -1419,7 +1419,7 @@
         step("切块，拌入调味料", "先沥干菠萝，切成一口大小。用另一块砧板把牛排切成大小相近的方块。牛肉拌入生抽、蚝油、白糖和烧烤料，抓匀至表面均匀挂汁。", ["steak-choice", "pineapple", "light-soy-sauce", "oyster-sauce", "sugar", "bbq-seasoning"]),
         step("冷藏腌制", "盖好牛肉，放入冰箱腌 15 分钟。菠萝先放在一旁，等到穿串时再加。", ["steak-choice"], [], "冷藏 · 15 分钟", [timer("腌好后穿串", 900)]),
         step("穿串，先烤一面", "牛肉和菠萝交替穿上短竹签，表面薄薄刷油。串与串之间留出空隙，放进炸篮先烤 7 分钟。剩余的生肉腌汁丢弃。", ["steak-choice", "pineapple", "vegetable-oil"], ["air"], "200°C · 7 分钟", [timer("翻面", 420)]),
-        step("翻面烤熟", "用夹子逐串翻面，散铺的就逐块翻动。继续烤约 8 分钟，留意菠萝上色。取最大一块牛肉检查中心，需彻底烹熟的牛肉可用探针确认中心达到 75°C 并保持 30 秒。未熟就续烤再查，装入干净的盘子。", ["steak-choice", "pineapple"], ["air"], "200°C · 再烤 8 分钟", [timer("检查牛肉中心", 480)])
+        step("翻面烤熟", "用夹子逐串翻面，散铺的就逐块翻动。继续烤约 8 分钟，留意菠萝上色。取最大一块牛肉切开检查。需彻底烹熟的牛肉，中心要滚烫、没有粉色。未熟就续烤再查，装入干净的盘子。", ["steak-choice", "pineapple"], ["air"], "200°C · 再烤 8 分钟", [timer("检查牛肉中心", 480)])
       ],
       notes: [
         "Tesco 可买西冷牛排和鲜切菠萝，Joybuy 可找生抽、蚝油和短竹签。烧烤料若含盐，先少放。"
@@ -1593,7 +1593,7 @@
       steps: [
         step("核对包装，取出酱包", "先看包装是否列出适用的空气炸锅做法。原教程用 200°C 共 20 分钟，实际以本袋温度、时间和预热要求为准。若没有适用说明，按包装列明的其他方法做，或换一款支持空炸的鸡块。把酱包取出，按说明解冻或加热。", ["bibigo-chicken", "korean-sweet-chilli-sauce"]),
         { ...step("单层摆放，先烤前半程", "按包装要求处理鸡块，在炸篮里摊开，暂不加酱。下方手动计时器填入包装指定的翻面时间。若要求中途翻面，填总时长的一半，例如总共 20 分钟就先计 10 分钟。", ["bibigo-chicken"], ["air"], "按包装 · 计时至翻面"), packetCue: { zh: "炸鸡 · 到时翻面", en: "Chicken · turn the pieces" } },
-        { ...step("翻面，再烤剩余时间", "按包装提示用夹子逐块翻面，再手动设置剩余时长。鸡块烤好后，按包装要求静置。切开最大一块，肉心要完全热透。用干净探针测最厚处，可参考中心达到 75°C 并保持 30 秒。未熟就继续加热并复查。", [], ["air"], "按包装 · 计时至熟度检查"), packetCue: { zh: "炸鸡 · 检查熟度，熟透再拌酱", en: "Chicken · check doneness before saucing" } },
+        { ...step("翻面，再烤剩余时间", "按包装提示用夹子逐块翻面，再手动设置剩余时长。鸡块烤好后，按包装要求静置。切开最大一块，肉心要滚烫冒热气、没有粉色，肉汁清澈。未熟就继续加热并复查。", [], ["air"], "按包装 · 计时至熟度检查"), packetCue: { zh: "炸鸡 · 检查熟度，熟透再拌酱", en: "Chicken · check doneness before saucing" } },
         step("趁热拌酱", "把熟透的鸡块放进干净大碗。先淋少量处理好的甜辣酱，轻轻翻拌，薄薄裹住脆皮即可。喜欢的话撒白芝麻和葱花，马上吃。", ["korean-sweet-chilli-sauce", "sesame-seeds", "spring-onion"])
       ],
       notes: [
@@ -1630,7 +1630,7 @@
         step("先看包装，再选做法", "确认包装允许空气炸锅烹饪，按要求预热或处理饺子。教程是 180°C 共 18 分钟。若包装只写水煮，先按说明煮熟，沥干后薄刷油，再短时烤脆，跳过下面两个 9 分钟计时。", ["air-fryer-gyoza"]),
         { ...step("薄薄刷油，先烤一面", "在炸篮或适用的烘焙纸上薄薄刷油。把饺子平铺好，表面再喷或刷少许油。用纸时让饺子压住纸，切勿单独放纸预热。包装与教程一致时先烤 9 分钟，否则手动计时至包装要求的翻面时间。", ["air-fryer-gyoza", "vegetable-oil"], ["air"], "教程参考 · 180°C · 9 分钟", [timer("逐个翻面", 540)]), packetCue: { zh: "烤饺子 · 逐个翻面", en: "Dumplings · turn each one" } },
         { ...step("逐个翻面，烤另一面", "用夹子逐个翻面，按包装烤完剩余时间。若采用教程参数，再烤 9 分钟。留意饺子褶边的颜色，避免烤得太硬。", [], ["air"], "教程参考 · 180°C · 再烤 9 分钟", [timer("检查馅料中心", 540)]), packetCue: { zh: "烤饺子 · 检查馅料", en: "Dumplings · check the filling" } },
-        step("检查馅料，调蘸汁", "按包装要求静置，切开最大的一只，确认馅料中心熟透、热气腾腾。肉馅可用探针检查中心达到 75°C 并保持 30 秒。若未熟透，继续加热再查。小碟里调匀生抽和香醋，按喜好滴入辣椒油。", ["light-soy-sauce", "chinese-black-vinegar", "chilli-oil"])
+        step("检查馅料，调蘸汁", "按包装要求静置，切开最大的一只，确认馅料中心熟透、热气腾腾。肉馅不能有粉色。若未熟透，继续加热再查。小碟里调匀生抽和香醋，按喜好滴入辣椒油。", ["light-soy-sauce", "chinese-black-vinegar", "chilli-oil"])
       ],
       notes: [
         "Joybuy 可搜中式速冻水饺，Tesco 可搜 Gyoza 或 Frozen Dumplings。看清包装标的是总时长还是单面时间，只有水煮说明的饺子要先煮熟。",
@@ -1843,11 +1843,11 @@
           en: "About 2 small cups by default"
         },
         timerCue: {
-          zh: "实测酒液达到 60–70°C 后，手动启动本步计时。",
-          en: "Start this step’s timer once the thermometer reads 60–70°C."
+          zh: "酒液冒热气、锅边刚出现细小气泡时，手动启动本步计时。",
+          en: "Start this step’s timer once the wine is steaming and tiny bubbles appear at the edge."
         },
         timeline: {
-          caption: {"zh": "达到 60–70°C 后计时，以浸香 20 分钟为例", "en": "When to add each spice in a 20-minute infusion. Start timing at 60–70°C."},
+          caption: {"zh": "酒液冒热气后计时，以浸香 20 分钟为例", "en": "When to add each spice in a 20-minute infusion. Start timing once it steams."},
           columns: [{"zh": "食材或操作", "en": "Ingredient or action"}, {"zh": "第 0–15 分钟", "en": "0–15 min"}, {"zh": "第 15–20 分钟", "en": "15–20 min"}, {"zh": "停止加热后", "en": "Off the heat"}],
           highlightRows: [4, 5],
           rows: [
@@ -1885,16 +1885,16 @@
       steps: [
         step("洗切水果并备香料", "用流动清水洗净橙皮和苹果，按所选批次备水果。默认用一个橙子对切，一半切约 5 mm 的片，另一半的橙皮扎入整粒丁香。调整份量时留一块带皮橙子扎丁香，其余切片。可留一片作装饰。苹果去核切片，备好八角、整根肉桂棒、蜂蜜和可选姜片。", ["orange", "apple", "whole-cloves", "star-anise", "cinnamon-stick", "honey", "fresh-ginger"], [], "备料约 5 分钟 · 肉桂和蜂蜜先放一旁"),
         potStep("加入红酒、水果和香料", "普通红酒可用炉灶锅加热。电煮锅说明书明确允许加热含酒精饮品时，也可用电煮锅。按单批用量加入干红或所选替代品、橙片、扎好丁香的橙子、苹果、八角和可选姜片。用电煮锅时，通电前投料，液体和水果低于 MAX。肉桂棒和蜂蜜留到后面。", ["red-wine", "orange", "apple", "whole-cloves", "star-anise", "fresh-ginger"], "按单批用量投料"),
-        potStep("缓慢升温，先浸香 10–15 分钟", "小火缓慢加热，适用的电煮锅用 Low Heat。用食品温度计测量酒液，探针避开锅底。达到 60–70°C 后，手动启动 10 或 15 分钟计时。若温度继续上升，就停止加热，用余温浸香，避免沸腾。", ["red-wine", "orange", "apple", "whole-cloves", "star-anise", "fresh-ginger"], "小火 · 实测液温 60–70°C · 不煮沸", [
-          timer("首段浸香 · 达温后手动启动 10 分钟", 600),
-          timer("首段浸香 · 达温后手动启动 15 分钟", 900)
+        potStep("缓慢升温，先浸香 10–15 分钟", "小火缓慢加热，适用的电煮锅用 Low Heat。看到酒液冒热气、锅边刚出现细小气泡时，手动启动 10 或 15 分钟计时。若气泡变多、快要沸腾，就停止加热，用余温浸香，避免沸腾。", ["red-wine", "orange", "apple", "whole-cloves", "star-anise", "fresh-ginger"], "小火 · 冒热气、不煮沸", [
+          timer("首段浸香 · 冒热气后手动启动 10 分钟", 600),
+          timer("首段浸香 · 冒热气后手动启动 15 分钟", 900)
         ]),
-        potStep("加入肉桂棒，浸香最后 5 分钟", "首段计时结束后，放入整根肉桂棒，再温热浸香 5 分钟。温度偏高时关火，用余温浸香。", ["cinnamon-stick"], "最后 5 分钟 · 观察液温 · 避免沸腾", [
+        potStep("加入肉桂棒，浸香最后 5 分钟", "首段计时结束后，放入整根肉桂棒，再温热浸香 5 分钟。温度偏高时关火，用余温浸香。", ["cinnamon-stick"], "最后 5 分钟 · 保持冒热气 · 避免沸腾", [
           timer("肉桂 · 入锅后手动启动 5 分钟", 300)
         ]),
         potStep("关火、加蜂蜜并过滤", "停止加热。若用电煮锅，拨到 OFF 后拔电。按口味搅入蜂蜜，捞出水果和香料，过滤到耐热杯中。可用预留橙片装饰。稍放凉再喝。", ["honey", "orange"], "关火后加蜂蜜 · 稍凉后饮用")
       ],
-      notes: ["15–20 分钟指达到目标温度后的浸香时间。备料约 5 分钟，升温时间视初始液温和设备而定。", "普通干红可选 Merlot、Shiraz 或 Tempranillo。使用 0.0% 红酒或红葡萄汁时，按同样顺序浸香。葡萄汁通常可少加或不加蜂蜜。"]
+      notes: ["15–20 分钟指酒液冒热气后的浸香时间。备料约 5 分钟，升温时间视初始液温和设备而定。", "普通干红可选 Merlot、Shiraz 或 Tempranillo。使用 0.0% 红酒或红葡萄汁时，按同样顺序浸香。葡萄汁通常可少加或不加蜂蜜。"]
     }
   ];
 
@@ -1938,7 +1938,7 @@
     parameter("香蕉燕麦蛋糕", "Banana Oat Cake", "air", "160°C", "25 分钟", "蛋奶糊只装七八分满。检查中心无生蛋液，稍凉再脱模。"),
     parameter("黄油烤苹果", "Butter-Baked Apples", "air", "180°C", "20 分钟", "切面朝上，不翻面。叉子能轻松插入果肉即可。"),
     parameter("香甜玉米烙", "Sweet Corn Pancake", "air", "180°C", "先烤 15–20 分钟", "原教程 29 分钟。首次提前检查，未成饼再每次续烤 3–5 分钟。"),
-    parameter("韩式甜辣炸鸡", "Korean Sweet Chilli Fried Chicken", "air", "按包装", "按包装分段", "教程为 200°C 共 20 分钟。按包装翻面，鸡肉熟透再拌酱，中心可参考 75°C 保持 30 秒。"),
+    parameter("韩式甜辣炸鸡", "Korean Sweet Chilli Fried Chicken", "air", "按包装", "按包装分段", "教程为 200°C 共 20 分钟。按包装翻面，鸡肉切开没有粉色、完全熟透再拌酱。"),
     parameter("空气炸锅烤饺子", "Air Fryer Dumplings", "air", "180°C（教程）", "9 + 9 分钟", "包装相符才用这两段时间，中途翻面，检查馅心。仅可水煮的先煮熟再短时烤脆。"),
     parameter("葱油拌面 · 烤葱白", "Spring Onion Whites", "air", "160°C", "4–5 分钟", "葱白拌 5 ml 油，放入适配的锡纸碗或小烤碟。"),
     parameter("葱油拌面 · 烤葱绿", "Spring Onion Greens", "air", "150°C", "4–6 分钟", "加葱绿和 5 ml 油。第 3 分钟检查，葱白金黄、葱绿边缘微褐即可。"),
@@ -1951,8 +1951,8 @@
     parameter("冷冻薯饼", "Frozen Hash Browns", "air", "180–200°C", "12–15 分钟", "以当前产品包装说明为准。"),
     parameter("猪肉香肠", "Pork Sausages", "air", "180°C", "12–16 分钟", "中途翻面，完全熟透。"),
     parameter("培根", "Bacon", "air", "180°C", "5–8 分钟", "完全熟透。"),
-    parameter("鸡腿", "Chicken Thighs", "air", "190°C", "20–30 分钟", "带骨参考，去骨通常更短。中途翻面，中心 75°C 至少 30 秒。"),
-    parameter("鸡翅", "Chicken Wings", "air", "190°C", "20–30 分钟", "中途翻面，中心 75°C 至少 30 秒。"),
+    parameter("鸡腿", "Chicken Thighs", "air", "190°C", "20–30 分钟", "带骨参考，去骨通常更短。中途翻面，切开最厚处没有粉色、肉汁清澈。"),
+    parameter("鸡翅", "Chicken Wings", "air", "190°C", "20–30 分钟", "中途翻面，切开最厚处没有粉色、肉汁清澈。"),
     parameter("三文鱼", "Salmon Fillet", "air", "180°C", "10–15 分钟", "按厚度调整，确认熟透。"),
     parameter("牛排", "Steak", "air", "200°C", "5–15 分钟", "厚约 2–2.5cm 的冷藏完整牛排。对应熟度时间见菜谱，须核实牛排类型与熟度。"),
     parameter("小土豆", "Baby Potatoes", "air", "190°C", "20–25 分钟", "中途摇晃，至内部软熟。"),
@@ -1981,7 +1981,7 @@
     parameter("韩式年糕", "Korean Rice Cakes", "pot", "按包装准备，入汤后复沸", "约 5–8 分钟", "按包装煮至软熟，轻搅防粘。"),
     parameter("青菜（小白菜或娃娃菜）", "Leafy Greens (Pak Choi or Baby Chinese Cabbage)", "pot", "洗净下入沸汤，等汤复沸", "约 1–4 分钟", "小白菜通常 1–2 分钟，娃娃菜约 2–4 分钟。按叶片和菜梗大小调整，煮至熟。"),
     parameter("蛋花", "Egg Ribbons", "pot", "将打散的蛋液沿沸汤细细倒入", "煮至完全凝固", "保持适度沸腾，蛋液完全凝固后再盛出。"),
-    parameter("经典圣诞热红酒", "Classic Christmas Mulled Wine", "pot", "用食品温度计测量酒液，目标约 60–70°C，始终避免沸腾", "达到目标温度后温热浸香约 15–20 分钟", "最后 5 分钟放入整根肉桂棒，关火后搅入蜂蜜。普通红酒可用炉灶锅，使用电煮锅须按设备说明。")
+    parameter("经典圣诞热红酒", "Classic Christmas Mulled Wine", "pot", "小火加热到冒热气、锅边刚有细小气泡，始终避免沸腾", "冒热气后温热浸香约 15–20 分钟", "最后 5 分钟放入整根肉桂棒，关火后搅入蜂蜜。普通红酒可用炉灶锅，使用电煮锅须按设备说明。")
   ];
 
   const day = (Brunch, Dinner) => ({ Brunch, Dinner });
@@ -2019,7 +2019,7 @@
   const safety = [
     {
       title: "空气炸锅使用注意事项",
-      text: "炸篮应留足空间，食材尽量平铺。生鸡肉必须彻底熟透，建议用食品温度计。冷冻加工食品按包装说明操作。预热时应等食材能压住烘焙纸再放入。接触生肉的器具清洗后方可再次使用。"
+      text: "炸篮应留足空间，食材尽量平铺。生鸡肉必须彻底熟透，切开最厚处，肉要滚烫冒热气、没有粉色，肉汁清澈。冷冻加工食品按包装说明操作。预热时应等食材能压住烘焙纸再放入。接触生肉的器具清洗后方可再次使用。"
     },
     {
       title: "微波炉使用注意事项",
@@ -2040,7 +2040,7 @@
   ];
 
   window.KITCHEN_DATA = {
-    sourceIntro: "食材用量和成本估算以各食谱的默认份量为基础。Tesco、Lidl、M&S 可作日常采购参考，亚洲食材也可在 Joybuy 查找。冷冻食品优先遵循包装说明。",
+    sourceIntro: "食材用量以各食谱的默认份量为基础。日常食材可在 Tesco 和 Amazon 采购，亚洲食材可在 Joybuy 查找。冷冻食品优先遵循包装说明。",
     recipes,
     noodleRecipeIds: [
       "tomato-beef-noodles", "prawn-udon", "tomato-egg-noodles",

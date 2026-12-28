@@ -19,6 +19,11 @@
     condiments: ['调味品清单', 'Seasonings'],
     safety: ['食品安全', 'Food safety'],
   };
+  const shops = [
+    { retailer: 'Joybuy', url: 'https://www.joybuy.co.uk/', items: ['适合买亚洲食材：挂面、粉丝、冷冻水饺和馄饨、肥牛卷、鱼丸、虾滑、响铃卷、年糕、午餐肉、火锅底料、芝麻酱、紫菜和中式调味品。', 'Good for Asian ingredients: wheat and glass noodles, frozen dumplings and wontons, sliced beef rolls, fish balls, shrimp paste, bean curd rolls, rice cakes, luncheon meat, hot pot bases, sesame paste, dried seaweed and Chinese seasonings.'] },
+    { retailer: 'Tesco', url: 'https://www.tesco.com/shop/en-GB', items: ['适合买日常生鲜：鸡蛋、牛奶、肉类、虾仁、豆腐、蔬菜水果、面包、芝士和常用调味料。', 'Good for everyday fresh food: eggs, milk, meat, prawns, tofu, fruit and vegetables, bread, cheese and common seasonings.'] },
+    { retailer: 'Amazon', url: 'https://www.amazon.co.uk/', items: ['适合补买耐放的食材：黑芝麻、榨菜、炼乳、香料和大包装调味品。', 'Useful for foods that keep well: black sesame seeds, zha cai, condensed milk, spices and larger packs of seasonings.'] },
+  ];
   const shoppingUnits = {
     g: ['g', 'gram', 'grams'],
     kg: ['kg', 'kilogram', 'kilograms'],
@@ -37,7 +42,6 @@
   };
   let copyFallback = false;
   let selectionOpen = false;
-  let removedOpen = false;
 
   const app = () => window.Kitchen;
   const escape = (value) => app().esc(value ?? '');
@@ -129,22 +133,22 @@
   function listIngredients() {
     const settings = shopping();
     const rows = new Map();
-    function add(ingredient, count, customId) {
+    function add(ingredient, count, customId, recipeId) {
       if (!customId && (ingredient.shopping === false || (ingredient.optional && !settings.includeOptional))) return;
       if (ingredient.components?.length) {
-        ingredient.components.forEach((part) => add({ ...ingredient, ...part, components: null }, count, customId));
+        ingredient.components.forEach((part) => add({ ...ingredient, ...part, components: null }, count, customId, recipeId));
         return;
       }
       const key = `${ingredient.id}|${ingredient.unit || ''}`;
       if (!rows.has(key)) {
         rows.set(key, {
           key, id: ingredient.id, zh: ingredient.zh, en: ingredient.en, unit: ingredient.unit || '', category: ingredient.category,
-          min: 0, max: 0, hasAmount: false, approx: null, notes: new Set(), customIds: new Set(), generated: false,
+          min: 0, max: 0, hasAmount: false, approx: null, notes: new Set(), customIds: new Set(), links: '',
         });
       }
       const row = rows.get(key);
       if (customId) row.customIds.add(customId);
-      else row.generated = true;
+      row.links ||= app().shoppingLinks(ingredient, recipeId);
       const interval = ranges(ingredient.amount);
       if (interval) {
         row.min += interval[0] * count;
@@ -163,19 +167,19 @@
       if (!recipe) return;
       const amount = recipe.drink ? drinkVolume(recipe, volume) : undefined;
       const count = recipe.drink ? 1 : portions(servings);
-      app().ingredientsFor(recipe, amount).forEach((ingredient) => add(ingredient, count));
+      app().ingredientsFor(recipe, amount).forEach((ingredient) => add(ingredient, count, undefined, id));
     });
     settings.custom.forEach((ingredient) => add(ingredient, 1, ingredient.customId));
     return [...rows.values()];
   }
 
-  function shoppingRows(excluded = false, allRows = listIngredients()) {
-    const rows = allRows.filter((row) => shopping().excluded.includes(row.key) === excluded);
+  function shoppingRows() {
+    const rows = listIngredients();
     const honey = rows.filter((row) => row.id === 'honey');
     if (honey.length < 2) return rows;
-    // Retain each unit key for saved flags and exclusions.
+    // Retain each unit key for saved flags.
     return rows.flatMap((row) => {
-      if (row === honey[0]) return [{ ...row, measures: honey }];
+      if (row === honey[0]) return [{ ...row, measures: honey, customIds: new Set(honey.flatMap((part) => [...part.customIds])) }];
       return row.id === 'honey' ? [] : [row];
     });
   }
@@ -192,6 +196,11 @@
       if (active) flags[part.key] = flag;
       else delete flags[part.key];
     }
+  }
+
+  function splitAtHome(rows) {
+    const atHome = rows.filter((row) => shoppingFlag(row) === 'pantry');
+    return [rows.filter((row) => !atHome.includes(row)), atHome];
   }
 
   function displayQuantity(row) {
@@ -219,9 +228,10 @@
       </label>
       <span class="shopping-quantity">${escape(displayQuantity(row))}</span>
       <div class="shopping-actions">
+        ${row.customIds.size ? `<button type="button" class="text-button" data-action="shopping-delete" data-key="${key}" aria-label="${t(`删除手动添加的${item}`, `Delete the ${item} you added`)}">${t('删除', 'Delete')}</button>` : ''}
         <button type="button" class="status-pill" data-action="shopping-pantry" data-key="${key}" aria-label="${t(`${flag === 'pantry' ? '取消' : '标记'}${item}家中已有`, flag === 'pantry' ? `Unmark ${item} as already at home` : `Mark ${item} as already at home`)}" aria-pressed="${pressed(flag === 'pantry')}">${t('家中已有', 'At home')}</button>
-        <button type="button" class="text-button" data-action="shopping-remove" data-key="${key}" aria-label="${t(`从购物清单移除${item}`, `Remove ${item} from the list`)}">${t('移除', 'Remove')}</button>
       </div>
+      ${row.links ? `<div class="shopping-links">${row.links}</div>` : ''}
     </li>`;
   }
 
@@ -234,11 +244,19 @@
     return `<select data-change="shopping-volume" data-recipe="${id}" aria-label="${label}${t('制作容量', ' batch volume')}">${options}</select>`;
   }
 
+  function newSelection(recipe) {
+    return recipe.drink ? { id: recipe.id, volume: app().batchVolumeFor(recipe.id) } : { id: recipe.id, servings: 1 };
+  }
+
   function renderSelection() {
     const recipes = app().data.recipes;
     const entries = shopping().selected ?? [];
     return `<details class="surface shopping-selection"${selectionOpen ? ' open' : ''}>
       <summary>${t(`选择菜谱（已选 ${entries.length} 道）`, `Choose recipes (${entries.length} selected)`)}</summary>
+      <div class="selection-tools">
+        <button type="button" class="secondary-button" data-action="shopping-select-all"${entries.length === recipes.length ? ' disabled' : ''}>${t('全选', 'Select all')}</button>
+        <button type="button" class="secondary-button" data-action="shopping-select-none"${entries.length ? '' : ' disabled'}>${t('全不选', 'Clear all')}</button>
+      </div>
       <div class="selection-grid">${recipes.map((recipe) => {
         const entry = entries.find((item) => item.id === recipe.id);
         const id = escape(recipe.id);
@@ -272,16 +290,15 @@
   function renderShopping() {
     const settings = shopping();
     const usePlan = settings.selected === null;
-    const allRows = listIngredients();
-    const rows = shoppingRows(false, allRows);
-    const hidden = settings.excluded.length ? shoppingRows(true, allRows) : [];
+    const rows = shoppingRows();
+    const [needed, atHome] = splitAtHome(rows);
     const outstanding = rows.filter((row) => !shoppingFlag(row)).length;
     const drinkShopping = !usePlan && settings.selected.some(({ id }) => app().recipe(id)?.drink)
       ? app().data.drinkShopping ?? []
       : [];
     return `<section class="page-wrap">
       <header class="page-heading">${isEnglish() ? '' : '<p class="eyebrow" lang="en">SHOPPING LIST</p>'}<h1>${t('购物清单', 'Shopping list')}</h1>
-        <p>${t('同一食材的相同单位会自动合计。量勺以小勺 5 ml、大勺 15 ml 为参考。勾选表示已购买，也可以标记家中已有。', 'Amounts are added together when the ingredient and unit match. A teaspoon is 5 ml and a tablespoon is 15 ml. Tick off what you’ve bought or mark what you already have at home.')}</p>
+        <p>${t('同一食材的相同单位会自动合计。量勺以小勺 5 ml、大勺 15 ml 为参考。勾选表示已购买。点“家中已有”，食材会划线并移到清单最下面，再点一次可恢复。', 'Amounts are added together when the ingredient and unit match. A teaspoon is 5 ml and a tablespoon is 15 ml. Tick off what you’ve bought. Items marked “At home” are crossed out and moved to the bottom. Tap again to bring them back.')}</p>
       </header>
       <div class="page-tools shopping-controls">
         <div class="segmented" aria-label="${t('购物清单来源', 'Shopping list source')}" role="group">
@@ -302,22 +319,21 @@
         <div class="shopping-list">
           <p class="shopping-status" role="status">${t(`${rows.length} 项食材 · ${outstanding} 项待买`, `${rows.length} ${rows.length === 1 ? 'item' : 'items'} · ${outstanding} to buy`)}</p>
           ${Object.entries(groups).map(([group, [zh, en]]) => {
-            const items = rows.filter((row) => (groups[row.category] ? row.category : 'other') === group);
+            const items = needed.filter((row) => (groups[row.category] ? row.category : 'other') === group);
             return items.length ? `<section class="surface shopping-group"><h2>${t(zh, en)}${isEnglish() ? '' : `<small lang="en">${en}</small>`}</h2><ul>${items.map(renderShoppingRow).join('')}</ul></section>` : '';
           }).join('')}
           ${rows.length ? '' : `<p class="surface empty-state">${t('清单暂时为空。选择菜谱或手动添加食材即可开始。', 'Your list is empty. Choose recipes or add an ingredient to get started.')}</p>`}
-          ${hidden.length ? `<details class="surface shopping-removed"${removedOpen ? ' open' : ''}>
-            <summary>${t(`已移除的菜谱食材（${hidden.length}）`, `Removed recipe ingredients (${hidden.length})`)}</summary>
-            <ul>${hidden.map((row) => `<li><span>${escape(name(row))} · ${escape(displayQuantity(row))}</span><button type="button" class="text-button" data-action="shopping-restore" data-key="${escape(row.key)}" aria-label="${t('恢复', 'Restore ')}${escape(name(row))}">${t('恢复', 'Restore')}</button></li>`).join('')}</ul>
-          </details>` : ''}
+          ${atHome.length ? `<section class="surface shopping-group shopping-at-home"><h2>${t('家中已有', 'Already at home')}</h2><ul>${atHome.map(renderShoppingRow).join('')}</ul></section>` : ''}
         </div>
         ${renderManualForm()}
       </div>
       <section class="surface plan-notes">
         <h2>${t('采购渠道参考', 'Where to shop')}</h2>
-        <p><strong>Joybuy</strong> ${t('可作为查找挂面、乌冬面、粉丝、冷冻水饺和馄饨、肥牛卷、鱼丸、虾滑、响铃卷、年糕、韩式方便面、午餐肉、火锅底料和亚洲调味品的渠道。', 'may stock wheat noodles, udon, glass noodles, frozen dumplings and wontons, sliced beef rolls, fish balls, shrimp paste, crispy bean curd rolls, rice cakes, Korean instant noodles, luncheon meat, hot pot bases and Asian seasonings.')}</p>
-        <p><strong>Tesco</strong> ${t('可作为查找鸡蛋、番茄、虾仁、豆腐、青菜、土豆、葱蒜、香菇和芝士片的渠道。商品供应及价格以实际查询为准。', 'may stock eggs, tomatoes, prawns, tofu, leafy greens, potatoes, spring onions, garlic, shiitake and sliced cheese. Check current availability and prices.')}</p>
-        ${drinkShopping.map(({ retailer, items }) => `<p><strong>${escape(retailer)}</strong> ${escape(items)}</p>`).join('')}
+        <ul class="shop-channels">${shops.map(({ retailer, url, items }) => {
+          const drinks = drinkShopping.filter((entry) => entry.retailer === retailer).map((entry) => t(`所选饮品可找${entry.items}。`, `For your chosen drinks: ${entry.items}.`)).join('');
+          return `<li><a href="${url}" target="_blank" rel="noopener noreferrer">${retailer}</a><p>${t(...items)}${drinks ? ` ${escape(drinks)}` : ''}</p></li>`;
+        }).join('')}</ul>
+        <p>${t('商品供应及价格以各平台当前页面为准。', 'Check each shop for current availability and prices.')}</p>
       </section>
     </section>`;
   }
@@ -395,15 +411,17 @@
       ? t('本周购物清单', 'This week’s shopping list')
       : t('自选菜谱购物清单', 'Shopping list for selected recipes');
     const flags = { bought: t('[已买]', '[Bought]'), pantry: t('[家中已有]', '[At home]') };
+    const [needed, atHome] = splitAtHome(rows);
+    const line = (row) => {
+      const label = isEnglish() ? name(row) : [row.zh, row.en].filter(Boolean).join(' / ');
+      return `${flags[shoppingFlag(row)] || t('[待买]', '[To buy]')} ${label} · ${displayQuantity(row)}`;
+    };
     const lines = Object.entries(groups).flatMap(([group, labels]) => {
-      const items = rows.filter((row) => (groups[row.category] ? row.category : 'other') === group);
+      const items = needed.filter((row) => (groups[row.category] ? row.category : 'other') === group);
       if (!items.length) return [];
-      return ['', t(...labels), ...items.map((row) => {
-        const label = isEnglish() ? name(row) : [row.zh, row.en].filter(Boolean).join(' / ');
-        return `${flags[shoppingFlag(row)] || t('[待买]', '[To buy]')} ${label} · ${displayQuantity(row)}`;
-      })];
+      return ['', t(...labels), ...items.map(line)];
     });
-    return [`${name(app().brand)} · ${title}`, ...lines].join('\n');
+    return [`${name(app().brand)} · ${title}`, ...lines, ...(atHome.length ? ['', t('家中已有', 'Already at home'), ...atHome.map(line)] : [])].join('\n');
   }
 
   async function copyShoppingList() {
@@ -480,23 +498,22 @@
         restoreShoppingFocus(action, key);
         return true;
       }
-      case 'shopping-remove': {
+      case 'shopping-delete': {
         const row = shoppingRows().find((item) => item.key === key);
         if (!row) return true;
-        for (const part of row.measures ?? [row]) {
-          settings.custom = settings.custom.filter((ingredient) => !part.customIds.has(ingredient.customId));
-          if (part.generated) settings.excluded.push(part.key);
-        }
-        changeSaved(t('已从购物清单移除', 'Removed from the shopping list.'));
+        settings.custom = settings.custom.filter((ingredient) => !row.customIds.has(ingredient.customId));
+        changeSaved(t('已删除手动添加的食材', 'The ingredient you added was deleted.'));
         return true;
       }
-      case 'shopping-restore': {
-        const row = shoppingRows(true).find((item) => item.key === key);
-        if (!row) return false;
-        const keys = new Set((row.measures ?? [row]).map((part) => part.key));
-        settings.excluded = settings.excluded.filter((entry) => !keys.has(entry));
-        removedOpen = true;
-        changeSaved(t('已恢复食材', 'Ingredient restored.'));
+      case 'shopping-select-all':
+      case 'shopping-select-none': {
+        if (!Array.isArray(settings.selected)) return true;
+        const chosen = settings.selected;
+        // Keep the portions already set for recipes that stay selected.
+        settings.selected = action === 'shopping-select-none' ? [] : app().data.recipes.map((entry) => chosen.find(({ id }) => id === entry.id) ?? newSelection(entry));
+        selectionOpen = true;
+        changeSaved();
+        document.querySelector(`[data-action="shopping-select-${action === 'shopping-select-none' ? 'all' : 'none'}"]`)?.focus({ preventScroll: true });
         return true;
       }
       case 'shopping-add-focus': {
@@ -554,7 +571,7 @@
         const entry = app().recipe(recipe);
         if (!entry) return false;
         settings.selected = settings.selected.filter((item) => item.id !== recipe);
-        if (element.checked) settings.selected.push(entry.drink ? { id: recipe, volume: app().batchVolumeFor(recipe) } : { id: recipe, servings: 1 });
+        if (element.checked) settings.selected.push(newSelection(entry));
         selectionOpen = true;
         changeSaved();
         break;
@@ -623,7 +640,7 @@
       category: get('category') || match?.category || 'other',
       note: amount === null ? [raw, enteredUnit].filter(Boolean).join(' ') : '',
     });
-    shopping().excluded = shopping().excluded.filter((entry) => entry !== key);
+    if (shopping().flags[key] === 'pantry') delete shopping().flags[key];
     changeSaved(t('已添加到购物清单', 'Added to the shopping list.'));
     document.querySelector(`[data-form="shopping-add"] [name="${nameField()}"]`)?.focus({ preventScroll: true });
     return true;
