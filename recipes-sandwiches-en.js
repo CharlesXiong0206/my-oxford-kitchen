@@ -144,5 +144,50 @@ window.KITCHEN_SANDWICHES_EN = {
         text: "Pour the dressing over the beef and toss. Taste before adding the second teaspoon of chilli oil. Add the coriander and optional toasted sesame seeds, toss lightly and serve."
       }
     ]
+  },
+  'bacon-mushroom-chicken-rice': {
+    notes: [
+      "The chicken and bacon are both salty, so add salt last. You may not need any.",
+      "The sauce thickens as it cools. Loosen it with a little warm water when reheating. Leftover sauce is good in a sandwich. Keep it in the fridge and use within 2 days."
+    ],
+    steps: [
+      { title: "Start the chicken", text: "Preheat the air fryer as directed on the chicken packet. Cook in a single layer, turning halfway through. Cut into the thickest part. It should be steaming hot with no pink. Cook longer if needed.", setting: "Temperature and time from the packet" },
+      { title: "Prepare the rest", text: "Trim and slice the mushrooms. Finely dice the bacon and onion. Take the chill off the milk and weigh the flour." },
+      { title: "Crisp the bacon", text: "Heat the oil in the small pan over medium heat. Fry the bacon until the fat runs and the edges are golden, then lift it out. Keep the fat in the pan.", setting: "Medium heat · until golden" },
+      { title: "Fry the onion and mushrooms", text: "Cook the onion in the bacon fat until translucent. Add half the butter, all the mushrooms and some black pepper. Fry until the mushrooms release their juices and start to colour at the edges.", setting: "Medium heat · about 5 min", timers: ["Mushrooms · check for juices and colour"] },
+      { title: "Cook the flour", text: "Turn the heat to low and push the mushrooms aside. Melt the rest of the butter in the space, add the flour and stir for about 1 minute until no dry flour remains. Mix with the mushrooms.", setting: "Low heat · about 1 min" },
+      { title: "Add the milk a little at a time", text: "Pour in a splash of milk and stir until smooth before adding more. Once it is all in, add 25 ml of warm water the same way, stirring out any lumps. Simmer gently for 2–3 minutes until the sauce coats a spoon. Add a little more water if it is too thick.", setting: "Low heat · 2–3 min", timers: ["Mushroom sauce · check thickness"] },
+      { title: "Heat the rice and vegetables", text: "Microwave the rice and mixed vegetables separately as directed on the packets until piping hot. Drain the vegetables.", setting: "Follow the packets" },
+      { title: "Season and serve", text: "Stir the bacon and a pinch of sugar into the sauce. Taste before adding salt. Plate the rice with the sliced chicken, vegetables and celtuce, then spoon over the sauce." }
+    ]
+  },
+  'teriyaki-beef-rice': {
+    notes: [
+      "Cornflour sinks, so stir the sauce again just before it goes in.",
+      "You can also blanch the beef in the electric pot. Keep the water and food below MAX.",
+      "For anyone pregnant, older, very young or with a weakened immune system, cook the yolk through or use British Lion eggs."
+    ],
+    steps: [
+      { title: "Mix the sauce and slice the onion", text: "Stir together both soy sauces, the oyster sauce, honey, cornflour, black pepper and 60 ml of water. Slice the onion and ginger." },
+      { title: "Blanch the beef", text: "Half-fill the small pan with water and bring to the boil with the ginger. Loosen the beef slices as you add them. Once the water boils again, cook for 1–2 minutes until no pink remains. Skim off the foam, drain the beef, then empty and dry the pan.", setting: "1–2 min after it returns to the boil", timers: ["Beef · check after it boils again"] },
+      { title: "Fry an egg", text: "Heat 1 tsp of oil over medium heat. Fry the egg until the white is set and the yolk is done to your liking. Set aside.", setting: "Medium heat" },
+      { title: "Soften the onion", text: "Add another 1 tsp of oil and fry the onion over medium heat until soft and lightly coloured at the edges.", setting: "Medium heat · about 4 min", timers: ["Onion · check it is soft"] },
+      { title: "Coat in the sauce", text: "Return the beef to the pan. Stir the sauce again and pour it in. Toss over medium heat for 1–2 minutes until it thickens and clings to the beef.", setting: "Medium heat · 1–2 min" },
+      { title: "Serve over rice", text: "Heat the rice as directed on the packet. Spoon the beef and onion over it and top with the egg.", setting: "Heat the rice as directed" }
+    ]
+  },
+  'cheesy-tomato-beef-rice': {
+    notes: [
+      "Use mozzarella for a stretchy topping. A cheese slice melts into a creamier, saltier sauce, so start with 1 tsp of soy sauce.",
+      "If the tomatoes are underripe and sharp, increase the sugar to 1 tsp."
+    ],
+    steps: [
+      { title: "Prepare the vegetables", text: "Cut the tomatoes into small chunks, slice the onion and finely chop the garlic." },
+      { title: "Blanch the beef", text: "Half-fill the small pan with water and bring to the boil. Loosen the beef slices as you add them. Once the water boils again, cook for 1–2 minutes until no pink remains. Drain the beef, then empty and dry the pan.", setting: "1–2 min after it returns to the boil", timers: ["Beef · check after it boils again"] },
+      { title: "Cook down the tomatoes", text: "Heat the oil over medium heat and fry the onion and garlic until fragrant. Add the tomatoes and cook for 4–5 minutes, pressing with a spatula, until soft and juicy.", setting: "Medium heat · 4–5 min", timers: ["Tomatoes · check they are juicy"] },
+      { title: "Simmer the sauce", text: "Add the ketchup, soy sauce, oyster sauce, sugar and 80 ml of water. Simmer for 3–4 minutes until slightly thickened.", setting: "Medium-low heat · 3–4 min", timers: ["Tomato sauce · check thickness"] },
+      { title: "Add the beef and melt the cheese", text: "Return the beef and simmer for about 1 minute. Add black pepper and check the seasoning. Spread the cheese on top, turn off the heat, cover and leave for 1 minute to melt.", setting: "Off the heat · 1 min", timers: ["Cheese · leave to melt"] },
+      { title: "Serve over rice", text: "Heat the rice as directed on the packet, then spoon over the cheesy beef with all its sauce.", setting: "Heat the rice as directed" }
+    ]
   }
 };

@@ -272,6 +272,13 @@
     'olive-oil': tesco('254918424', 'Olive Oil 1 L'),
     'vegetable-oil': oil,
     'alcohol-free-red-wine': tesco('305972269', 'Eisberg Signature Alcohol Free Merlot 75 cl'),
+    mushrooms: tesco('287571051', 'Sliced Mushrooms 250 g'),
+    'whole-milk': tesco('251314233', 'British Whole Milk 568 ml'),
+    'grated-mozzarella': mozzarella,
+    cornflour: tesco('313514985', 'Brown & Polson Cornflour 500 g'),
+    'fruit-nut-mix': tesco('266387520', 'Fruit and Nut Mix 200 g'),
+    'dark-chocolate': tesco('300794885', 'Classic 74% Dark Chocolate 100 g'),
+    'strained-yoghurt': tesco('311220949', 'Fage Total 5% Fat Greek Recipe Yogurt 450 g'),
     'plain-flour': browseTesco('plain flour', '选购普通面粉', 'Browse plain flour'),
     cabbage: browseTesco('white cabbage', '选购卷心菜', 'Browse white cabbage'),
     'red-wine': browseTesco('merlot red wine 75cl', '选购干红，如 Merlot 75 cl', 'Browse dry red wine, such as Merlot 75 cl'),
@@ -296,6 +303,7 @@
     'dried-osmanthus': joybuy('www.joybuy.co.uk/dp/zf-osmanthus-blossoms-20g/100741265', '干桂花 20 g', 'ZF Osmanthus Blossoms 20 g'),
     'goji-berries': joybuy('www.joybuy.co.uk/dp/zheng-feng-ningxia-wolfberry-100g/10323851', '宁夏枸杞 100 g', 'Zheng Feng Ningxia Goji Berries 100 g'),
     'rock-sugar': joybuy('www.joybuy.co.uk/dp/7fresh-fine-small-yellow-rock-sugar/100010660061667', '7FRESH 小粒黄冰糖 400 g', '7FRESH Small Yellow Rock Sugar 400 g'),
+    'pickled-celtuce': joybuy('www.joybuy.co.uk/s?k=pickled+lettuce+stem', '选购即食莴笋或贡菜', 'Browse pickled celtuce or lettuce stem'),
     'korean-rice-cakes': joybuy('www.joybuy.co.uk/s?k=korean+rice+cakes', '选购韩式年糕', 'Browse Korean rice cakes'),
   };
 })();

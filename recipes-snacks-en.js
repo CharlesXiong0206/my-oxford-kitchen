@@ -145,6 +145,21 @@
         "Times are estimates for a 2 L air fryer. Start checking at the shortest time on your first try."
       ]
     },
+    "chocolate-nut-yoghurt-sandwiches": {
+      timeNote: "plus about 3 hours in the freezer",
+      steps: [
+        { title: "Add the nuts and chocolate", text: "Line the basket with parchment that has raised sides. Spread the fruit and nut mix inside, then scatter over the broken chocolate." },
+        { title: "Melt the chocolate gently", text: "Set the air fryer to 80°C and heat for 2 minutes, then take it out and stir. If there are still hard pieces, add 1 minute at a time, stirring each time. Stop as soon as the chocolate is soft, as it burns easily.", setting: "80°C · 2 min, then 1 min at a time", timers: ["Chocolate · first check", "Chocolate · extra if needed"] },
+        { title: "Mix and shape", text: "Stir until the nuts are coated and spread them out. Press with the rim of a cup to mark 4 discs, about 7 cm across. Push any loose nuts into the discs and press firmly." },
+        { title: "Freeze until firm", text: "Lift out the parchment and freeze for about 30 minutes, until the discs are hard enough to peel off.", setting: "Freeze · about 30 min", timers: ["Discs · check they are firm"] },
+        { title: "Fill with yoghurt", text: "Turn one disc flat side up and spread with half the yoghurt. Top with another disc, flat side in. Repeat with the other two." },
+        { title: "Wrap and freeze again", text: "Wrap tightly in foil and freeze for 2–3 hours until the yoghurt is firm. Leave at room temperature for 3–5 minutes before eating so they are easier to bite.", setting: "Freeze · 2–3 hours", timers: ["Sandwiches · check they are firm"] }
+      ],
+      notes: [
+        "Choose strained yoghurt, as Greek-style is usually thinner. For an even thicker filling, wrap it in clean kitchen paper and drain in the fridge for 1–2 hours.",
+        "Contains nuts and milk, so check for allergies before sharing. Frozen nuts are hard, so take small bites."
+      ]
+    },
     "fermented-rice-mini-tangyuan": {
       steps: [
         { title: "Boil the water", text: "Bring 300 mL of water to the boil on High Heat. Rinse the goji berries if using.", setting: "High Heat to the boil" },

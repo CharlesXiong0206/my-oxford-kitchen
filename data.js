@@ -1340,6 +1340,157 @@
       ]
     },
     {
+      id: "bacon-mushroom-chicken-rice",
+      zh: "培根蘑菇鸡肉饭（KFC 风味）",
+      en: "KFC-Style Bacon Mushroom Chicken Rice",
+      aliases: ["肯德基", "KFC", "培根蘑菇饭", "蘑菇酱鸡排饭", "奶油蘑菇", "鸡排饭", "盖饭", "Creamy mushroom chicken rice"],
+      meal: "Dinner",
+      minutes: [30, 40],
+      appliances: ["air", "pan", "micro"],
+      profile: {
+        zh: "简单 · 现成鸡排 · 蘑菇酱约 15 分钟",
+        en: "Easy · ready-breaded chicken · sauce in about 15 min"
+      },
+      intro: "现成的脆皮鸡排配米饭，淋上用口蘑、培根和牛奶煮的浓蘑菇酱。复刻小时候在肯德基吃的那一份。",
+      introEn: "Ready-breaded chicken and rice under a thick mushroom sauce made with bacon and milk. A home version of a much-missed KFC rice plate.",
+      panBatch: {
+        zh: "下方用量为一人份。2 L 炸篮一次烤一块鸡排，多人份分批。蘑菇酱可以一锅做两人份，煮稠的时间会长一点。",
+        en: "Amounts are for one serving. Air-fry one fillet at a time in the 2 L basket. You can make two servings of sauce in one pan, allowing a little longer for it to thicken."
+      },
+      recipeLinks: [
+        { zh: "小红书原视频 · 好菜（用量和做法有调整）", en: "Original Rednote video · 好菜 (adapted)", url: "https://www.xiaohongshu.com/discovery/item/6b2dd8d2000000000d03b279?xsec_token=ABYEZd1ZQ4Mr7lxZLqRSWsq4nOF7CqugWPcs12ajnZFtk=&xsec_source=pc_share" }
+      ],
+      ingredients: [
+        ingredient("breaded-chicken-fillet", "冷冻裹粉鸡排", "Frozen Breaded Chicken Fillet", 1, "块", "protein"),
+        ingredient("microwave-rice", "即食米饭", "Microwave Rice", [150, 200], "g", "staple"),
+        ingredient("mushrooms", "口蘑", "White Mushrooms", 100, "g", "produce"),
+        ingredient("bacon", "培根", "Bacon", 1, "片", "protein"),
+        ingredient("onion", "洋葱", "Onion", 25, "g", "produce"),
+        ingredient("butter", "黄油", "Butter", 10, "g", "dairy", { note: "分两次放", noteEn: "in two halves" }),
+        ingredient("plain-flour", "普通面粉", "Plain Flour", 5, "g", "staple", { note: "约 2 小勺", noteEn: "about 2 tsp" }),
+        ingredient("whole-milk", "常温全脂牛奶", "Whole Milk", 50, "ml", "dairy", { note: "提前拿出冰箱", noteEn: "at room temperature" }),
+        water([25, 50], "温水，调稠度用", "warm, to thin the sauce"),
+        ingredient("mixed-vegetables", "冷冻杂蔬粒", "Frozen Mixed Vegetables", 50, "g", "produce"),
+        ingredient("vegetable-oil", "中性食用油", "Neutral Cooking Oil", 0.5, "小勺", "seasoning"),
+        pepper("少许"),
+        ingredient("sugar", "白糖", "Granulated Sugar", null, "", "seasoning", { note: "一小撮", noteEn: "a pinch" }),
+        ingredient("salt", "盐", "Salt", null, "", "seasoning", { note: "最后尝味再加", noteEn: "to taste, at the end", optional: true }),
+        ingredient("pickled-celtuce", "即食莴笋", "Pickled Celtuce", null, "", "produce", { note: "少许，还原原版配菜", noteEn: "a little, as in the original", optional: true })
+      ],
+      steps: [
+        step("先烤鸡排", "按鸡排包装预热空气炸锅，单层放入，中途翻面。到时间后切开最厚处，肉要滚烫、没有粉色。没熟就继续烤。", ["breaded-chicken-fillet"], ["air"], "温度和时间按包装"),
+        step("趁这时候备料", "口蘑去梗切片，培根和洋葱切小丁。牛奶放到不冰手，面粉称好。", ["mushrooms", "bacon", "onion", "whole-milk", "plain-flour"]),
+        step("煎脆培根", "小炒锅放油，中火把培根丁煎到出油、边缘焦黄，盛出备用。锅里的油留着。", ["vegetable-oil", "bacon"], ["pan"], "中火 · 至焦黄"),
+        step("炒洋葱和口蘑", "用培根油把洋葱炒到半透明。放一半黄油和全部口蘑，撒黑胡椒，炒到口蘑明显出汁、边缘微微上色。", ["onion", "butter", "mushrooms", "black-pepper"], ["pan"], "中火 · 约 5 分钟", [timer("口蘑 · 检查出汁上色", 300)]),
+        step("炒面粉", "转小火，把口蘑拨到一边。空出的地方放剩下的黄油，化开后加面粉，炒约 1 分钟到没有干粉，再和口蘑拌匀。", ["butter", "plain-flour"], ["pan"], "小火 · 约 1 分钟"),
+        step("少量多次加牛奶", "先倒一小口牛奶，搅匀再加下一口。牛奶加完后，同样分次加 25 ml 温水，搅到没有结块。小火煮 2–3 分钟，到酱能挂在勺子上。太稠就再补一点水。", ["whole-milk", "water"], ["pan"], "小火 · 2–3 分钟", [timer("蘑菇酱 · 检查稠度", 120, 180)]),
+        step("热米饭和杂蔬", "米饭和杂蔬粒分别按包装用微波炉彻底加热，杂蔬沥干。", ["microwave-rice", "mixed-vegetables"], ["micro"], "按包装"),
+        step("调味，装盘", "培根倒回酱里，加一小撮糖拌匀，尝过再决定放不放盐。盛饭，摆上切好的鸡排、杂蔬和莴笋，淋上蘑菇酱。", ["bacon", "sugar", "salt", "breaded-chicken-fillet", "microwave-rice", "mixed-vegetables", "pickled-celtuce"])
+      ],
+      notes: [
+        "鸡排和培根都有咸味，盐最后再加，常常不用放。",
+        "蘑菇酱放凉会变稠，重新加热时补一点温水。多做的酱夹面包也好吃，冷藏后 2 天内吃完。"
+      ]
+    },
+    {
+      id: "teriyaki-beef-rice",
+      zh: "照烧肥牛饭（吉野家风味）",
+      en: "Yoshinoya-Style Teriyaki Beef Rice",
+      aliases: ["吉野家", "肥牛饭", "牛丼", "洋葱肥牛", "盖饭", "Gyudon", "Beef bowl", "Yoshinoya"],
+      meal: "Dinner",
+      minutes: [15, 20],
+      appliances: ["pan", "micro"],
+      profile: {
+        zh: "简单 · 准备 5 分钟 · 烹饪 10–15 分钟",
+        en: "Easy · 5 min prep · 10–15 min cooking"
+      },
+      intro: "肥牛先焯水去浮沫，再和炒香的洋葱一起裹上咸甜浓稠的照烧汁，配煎蛋和热米饭。",
+      introEn: "Thin beef and plenty of sweet onion in a thick, glossy teriyaki-style sauce, served over hot rice with a fried egg.",
+      panBatch: {
+        zh: "每锅做一人份。两人份可以一起焯水，再分两次裹汁，小炒锅太满不容易收浓。",
+        en: "Cook one serving at a time. You can blanch beef for two together, then sauce it in two batches so the small pan is not too full to thicken."
+      },
+      recipeLinks: [
+        { zh: "小红书原视频 · 民用午餐（用量和做法有调整）", en: "Original Rednote video · 民用午餐 (adapted)", url: "https://www.xiaohongshu.com/discovery/item/6af06d7e000000000e00dc3e?xsec_token=ABba-fj7fLBhlkPnZeBcBiMIvGQfpjN-2dchtX-LylqAk=&xsec_source=pc_share" }
+      ],
+      ingredients: [
+        ingredient("sliced-beef-rolls", "肥牛卷", "Sliced Beef Rolls", 120, "g", "protein"),
+        ingredient("onion", "洋葱", "Onion", 100, "g", "produce", { note: "约半个，多放更甜", noteEn: "about half, more is sweeter" }),
+        ingredient("eggs", "鸡蛋", "Egg", 1, "个", "dairy"),
+        ingredient("microwave-rice", "即食米饭", "Microwave Rice", [150, 250], "g", "staple"),
+        ingredient("light-soy-sauce", "生抽", "Light Soy Sauce", 2, "小勺", "seasoning"),
+        ingredient("dark-soy-sauce", "老抽", "Dark Soy Sauce", 1, "小勺", "seasoning"),
+        ingredient("oyster-sauce", "蚝油", "Oyster Sauce", 1, "小勺", "seasoning"),
+        ingredient("honey", "蜂蜜", "Honey", 1, "小勺", "seasoning"),
+        ingredient("cornflour", "玉米淀粉", "Cornflour", 1, "小勺", "staple"),
+        pepper("少许"),
+        water(60, "4 大勺，调料汁用", "4 tbsp, for the sauce"),
+        ingredient("fresh-ginger", "姜", "Fresh Ginger", 2, "片", "produce", { optional: true }),
+        ingredient("vegetable-oil", "中性食用油", "Neutral Cooking Oil", 2, "小勺", "seasoning")
+      ],
+      steps: [
+        step("调料汁，切洋葱", "生抽、老抽、蚝油、蜂蜜、玉米淀粉、黑胡椒和 60 ml 清水搅匀。洋葱切丝，姜切片。", ["light-soy-sauce", "dark-soy-sauce", "oyster-sauce", "honey", "cornflour", "black-pepper", "water", "onion", "fresh-ginger"]),
+        step("肥牛焯水", "小炒锅烧开半锅水，放姜片，把肥牛抖散下锅。水再次沸腾后煮 1–2 分钟，到全部变色、没有粉色。撇去浮沫，捞出沥干，倒掉水并擦干锅。", ["fresh-ginger", "sliced-beef-rolls"], ["pan"], "复沸后 1–2 分钟", [timer("肥牛 · 复沸后检查", 60, 120)]),
+        step("煎一个蛋", "锅里放 1 小勺油，中火煎蛋，煎到蛋白凝固，蛋黄按喜好决定生熟。盛出备用。", ["vegetable-oil", "eggs"], ["pan"], "中火"),
+        step("炒香洋葱", "再放 1 小勺油，中火把洋葱炒软，边缘微微上色。", ["vegetable-oil", "onion"], ["pan"], "中火 · 约 4 分钟", [timer("洋葱 · 检查软度", 240)]),
+        step("裹上照烧汁", "放回肥牛。料汁再搅一下倒入锅中，中火翻炒 1–2 分钟，到汤汁变稠、裹住牛肉。", ["sliced-beef-rolls"], ["pan"], "中火 · 1–2 分钟"),
+        step("盖在米饭上", "米饭按包装加热后盛碗，铺上肥牛和洋葱，放上煎蛋。", ["microwave-rice", "eggs"], ["micro"], "米饭按包装")
+      ],
+      notes: [
+        "玉米淀粉容易沉底，下锅前一定再搅一次。",
+        "焯水也可以用电煮锅，水和食材要低于 MAX。",
+        "孕妇、老人、小孩和免疫力较弱的人，蛋黄也要煎到全熟，或买有 British Lion 标志的鸡蛋。"
+      ]
+    },
+    {
+      id: "cheesy-tomato-beef-rice",
+      zh: "芝士番茄肥牛饭",
+      en: "Cheesy Tomato Beef Rice",
+      aliases: ["番茄肥牛", "番茄肥牛饭", "芝士肥牛饭", "盖饭", "Tomato beef rice bowl", "Cheese beef rice"],
+      meal: "Dinner",
+      minutes: [20, 25],
+      appliances: ["pan", "micro"],
+      profile: {
+        zh: "简单 · 准备 5 分钟 · 烹饪 15–20 分钟",
+        en: "Easy · 5 min prep · 15–20 min cooking"
+      },
+      intro: "番茄炒到软烂出汁，煮成酸甜浓郁的酱，再裹上肥牛，铺一层融化的芝士。很下饭。",
+      introEn: "Tomatoes cooked down to a rich, tangy sauce with thin slices of beef, finished with melted cheese over hot rice.",
+      panBatch: {
+        zh: "每锅做一人份，番茄更容易收浓。多人份分批做。",
+        en: "Cook one serving at a time so the tomatoes reduce properly. Make extra servings in batches."
+      },
+      ingredients: [
+        ingredient("sliced-beef-rolls", "肥牛卷", "Sliced Beef Rolls", 120, "g", "protein"),
+        ingredient("tomato", "番茄", "Tomato", 2, "个", "produce", { approx: { amount: 300, unit: "g" } }),
+        ingredient("onion", "洋葱", "Onion", 40, "g", "produce"),
+        freshGarlic(),
+        ingredient("grated-mozzarella", "马苏里拉芝士碎", "Grated Mozzarella", 30, "g", "dairy", {
+          choices: [ingredient("cheese-slices", "芝士片", "Cheese Slices", 1, "片", "dairy")]
+        }),
+        ingredient("microwave-rice", "即食米饭", "Microwave Rice", [150, 250], "g", "staple"),
+        ingredient("ketchup", "番茄酱", "Tomato Ketchup", 1, "大勺", "seasoning"),
+        ingredient("light-soy-sauce", "生抽", "Light Soy Sauce", 2, "小勺", "seasoning"),
+        ingredient("oyster-sauce", "蚝油", "Oyster Sauce", 1, "小勺", "seasoning"),
+        ingredient("sugar", "白糖", "Granulated Sugar", 0.5, "小勺", "seasoning"),
+        pepper("少许"),
+        water(80, "煮酱用", "for the sauce"),
+        ingredient("vegetable-oil", "中性食用油", "Neutral Cooking Oil", 1, "小勺", "seasoning")
+      ],
+      steps: [
+        step("切配", "番茄切小块，洋葱切丝，蒜切末。", ["tomato", "onion", "garlic-clove"]),
+        step("肥牛焯水", "小炒锅烧开半锅水，把肥牛抖散下锅。水再次沸腾后煮 1–2 分钟，到全部变色、没有粉色。捞出沥干，倒掉水并擦干锅。", ["sliced-beef-rolls"], ["pan"], "复沸后 1–2 分钟", [timer("肥牛 · 复沸后检查", 60, 120)]),
+        step("把番茄炒出汁", "锅里放油，中火炒香洋葱和蒜。放入番茄炒 4–5 分钟，用锅铲压一压，到软烂出汁。", ["vegetable-oil", "onion", "garlic-clove", "tomato"], ["pan"], "中火 · 4–5 分钟", [timer("番茄 · 检查出汁", 240, 300)]),
+        step("煮成浓酱", "加番茄酱、生抽、蚝油、糖和 80 ml 清水，煮 3–4 分钟到略微浓稠。", ["ketchup", "light-soy-sauce", "oyster-sauce", "sugar", "water"], ["pan"], "中小火 · 3–4 分钟", [timer("番茄酱汁 · 检查浓稠度", 180, 240)]),
+        step("放肥牛，化芝士", "肥牛回锅煮约 1 分钟，撒黑胡椒，尝一下咸淡。芝士铺在表面，关火盖盖焖 1 分钟到融化。", ["sliced-beef-rolls", "black-pepper", "grated-mozzarella"], ["pan"], "关火焖 1 分钟", [timer("芝士 · 焖化", 60)]),
+        step("盖在米饭上", "米饭按包装加热后盛碗，把芝士番茄肥牛连汁一起盖上去。", ["microwave-rice"], ["micro"], "米饭按包装")
+      ],
+      notes: [
+        "想拉丝就用马苏里拉。芝士片化开后更像奶酱，也更咸，生抽先放 1 小勺。",
+        "番茄不够熟、偏酸时，糖可以加到 1 小勺。"
+      ]
+    },
+    {
       id: "chilli-oil-roast-beef",
       zh: "红油凉拌牛肉",
       en: "Roast Beef with Chilli Oil",
@@ -1712,6 +1863,48 @@
         "即食紫薯通常已经加糖，所以没有另放白糖。先尝一口薯泥，再决定炼乳放多少。",
         "买不到紫薯，就用 Tesco 的普通红薯，切小块微波到软。红薯水分多，不要加牛奶。",
         "时间按 2 L 炸锅估算，第一次做从最短时间开始检查。"
+      ]
+    },
+    {
+      id: "chocolate-nut-yoghurt-sandwiches",
+      zh: "巧克力坚果酸奶脆墩墩",
+      en: "Frozen Chocolate Nut Yoghurt Sandwiches",
+      aliases: ["脆墩墩", "坚果丑墩墩", "干噎酸奶", "酸奶夹心", "冷冻甜品", "甜品", "Frozen yoghurt sandwich", "Chocolate nut clusters"],
+      meal: "Snacks",
+      minutes: [20, 25],
+      timeNote: "另需冷冻约 3 小时",
+      appliances: ["air"],
+      profile: {
+        zh: "简单 · 只要 3 样食材 · 做 2 个",
+        en: "Easy · just 3 ingredients · makes 2"
+      },
+      intro: "两片裹满巧克力的坚果脆片，中间夹一层厚厚的希腊酸奶，冻硬了直接啃。",
+      introEn: "Thick Greek yoghurt between two crunchy chocolate-coated nut discs, frozen and eaten straight from the foil.",
+      airBatch: {
+        zh: "2 L 炸篮一次做 2 个的量。烘焙纸四边要翘起来，防止巧克力流进炸篮，也别让纸碰到发热管。纸要用坚果压住，预热时别单独放纸。",
+        en: "The 2 L basket holds enough for 2. Use parchment with raised sides to keep the chocolate in, clear of the heating element. Weigh it down with the nuts and never preheat with loose paper."
+      },
+      recipeLinks: [
+        { zh: "小红书原视频 · 胡仔一人食（用量和做法有调整）", en: "Original Rednote video · 胡仔一人食 (adapted)", url: "https://www.xiaohongshu.com/discovery/item/6b1d26ee000000000f02865f?xsec_token=ABOn6MRrHUUimeZTm7gmST14YOpG47z6gUDUJoa7XgBKo=&xsec_source=pc_share" }
+      ],
+      ingredients: [
+        ingredient("fruit-nut-mix", "每日坚果（含果干）", "Fruit and Nut Mix", 100, "g", "protein"),
+        ingredient("dark-chocolate", "黑巧克力", "Dark Chocolate", 100, "g", "other"),
+        ingredient("strained-yoghurt", "浓稠希腊酸奶", "Strained Greek Yoghurt", 150, "g", "dairy", { note: "原味，越稠越好", noteEn: "plain, the thicker the better" })
+      ],
+      steps: [
+        step("铺坚果和巧克力", "炸篮铺一张四边翘起的烘焙纸，放入坚果铺平，巧克力掰碎撒在上面。", ["fruit-nut-mix", "dark-chocolate"], ["air"]),
+        step("低温化开巧克力", "空气炸锅调到 80°C，先加热 2 分钟，拿出来拌一拌。还有硬块就每次再加 1 分钟，每次都拌一下。巧克力一软就停，加热太久容易焦。", [], ["air"], "80°C · 先 2 分钟，不够每次加 1 分钟", [
+          timer("巧克力 · 第一次检查", 120), timer("巧克力 · 没化再加", 60)
+        ]),
+        step("拌匀，压出圆片", "用勺子拌到坚果都裹上巧克力，铺平，再用杯口压出 4 个直径约 7 cm 的圆片，边上的碎坚果拨进圆里压实。", ["fruit-nut-mix", "dark-chocolate"]),
+        step("冷冻定型", "连纸一起端出来，放进冷冻室约 30 分钟，摸着变硬就能取下。", [], [], "冷冻约 30 分钟", [timer("圆片 · 检查硬度", 1800)]),
+        step("夹酸奶", "一片平面朝上，抹上一半酸奶，再盖一片，平面朝里。剩下两片同样做。", ["strained-yoghurt"]),
+        step("包好再冻", "用锡纸包紧，冷冻 2–3 小时到酸奶变硬。吃之前在室温放 3–5 分钟，会更好咬。", [], [], "冷冻 2–3 小时", [timer("脆墩墩 · 检查硬度", 7200)])
+      ],
+      notes: [
+        "酸奶要选 strained 的，Greek Style 通常更稀。想更厚实，用干净的厨房纸包住酸奶，放冰箱沥 1–2 小时。",
+        "含坚果和牛奶，请客前先问过敏。冻硬的坚果很硬，小口咬。"
       ]
     },
     {
