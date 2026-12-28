@@ -168,12 +168,12 @@ window.KITCHEN_SANDWICHES_EN = {
       "For anyone pregnant, older, very young or with a weakened immune system, cook the yolk through or use British Lion eggs."
     ],
     steps: [
-      { title: "Mix the sauce and slice the onion", text: "Stir together both soy sauces, the oyster sauce, honey, cornflour, black pepper and 60 ml of water. Slice the onion and ginger." },
-      { title: "Blanch the beef", text: "Half-fill the small pan with water and bring to the boil with the ginger. Loosen the beef slices as you add them. Once the water boils again, cook for 1–2 minutes until no pink remains. Skim off the foam, drain the beef, then empty and dry the pan.", setting: "1–2 min after it returns to the boil", timers: ["Beef · check after it boils again"] },
-      { title: "Fry an egg", text: "Heat 1 tsp of oil over medium heat. Fry the egg until the white is set and the yolk is done to your liking. Set aside.", setting: "Medium heat" },
-      { title: "Soften the onion", text: "Add another 1 tsp of oil and fry the onion over medium heat until soft and lightly coloured at the edges.", setting: "Medium heat · about 4 min", timers: ["Onion · check it is soft"] },
+      { title: "Mix the sauce and prepare the vegetables", text: "Stir together both soy sauces, the oyster sauce, honey, cornflour, black pepper and 60 ml of water. Slice the onion and ginger. If using broccoli, wash it and cut into small florets." },
+      { title: "Blanch the broccoli and beef", text: "Half-fill the small pan with water and bring to the boil. If using broccoli, cook it for 2–3 minutes until a fork slides in, then lift it out. Add the ginger to the same water. Loosen the beef slices as you add them. Once the water boils again, cook for 1–2 minutes until no pink remains. Skim off the foam, drain the beef, then empty and dry the pan.", setting: "Broccoli 2–3 min · beef 1–2 min after it boils again", timers: ["Broccoli · check it is tender (optional)", "Beef · check after it boils again"] },
+      { title: "Fry an egg (optional)", text: "Skip this step if you are not adding an egg. Heat 1 tsp of oil over medium heat. Fry the egg until the white is set and the yolk is done to your liking. Set aside.", setting: "Medium heat" },
+      { title: "Soften the onion", text: "Heat 1 tsp of oil and fry the onion over medium heat until soft and lightly coloured at the edges.", setting: "Medium heat · about 4 min", timers: ["Onion · check it is soft"] },
       { title: "Coat in the sauce", text: "Return the beef to the pan. Stir the sauce again and pour it in. Toss over medium heat for 1–2 minutes until it thickens and clings to the beef.", setting: "Medium heat · 1–2 min" },
-      { title: "Serve over rice", text: "Heat the rice as directed on the packet. Spoon the beef and onion over it and top with the egg.", setting: "Heat the rice as directed" }
+      { title: "Serve over rice", text: "Heat the rice as directed on the packet. Spoon the beef and onion over it. Add the broccoli on the side or top with the egg, if you like.", setting: "Heat the rice as directed" }
     ]
   },
   'cheesy-tomato-beef-rice': {

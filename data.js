@@ -1404,8 +1404,8 @@
         zh: "简单 · 准备 5 分钟 · 烹饪 10–15 分钟",
         en: "Easy · 5 min prep · 10–15 min cooking"
       },
-      intro: "肥牛先焯水去浮沫，再和炒香的洋葱一起裹上咸甜浓稠的照烧汁，配煎蛋和热米饭。",
-      introEn: "Thin beef and plenty of sweet onion in a thick, glossy teriyaki-style sauce, served over hot rice with a fried egg.",
+      intro: "肥牛先焯水去浮沫，再和炒香的洋葱一起裹上咸甜浓稠的照烧汁，盖在热米饭上。西兰花和煎蛋按喜好加。",
+      introEn: "Thin beef and plenty of sweet onion in a thick, glossy teriyaki-style sauce, served over hot rice. Add broccoli or a fried egg if you like.",
       panBatch: {
         zh: "每锅做一人份。两人份可以一起焯水，再分两次裹汁，小炒锅太满不容易收浓。",
         en: "Cook one serving at a time. You can blanch beef for two together, then sauce it in two batches so the small pan is not too full to thicken."
@@ -1416,8 +1416,9 @@
       ingredients: [
         ingredient("sliced-beef-rolls", "肥牛卷", "Sliced Beef Rolls", 120, "g", "protein"),
         ingredient("onion", "洋葱", "Onion", 100, "g", "produce", { note: "约半个，多放更甜", noteEn: "about half, more is sweeter" }),
-        ingredient("eggs", "鸡蛋", "Egg", 1, "个", "dairy"),
         ingredient("microwave-rice", "即食米饭", "Microwave Rice", [150, 250], "g", "staple"),
+        ingredient("broccoli", "西兰花", "Broccoli", 50, "g", "produce", { note: "配菜", noteEn: "to serve", optional: true }),
+        ingredient("eggs", "鸡蛋", "Egg", 1, "个", "dairy", { note: "煎蛋配菜", noteEn: "fried, to serve", optional: true }),
         ingredient("light-soy-sauce", "生抽", "Light Soy Sauce", 2, "小勺", "seasoning"),
         ingredient("dark-soy-sauce", "老抽", "Dark Soy Sauce", 1, "小勺", "seasoning"),
         ingredient("oyster-sauce", "蚝油", "Oyster Sauce", 1, "小勺", "seasoning"),
@@ -1429,12 +1430,12 @@
         ingredient("vegetable-oil", "中性食用油", "Neutral Cooking Oil", 2, "小勺", "seasoning")
       ],
       steps: [
-        step("调料汁，切洋葱", "生抽、老抽、蚝油、蜂蜜、玉米淀粉、黑胡椒和 60 ml 清水搅匀。洋葱切丝，姜切片。", ["light-soy-sauce", "dark-soy-sauce", "oyster-sauce", "honey", "cornflour", "black-pepper", "water", "onion", "fresh-ginger"]),
-        step("肥牛焯水", "小炒锅烧开半锅水，放姜片，把肥牛抖散下锅。水再次沸腾后煮 1–2 分钟，到全部变色、没有粉色。撇去浮沫，捞出沥干，倒掉水并擦干锅。", ["fresh-ginger", "sliced-beef-rolls"], ["pan"], "复沸后 1–2 分钟", [timer("肥牛 · 复沸后检查", 60, 120)]),
-        step("煎一个蛋", "锅里放 1 小勺油，中火煎蛋，煎到蛋白凝固，蛋黄按喜好决定生熟。盛出备用。", ["vegetable-oil", "eggs"], ["pan"], "中火"),
-        step("炒香洋葱", "再放 1 小勺油，中火把洋葱炒软，边缘微微上色。", ["vegetable-oil", "onion"], ["pan"], "中火 · 约 4 分钟", [timer("洋葱 · 检查软度", 240)]),
+        step("调料汁，切配", "生抽、老抽、蚝油、蜂蜜、玉米淀粉、黑胡椒和 60 ml 清水搅匀。洋葱切丝，姜切片。要配西兰花的话，洗净切成小朵。", ["light-soy-sauce", "dark-soy-sauce", "oyster-sauce", "honey", "cornflour", "black-pepper", "water", "onion", "fresh-ginger", "broccoli"]),
+        step("焯西兰花和肥牛", "小炒锅烧开半锅水。西兰花先下锅煮 2–3 分钟，能用叉子扎透就捞出，不放可跳过。同一锅水再放姜片，把肥牛抖散下锅。水再次沸腾后煮 1–2 分钟，到全部变色、没有粉色。撇去浮沫，捞出沥干，倒掉水并擦干锅。", ["broccoli", "fresh-ginger", "sliced-beef-rolls"], ["pan"], "西兰花 2–3 分钟 · 肥牛复沸后 1–2 分钟", [timer("西兰花 · 检查软度（可选）", 120, 180), timer("肥牛 · 复沸后检查", 60, 120)]),
+        step("煎一个蛋（可选）", "不加蛋就跳过这步。锅里放 1 小勺油，中火煎蛋，煎到蛋白凝固，蛋黄按喜好决定生熟。盛出备用。", ["vegetable-oil", "eggs"], ["pan"], "中火"),
+        step("炒香洋葱", "锅里放 1 小勺油，中火把洋葱炒软，边缘微微上色。", ["vegetable-oil", "onion"], ["pan"], "中火 · 约 4 分钟", [timer("洋葱 · 检查软度", 240)]),
         step("裹上照烧汁", "放回肥牛。料汁再搅一下倒入锅中，中火翻炒 1–2 分钟，到汤汁变稠、裹住牛肉。", ["sliced-beef-rolls"], ["pan"], "中火 · 1–2 分钟"),
-        step("盖在米饭上", "米饭按包装加热后盛碗，铺上肥牛和洋葱，放上煎蛋。", ["microwave-rice", "eggs"], ["micro"], "米饭按包装")
+        step("盖在米饭上", "米饭按包装加热后盛碗，铺上肥牛和洋葱。喜欢的话，旁边摆西兰花，或放上煎蛋。", ["microwave-rice", "broccoli", "eggs"], ["micro"], "米饭按包装")
       ],
       notes: [
         "玉米淀粉容易沉底，下锅前一定再搅一次。",
