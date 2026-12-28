@@ -1,6 +1,6 @@
 'use strict';
 
-const VERSION = 'oxford-kitchen-v2.18';
+const VERSION = 'oxford-kitchen-v2.19';
 const OFFLINE_ASSETS = [
   './', './style.css', './palettes.css', './features.css', './data.js', './product-sources.js', './safety-review.js',
   './meal-tools.js', './cooking.js', './app.js', './manifest.webmanifest',
