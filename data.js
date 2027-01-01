@@ -1492,6 +1492,52 @@
       ]
     },
     {
+      id: "tomato-egg-rice",
+      zh: "番茄炒蛋盖饭",
+      en: "Tomato & Egg Rice",
+      aliases: ["西红柿炒鸡蛋", "西红柿炒蛋", "番茄炒鸡蛋", "西红柿鸡蛋盖饭", "盖饭", "家常菜", "Tomato egg stir-fry", "Chinese tomato and eggs"],
+      meal: "Brunch",
+      meals: ["Brunch", "Dinner"],
+      minutes: [15, 20],
+      appliances: ["pan", "micro"],
+      profile: {
+        zh: "简单 · 准备 5 分钟 · 烹饪 10–15 分钟",
+        en: "Easy · 5 min prep · 10–15 min cooking"
+      },
+      intro: "鸡蛋炒得蓬松，番茄煮到软烂出汁，酸甜的汤汁连蛋一起盖在热米饭上。",
+      introEn: "Fluffy scrambled eggs in a sweet and tangy tomato sauce, spooned over hot rice with all the juices.",
+      panBatch: {
+        zh: "每锅做一人份。多人份分批做，番茄才容易收浓，鸡蛋也不会炒碎。",
+        en: "Cook one serving at a time so the tomatoes reduce properly and the eggs stay in large pieces. Make extra servings in batches."
+      },
+      ingredients: [
+        ingredient("eggs", "鸡蛋", "Eggs", 2, "个", "dairy"),
+        ingredient("tomato", "番茄", "Tomato", 2, "个", "produce", { approx: { amount: 300, unit: "g" } }),
+        ingredient("microwave-rice", "即食米饭", "Microwave Rice", [150, 250], "g", "staple", { note: "也可以用自己煮的米饭", noteEn: "or freshly cooked rice" }),
+        springOnion(),
+        { ...freshGarlic(), optional: true },
+        ingredient("vegetable-oil", "中性食用油", "Neutral Cooking Oil", 3, "小勺", "seasoning", { note: "分两次放", noteEn: "in two parts" }),
+        ingredient("sugar", "白糖", "Granulated Sugar", 1, "小勺", "seasoning"),
+        ingredient("light-soy-sauce", "生抽", "Light Soy Sauce", 1, "小勺", "seasoning"),
+        ingredient("salt", "盐", "Salt", 0.25, "小勺", "seasoning", { note: "分两次放", noteEn: "in two parts" }),
+        ingredient("ketchup", "番茄酱", "Tomato Ketchup", 1, "大勺", "seasoning", { note: "番茄不够红、不够酸时加", noteEn: "if the tomatoes lack colour or tang", optional: true }),
+        ingredient("cornflour", "玉米淀粉", "Cornflour", 1, "小勺", "staple", { note: "让汤汁更稠", noteEn: "for a thicker sauce", optional: true }),
+        water(80, "50 ml 煮汤汁，2 大勺调淀粉", "50 ml for the sauce, 2 tbsp for the cornflour")
+      ],
+      steps: [
+        step("备料，打蛋", "番茄切小块，蒜切末，葱白和葱绿分开切。鸡蛋加一小撮盐打散。要勾芡的话，玉米淀粉加 2 大勺清水调匀。", ["tomato", "garlic-clove", "spring-onion", "eggs", "salt", "cornflour", "water"]),
+        step("先炒鸡蛋", "锅里放 2 小勺油，中大火烧热，倒入蛋液。边缘凝固后轻轻推成大块，刚凝固就盛出。", ["vegetable-oil", "eggs"], ["pan"], "中大火 · 刚凝固就盛出"),
+        step("把番茄炒出汁", "再放 1 小勺油，中火炒香葱白和蒜。倒入番茄炒 3–4 分钟，边炒边压，到软烂出汁。", ["vegetable-oil", "spring-onion", "garlic-clove", "tomato"], ["pan"], "中火 · 3–4 分钟", [timer("番茄 · 检查出汁", 180, 240)]),
+        step("调味，煮汤汁", "加糖、生抽、番茄酱和 50 ml 清水，煮约 2 分钟。", ["sugar", "light-soy-sauce", "ketchup", "water"], ["pan"], "中火 · 约 2 分钟", [timer("番茄汤汁 · 检查浓稠度", 120)]),
+        step("收汁，鸡蛋回锅", "淀粉水再搅一下倒入锅中，煮到汤汁能挂勺，不勾芡就多煮一会儿。倒回鸡蛋翻匀，再煮约 30 秒，让蛋吸汁并完全熟透。尝过再补盐。", ["cornflour", "eggs", "salt"], ["pan"], "中小火 · 鸡蛋回锅后约 30 秒"),
+        step("盖在米饭上", "即食米饭按包装加热后盛碗，把番茄炒蛋连汤带汁盖上去，撒葱绿。", ["microwave-rice", "spring-onion"], ["micro"], "米饭按包装")
+      ],
+      notes: [
+        "汤汁要比平时配菜吃的多一点，拌饭才香。",
+        "番茄偏酸就多加半小勺糖。放了番茄酱的话，糖和盐都先少放，尝过再补。"
+      ]
+    },
+    {
       id: "chilli-oil-roast-beef",
       zh: "红油凉拌牛肉",
       en: "Roast Beef with Chilli Oil",

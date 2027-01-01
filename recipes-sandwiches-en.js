@@ -189,5 +189,19 @@ window.KITCHEN_SANDWICHES_EN = {
       { title: "Add the beef and melt the cheese", text: "Return the beef and simmer for about 1 minute. Add black pepper and check the seasoning. Spread the cheese on top, turn off the heat, cover and leave for 1 minute to melt.", setting: "Off the heat · 1 min", timers: ["Cheese · leave to melt"] },
       { title: "Serve over rice", text: "Heat the rice as directed on the packet, then spoon over the cheesy beef with all its sauce.", setting: "Heat the rice as directed" }
     ]
+  },
+  'tomato-egg-rice': {
+    notes: [
+      "Leave a little more sauce than you would for a side dish, so there is plenty to mix into the rice.",
+      "If the tomatoes are sharp, add another ½ tsp of sugar. If you use ketchup, start with less sugar and salt and adjust after tasting."
+    ],
+    steps: [
+      { title: "Prepare the vegetables and beat the eggs", text: "Cut the tomatoes into small chunks and finely chop the garlic. Slice the spring onion, keeping the white and green parts separate. Beat the eggs with a pinch of salt. For a thicker sauce, mix the cornflour with 2 tbsp of water." },
+      { title: "Scramble the eggs first", text: "Heat 2 tsp of oil over medium-high heat and pour in the eggs. Once the edges set, push them gently into large pieces. Lift out as soon as they are just set.", setting: "Medium-high heat · until just set" },
+      { title: "Cook down the tomatoes", text: "Add 1 tsp of oil and fry the spring onion whites and garlic over medium heat until fragrant. Add the tomatoes and cook for 3–4 minutes, pressing as you stir, until soft and juicy.", setting: "Medium heat · 3–4 min", timers: ["Tomatoes · check they are juicy"] },
+      { title: "Season and simmer", text: "Add the sugar, soy sauce, ketchup if using and 50 ml of water. Simmer for about 2 minutes.", setting: "Medium heat · about 2 min", timers: ["Tomato sauce · check thickness"] },
+      { title: "Thicken and return the eggs", text: "Stir the cornflour mixture again, pour it in and cook until the sauce coats a spoon. Without cornflour, simmer a little longer. Fold in the eggs and cook for about 30 seconds until they soak up the sauce and are fully cooked. Taste before adding more salt.", setting: "Medium-low heat · about 30 sec after adding the eggs" },
+      { title: "Serve over rice", text: "Heat the microwave rice as directed on the packet. Spoon over the tomato and egg with all the sauce and scatter with the spring onion greens.", setting: "Heat the rice as directed" }
+    ]
   }
 };
